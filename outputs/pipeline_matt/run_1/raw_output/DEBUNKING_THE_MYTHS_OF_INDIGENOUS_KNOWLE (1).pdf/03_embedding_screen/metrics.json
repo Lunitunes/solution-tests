@@ -1,0 +1,10 @@
+{
+  "stage": "embedding_screen",
+  "paragraph_triage_threshold": 0.55,
+  "input_paragraphs": 75,
+  "paragraphs_rejected_junk": 1,
+  "paragraphs_embedded": 74,
+  "paragraphs_below_triage_threshold": 66,
+  "paragraphs_accepted": 8,
+  "average_paragraph_score": 0.4674
+}

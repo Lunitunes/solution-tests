@@ -1,0 +1,128 @@
+[
+  {
+    "raw_text": "13 h unique physical features, social, they are closer to the South East , they used to have slash and burn ice in the low-lying lands of the n grow cash crops like pineapple, their rice agriculture hardly differs men continue to use agricultural he slash and burn period in their ess of the Mandi women is one of ies have had the largest impact on ike their neighbors, more than 90 the presence of educated Christian have high level of literacy. going debate about some community’s alis tend to call them Garo.",
+    "semantic_facts": [
+      "they grow cash crops like pineapple",
+      "men continue to use agricultural he slash and burn period in their ess of the Mandi women",
+      "the presence of educated Christian have high level of literacy"
+    ],
+    "location": "the low",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "medium confidence due to limited specific information provided",
+    "keywords": [
+      "mandi",
+      "slash and burn",
+      "rice agriculture",
+      "pineapple",
+      "Garo"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 23"
+    },
+    "id": "GM-AUTO-001"
+  },
+  {
+    "raw_text": "The …farmers used to make decision had after performing the site selec your dream and you still went ah killed while trying to cut a very ol This was a sign of a trained unde indigenousism.",
+    "semantic_facts": [
+      "The Mandi people have an emphasized way of life that includes rituals and agricultural rites with nature and the forest."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on community practice identified, but the reason for the observed phenomenon is not stated.",
+    "keywords": [
+      "mandi",
+      "farmers",
+      "indigenousism",
+      "traditional",
+      "environmental"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 59"
+    },
+    "id": "GM-AUTO-002"
+  },
+  {
+    "raw_text": "grouping these very diverse set of broad category obscures diversity. Example: the Mandi Way As described earlier, the Mandi no example banana, pineapple, wet ri paddy), cassava and more tradition traditional Mandi crops are either e profitably. According to an old farm we do not grow the crops we used no longer profitable. Now we gro ginger, mustard, soybean, cassav kinds, etc. We grow crops that b We grow boro rice (High Yieldin crops in their thaan or uplands.",
+    "semantic_facts": [
+      "The community observes traditional Mandi crops are not profitable anymore.",
+      "They grow a limited set of high-yielding crops in their thaan or uplands.",
+      "Mandi crops can be profitably farmed."
+    ],
+    "location": "thaan or uplands",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Because only limited information was available from the original paragraph.",
+    "keywords": [
+      "mandi",
+      "thaan",
+      "uplands",
+      "boro rice"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 79"
+    },
+    "id": "GM-AUTO-003"
+  },
+  {
+    "raw_text": "They buy seeds for other crops gali neighbours or traders in the use chemical fertilizers, pesticides ons or in their rice fields. They do hey grow vegetables for household eir plantations to mahajans46 when crops.",
+    "semantic_facts": [
+      "They buy seeds from neighbours or traders",
+      "They grow vegetables for household use",
+      "They plant crops in their rice fields"
+    ],
+    "location": "Trishal, Mymensingh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Limited information on specific crops and techniques used",
+    "keywords": [
+      "mandi",
+      "crops",
+      "fertilizers",
+      "pesticides",
+      "rice fields"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 82"
+    },
+    "id": "GM-AUTO-004"
+  },
+  {
+    "raw_text": "Answering Mandi farmer reported, “the Man traders to cut trees of the forest ille cash for the trial and other legal cos Keeping in mind the dangers romanticizing about indigenous pe the western world reaches the s indigenous knowledge as superstit (Mandi rice) with respect and pass species for living because it was n the Mandi agriculture with these (children of the forest) of the victimization and vulnerability tha image of Garoness.",
+    "semantic_facts": [
+      "The community recognizes the importance of preserving indigenous knowledge.",
+      "Mandi farmers are vulnerable to the loss of their traditional way of life.",
+      "The community understands the dangers of romanticizing about indigenous peoples."
+    ],
+    "location": "Adjustm Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on a limited report and may not be comprehensive.",
+    "keywords": [
+      "mandi",
+      "forest",
+      "indigenous",
+      "agriculture"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 85"
+    },
+    "id": "GM-AUTO-005"
+  }
+]

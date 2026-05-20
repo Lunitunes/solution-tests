@@ -1,0 +1,28 @@
+{
+  "pipeline_name": "pipeline_gayanuka",
+  "run_number": 1,
+  "container_name": "benchmark_pipeline_gayanuka_1_1779243834",
+  "started_at": "2026-05-20T02:23:54.914881+00:00",
+  "finished_at": "2026-05-20T02:24:43.204478+00:00",
+  "runtime_seconds": 47.155694200017024,
+  "exit_code": 0,
+  "success": true,
+  "resources": {
+    "cpus": "4",
+    "memory": "10g",
+    "gpus": "all"
+  },
+  "peak_memory_mb": 5080.064,
+  "average_memory_mb": 4328.814285714286,
+  "peak_cpu_percent": 106.49,
+  "average_cpu_percent": 91.95809523809524,
+  "peak_gpu_percent": 91.0,
+  "average_gpu_percent": 27.674418604651162,
+  "peak_gpu_memory_mb": 9946.0,
+  "average_gpu_memory_mb": 9299.32558139535,
+  "peak_gpu_power_watts": 245.54,
+  "average_gpu_power_watts": 102.5067441860465,
+  "raw_output_files": 1,
+  "raw_output_json_files": 1,
+  "raw_output_bytes": 3915
+}

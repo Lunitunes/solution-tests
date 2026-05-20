@@ -1,0 +1,20 @@
+{
+  "total_pdf_files": 2,
+  "skipped_non_pdf_files": [],
+  "runs": [
+    {
+      "source_file": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "paragraphs_found": 37,
+      "paragraphs_processed": 37,
+      "entries": 7,
+      "output_file": "8-TraditionalfarmingsystemofGarotribe_entries.json"
+    },
+    {
+      "source_file": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "paragraphs_found": 109,
+      "paragraphs_processed": 109,
+      "entries": 6,
+      "output_file": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE__1_entries.json"
+    }
+  ]
+}

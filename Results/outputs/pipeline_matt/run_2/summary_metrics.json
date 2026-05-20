@@ -1,0 +1,38 @@
+{
+  "pipeline_name": "pipeline_matt",
+  "run_number": 2,
+  "container_name": "benchmark_pipeline_matt_2_1779020409",
+  "started_at": "2026-05-17T12:20:09.030095+00:00",
+  "finished_at": "2026-05-17T12:26:35.018336+00:00",
+  "runtime_seconds": 384.83735089999936,
+  "exit_code": 0,
+  "success": true,
+  "resources": {
+    "cpus": "4",
+    "memory": "10g",
+    "gpus": "all"
+  },
+  "peak_memory_mb": 2121.728,
+  "average_memory_mb": 1943.5402840236688,
+  "peak_cpu_percent": 166.53,
+  "average_cpu_percent": 93.25130177514792,
+  "peak_gpu_percent": 97.0,
+  "average_gpu_percent": 33.11731843575419,
+  "peak_gpu_memory_mb": 10102.0,
+  "average_gpu_memory_mb": 9536.106145251397,
+  "peak_gpu_power_watts": 178.79,
+  "average_gpu_power_watts": 141.4308938547486,
+  "raw_output_files": 90,
+  "raw_output_json_files": 86,
+  "raw_output_bytes": 3588182,
+  "adapter_metrics": {
+    "raw_output_files": 90,
+    "raw_output_json_files": 86,
+    "raw_output_bytes": 3588182,
+    "total_raw_records": 0,
+    "normalized_records": 0,
+    "invalid_records": 0,
+    "duplicate_ids": 0,
+    "adapter_skipped": true
+  }
+}

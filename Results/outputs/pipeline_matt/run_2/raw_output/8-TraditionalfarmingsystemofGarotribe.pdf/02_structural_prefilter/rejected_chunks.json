@@ -1,0 +1,28 @@
+[
+  {
+    "status": "rejected",
+    "reason": "References section / bibliographic material",
+    "failed_checks": [
+      "references_section"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "file_type": "pdf",
+    "raw_text_preview": "References BBS (Bangladesh Bureau of Statistics), 1992. Bangladesh Population Cens us 1991, Zilla series: Bandarban. Ministry of planning, Government of the people’s Republics of Bangladesh, Dhaka, Bangladesh. De Wall, B. R. 1994. Using indigenous knowledge to improve agriculture and natural resource management. Human Organization. 53 (2): 123-131. Burling, R. 1997. The Strong Women of Modhupur. The University Press Limited, Dhaka1000, Bangladesh. 274p. Dwivedi A.P.1993. Forest : Non -Wood Resou",
+    "raw_text_truncated": true
+  },
+  {
+    "status": "rejected",
+    "reason": "References section / bibliographic material",
+    "failed_checks": [
+      "references_section"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p9:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "9",
+    "file_type": "pdf",
+    "raw_text_preview": "Wisdom: Indigenous Knowledge and Practices in Bangladesh . N.A. Khan (ed), BARCIK, Dhaka, 2000, pp15-21. Oviedo, G. and Maffi, K. 2000. Towand a Biocultural Approach to Conserving the Deversity of life in the World’s Eco - regions. Indigenous and traditional peoples of the world and Ecoregion conservation. PP. 4 -32.WWF, Gland, Switzerland. Rashid H.E. 1991. Geograpry of Bangladesh. Un iversity Press Limited. Dhak-1000.FAO, 1988; Land Resources Appraisal Of Bangladesh for Agricultural Developmen",
+    "raw_text_truncated": true
+  }
+]

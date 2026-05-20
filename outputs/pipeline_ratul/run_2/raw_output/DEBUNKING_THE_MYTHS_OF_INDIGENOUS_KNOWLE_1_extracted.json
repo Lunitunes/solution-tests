@@ -1,0 +1,788 @@
+[
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-001",
+    "raw_text": "Existing literature on indigenous knowledge includes three different perspectives about the relationship of indigenous knowledge with the environment and its impact on development. One view condemns indigenous knowledge because it poses a threat to the ecosystem by over exploitation of natural resources and through abusive agricultural practices.[5] Another view",
+    "semantic_facts": [
+      "Existing literature on indigenous knowledge includes three different perspectives about the relationship of indigenous knowledge with the environment and its impact on development.",
+      "One view condemns indigenous knowledge because it poses a threat to the ecosystem by over exploitation of natural resources and through abusive agricultural practices.[5] Another view"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "3"
+    },
+    "keywords": [
+      "aus",
+      "ecosystem",
+      "practice",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-002",
+    "raw_text": "6 L. Grenier, Working with indigenous knowledge: a guide for researchers . Ottawa: International Development Research Centre (IDRC), 1998; and N. Sundar, “The construction and destruction of ‘indigenous’ knowledge in India’s joint forest management programme” Indigenous Knowledge and its transformations: critical anthropological perspectives , R. Ellen, P. Parkes & A. Bicker (Eds.), Amsterdam: Harwood, 2000",
+    "semantic_facts": [
+      "6 L. Grenier, Working with indigenous knowledge: a guide for researchers .",
+      "Ottawa: International Development Research Centre (IDRC), 1998; and N. Sundar, “The construction and destruction of ‘indigenous’ knowledge in India’s joint forest management programme” Indigenous Knowledge and its transformations: critical anthropological perspectives , R. Ellen, P. Parkes & A. Bicker (Eds.), Amsterdam: Harwood, 2000"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "4"
+    },
+    "keywords": [
+      "forest",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-003",
+    "raw_text": "There were 6 (six) FGDs performed with Mandi farmers of different age and sex groups (Table 1). All FGDs used the same checklist that generated information on the current agricultural practices, their advantages and disadvantages, justification for changing the form of cultivation from swidden to wet rice and other plantation agriculture, and the Mandi’s perception of environment, agriculture and indigenous knowledge. The basic focus of these FGDs was on the current agricultural practices and their relationship with indigenous knowledge and environment. Age and sex differentiated data revealed differences of opinion and even of facts and experiences.[9] All of the participants were married. The males started their agricultural activities only after their marriage when they moved into the wife’s or her parents’ house.",
+    "semantic_facts": [
+      "All FGDs used the same checklist that generated information on the current agricultural practices, their advantages and disadvantages, justification for changing the form of cultivation from swidden to wet rice and other plantation agriculture, and the Mandi’s perception of environment, agriculture and indigenous knowledge.",
+      "The basic focus of these FGDs was on the current agricultural practices and their relationship with indigenous knowledge and environment."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "6"
+    },
+    "keywords": [
+      "cultivat",
+      "farm",
+      "rice",
+      "practice",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-004",
+    "raw_text": "> 9 For example, male and female participants differed about who used to cut the trees during jhum. Males said they used to cut the trees but the females of the same age group reported that during the British rule, the forest department used to cut the trees for auction. Both could be true, but such differences of opinion could never be revealed if different sex groups were not contrasted.",
+    "semantic_facts": [
+      "Males said they used to cut the trees but the females of the same age group reported that during the British rule, the forest department used to cut the trees for auction."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "6"
+    },
+    "keywords": [
+      "jhum",
+      "forest"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-CT-005",
+    "raw_text": "The Mandi are a distinct ethnic group with unique physical features, social, cultural and economic practices. Physically they are closer to the South East Asians than South Asians. In the recent past, they used to have slash and burn agriculture but now mostly cultivate wet rice in the low-lying lands of the Madhupur forest tract (Figure 1). They often grow cash crops like pineapple, banana, etc. on their higher lands. Although their rice agriculture hardly differs from their Bangali neighbors, Mandi women continue to use agricultural knowledge and practices learned during the slash and burn period in their homestead gardens. The strength and openness of the Mandi women is one of the most appealing features of the group.[14]",
+    "semantic_facts": [
+      "The Mandi are a distinct ethnic group with unique physical features, social, cultural and economic practices.",
+      "In the recent past, they used to have slash and burn agriculture but now mostly cultivate wet rice in the low-lying lands of the Madhupur forest tract (Figure 1).",
+      "They often grow cash crops like pineapple, banana, etc. on their higher lands.",
+      "Although their rice agriculture hardly differs from their Bangali neighbors, Mandi women continue to use agricultural knowledge and practices learned during the slash and burn period in their homestead gardens."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "7"
+    },
+    "keywords": [
+      "banana",
+      "pineapple",
+      "homestead",
+      "forest",
+      "crop",
+      "cultivat"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-006",
+    "raw_text": "> 11 Other ethnonyms are: Garo and Mande. Bangalis tend to call them Garo. Though for the Garos, “Garo” is a outsiders’ word, not their own and since their experience with outsiders has sometimes been unhappy, they resent the term Garo. I use the word ‘Mandi’ to refer to this group because they use it. The word ‘Mandi’ like many other indigenous names means human being.",
+    "semantic_facts": [
+      "I use the word ‘Mandi’ to refer to this group because they use it."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Low",
+    "confidence_note": "Stated tentatively in source with uncertain frequency or scope",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "7"
+    },
+    "keywords": [
+      "aus"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-007",
+    "raw_text": "The Mandis constitute less than one tenth of one per cent of the population in Bangladesh, a tiny minority among more than one hundred fifty million Bangladeshis. Inevitably, the Bangalis have a far larger presence in the day-today life of the Mandis than Mandis have in the lives of Bangalis. Historically, the Mandi did not own land and whatever land they now hold in possession, they do so without any ownership documents. Their indigenous identity is a major development dilemma that generated a debate around the concept.",
+    "semantic_facts": [
+      "Historically, the Mandi did not own land and whatever land they now hold in possession, they do so without any ownership documents."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "8"
+    },
+    "keywords": []
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-SA-008",
+    "raw_text": "A very early definitio[16] of indigenous technical knowledge regards this knowledge as the result of a general intellectual process of creating order out of disorder and not simply as a response to practical human needs.[17] Indigenous knowledge is the unique, traditional, local knowledge existing within and developed around the specific conditions of women and men localized for generations to a particular geographic area. Such knowledge systems are cumulative, representing generations of experiences, careful observations, and trial-and-error experiments. New knowledge is continuously added to this system of knowledge[18] Some are more specific in defining indigenous knowledge as local environmental knowledge (knowledge of plants, animals, soils and other natural components) with practical applications.[19]",
+    "semantic_facts": [
+      "A very early definitio[16] of indigenous technical knowledge regards this knowledge as the result of a general intellectual process of creating order out of disorder and not simply as a response to practical human needs.[17]",
+      "Indigenous knowledge is the unique, traditional, local knowledge existing within and developed around the specific conditions of women and men localized for generations to a particular geographic area."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "9"
+    },
+    "keywords": [
+      "soil",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-009",
+    "raw_text": "The Mandi self image reflects the difference between the image they wish to convey to outsiders (front stage) and the image they have of themselves (backstage). In backstage discourse, Mandi present their identity first as primitive fixed by birth and tied with nature in a deterministic and inflexible way. Secondly, their identity is of a ‘pure tribe’ loosing its distinct culture through ‘feeling Garo, acting Bangali’ image. However, in the public image of the Mandi in national, international media, politics and public debates the Mandis emphasize the following: first, they have outgrown their primordial tribal identity and became modern , second, the Mandis as proud minority have been victimized by economic and political developments and, third, they are inextricably linked with nature and so cannot live without forests.[27]",
+    "semantic_facts": [
+      "However, in the public image of the Mandi in national, international media, politics and public debates the Mandis emphasize the following: first, they have outgrown their primordial tribal identity and became modern , second, the Mandis as proud minority have been victimized by economic and political developments and, third, they are inextricably linked with nature and so cannot live without forests.[27]"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "12"
+    },
+    "keywords": [
+      "forest"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-010",
+    "raw_text": "After the independence of Pakistan in 1947 from British rule, Madhupur was declared a reserve forest in 1952 and a national park in 1961.[28] However, in 1971 with the establishment of Bangladesh, the Forest Department banned the Mandi from entry and usage of the uplands or forest coverage ( chala ). The Mandi were forced to remain within the low-lying lands of the tract, which were also khas[29] land. Legally, citizens do not have any possession or usage right to this type of land. They can only use these with government permission. However, both the Mandi and Bangali inhabitants of Madhupur tract considered that their usage of the land gave them disposal right. They even transferred, sold and inherited such land without possessing any Record of Rights (ROR) issued by proper government authority. They do it in two ways: first, secretly continuing jhum in the upland tracts despite opposition from the government forces. The other is through creating a new self-image as indigenous community victimized by the majority. The first presents us with how the tribalist discourse works for the Mandi and the second one shows how the indigenousim works.",
+    "semantic_facts": [
+      "However, in 1971 with the establishment of Bangladesh, the Forest Department banned the Mandi from entry and usage of the uplands or forest coverage ( chala ).",
+      "The Mandi were forced to remain within the low-lying lands of the tract, which were also khas[29] land.",
+      "They can only use these with government permission.",
+      "However, both the Mandi and Bangali inhabitants of Madhupur tract considered that their usage of the land gave them disposal right."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "13"
+    },
+    "keywords": [
+      "sal",
+      "jhum",
+      "chala",
+      "forest"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-CT-011",
+    "raw_text": "Farmers participating in the FGDs reported that they were engaged in wet rice cultivation and fruit and vegetable plantations like their neighboring Bangalis. According to their account, they stopped their generation-old jhum cultivation and switched to ‘modern’ cultivation techniques for the following reasons: the government-imposed ban restricted Mandi’s access to the forests of Madhupur, increased Mandi population put extra pressure on jhum land and yield, increased need for more profitable crop production led to search for new production techniques, and social and technological changes made modern cultivation techniques easier to adopt.",
+    "semantic_facts": [
+      "Farmers participating in the FGDs reported that they were engaged in wet rice cultivation and fruit and vegetable plantations like their neighboring Bangalis.",
+      "According to their account, they stopped their generation-old jhum cultivation and switched to ‘modern’ cultivation techniques for the following reasons: the government-imposed ban restricted Mandi’s access to the forests of Madhupur, increased Mandi population put extra pressure on jhum land and yield, increased need for more profitable crop production led to search for new production techniques, and social and technological changes made modern cultivation techniques easier to adopt."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "13"
+    },
+    "keywords": [
+      "jhum",
+      "forest",
+      "crop",
+      "cultivat",
+      "farm",
+      "rice"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-012",
+    "raw_text": "Jhum formally ended at the end of Pakistani regime when Madhupur was declared a ‘reserved forest’ and the Mandi were forbidden to enter the forest. It was not until the liberation of Bangladesh that the ban actually took effect.",
+    "semantic_facts": [
+      "Jhum formally ended at the end of Pakistani regime when Madhupur was declared a ‘reserved forest’ and the Mandi were forbidden to enter the forest."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "14"
+    },
+    "keywords": [
+      "jhum",
+      "forest"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-013",
+    "raw_text": "In sum, indigenous subsistence practices which have emerged from poverty and insufficient resources were regarded as wasteful by the modernists. This continued until recently when the western scholars became interested in traditional knowledge. This was partly because of the failure of top-down development schemes and the crisis in the high modernist projects of science and technology envisioned by the western scholars.[31]",
+    "semantic_facts": [
+      "In sum, indigenous subsistence practices which have emerged from poverty and insufficient resources were regarded as wasteful by the modernists.",
+      "This continued until recently when the western scholars became interested in traditional knowledge."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "14"
+    },
+    "keywords": [
+      "aus",
+      "practice",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-014",
+    "raw_text": "Indigenous knowledge is now seen as a way to preserve nature and environment because traditional, indigenous or primitive people are in some kind of idyllic",
+    "semantic_facts": [
+      "Indigenous knowledge is now seen as a way to preserve nature and environment because traditional, indigenous or primitive people are in some kind of idyllic"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "14"
+    },
+    "keywords": [
+      "aus",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-RP-015",
+    "raw_text": "35 Agro-chemical, pharmaceutical, food and seed industry that is termed as the life industry—all share common interest for indigenous knowledge due to scientific and economic benefits. Since the US Supreme Court ruled in 1980 that a human made strain of microorganism could be considered a patentable product, the life industry had become interested in indigenous knowledge. After this rule, regulated and unregulated bio-prospecting in the South became possible in a profitable way.",
+    "semantic_facts": [
+      "35 Agro-chemical, pharmaceutical, food and seed industry that is termed as the life industry—all share common interest for indigenous knowledge due to scientific and economic benefits.",
+      "Since the US Supreme Court ruled in 1980 that a human made strain of microorganism could be considered a patentable product, the life industry had become interested in indigenous knowledge."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Seasonal forecasting practices",
+    "category": "Rain Prediction",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "15"
+    },
+    "keywords": [
+      "rain",
+      "seed",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-SO-016",
+    "raw_text": "The Mandi farmers possessed a vast amount of knowledge about their land, crops, climate change, tree coverage and crop production. They learned techniques of agriculture through ancestral teaching and, in recent years, from Bangali neighbors, NGOs and extension workers. However, to my surprise, when asked they said they did not consider these as knowledge.[37]",
+    "semantic_facts": [
+      "The Mandi farmers possessed a vast amount of knowledge about their land, crops, climate change, tree coverage and crop production."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "16"
+    },
+    "keywords": [
+      "climate",
+      "crop",
+      "farm",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-017",
+    "raw_text": "They have given up their traditional way of shifting cultivation to the newer agricultural practices and had to learn and adjust with the newer agriculture. As",
+    "semantic_facts": [
+      "They have given up their traditional way of shifting cultivation to the newer agricultural practices and had to learn and adjust with the newer agriculture."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "16"
+    },
+    "keywords": [
+      "shifting cultivation",
+      "cultivat",
+      "practice"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-018",
+    "raw_text": "such, they possess knowledge about both forms of agricultural practices. However, they did not regard this as indigenous knowledge. The respondents of the study claimed that knowledge comes from books and they did not have knowledge. This points to two things: first, the western concept of ‘knowledge’ had a different meaning to the Mandi. Secondly, indigenous knowledge represents an empirically untenable dichotomy based on the representation of the ‘indigenous’ through western lenses.",
+    "semantic_facts": [
+      "such, they possess knowledge about both forms of agricultural practices.",
+      "The respondents of the study claimed that knowledge comes from books and they did not have knowledge."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "17"
+    },
+    "keywords": [
+      "pond",
+      "practice",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-SA-019",
+    "raw_text": "The front stage discourse about the Mandi conception of knowledge and relationship about environment is similarly exemplified by the portrayal of old agriculture as inherently environment-friendly by younger Mandi males. According to the oldest respondents, during the ‘days of jhum’ site selection for cultivation was based on the slopes of land and soil fertility. The latter was ascertained by the abundance of earth-worms in the land. Moreover, due to the British government imposed ban on cutting of sal trees, the presence of smaller number of sal trees in the particular piece of land to be used for jhum was an important deciding factor. Not so surprisingly, according to one of the most educated participants of the FGDs, the rationale for such taboo emerged from the Mandi consciousness about their environment rather than the regulations of the British rulers against cutting sal trees. This reflects how an educated Mandi reinforces the ‘children of the forest’ image as the front stage discourse of the Mandi.",
+    "semantic_facts": [
+      "Not so surprisingly, according to one of the most educated participants of the FGDs, the rationale for such taboo emerged from the Mandi consciousness about their environment rather than the regulations of the British rulers against cutting sal trees.",
+      "This reflects how an educated Mandi reinforces the ‘children of the forest’ image as the front stage discourse of the Mandi."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "17"
+    },
+    "keywords": [
+      "sal",
+      "jhum",
+      "soil",
+      "forest",
+      "cultivat",
+      "pond"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-020",
+    "raw_text": "…farmers used to make decision about the sites for jhum based on the dreams they had after performing the site selection rituals. If you were asked not to cut a tree in your dream and you still went ahead – terrible things would happen. Someone got killed while trying to cut a very old sacred tree in a nearby village.",
+    "semantic_facts": [
+      "…farmers used to make decision about the sites for jhum based on the dreams they had after performing the site selection rituals."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "17"
+    },
+    "keywords": [
+      "jhum",
+      "farm",
+      "ritual"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-021",
+    "raw_text": "The Mandi use their indigenous identity to unite as a group that provide them with the political platform to struggle for their rights as indigenous people in the era of global attention to their indigenous identity as ‘children of the forest’. However, in the next section, I show why indigenous knowledge, in particular, after being criticized for over a decade, is still important in both local, national and international agenda for development of the indigenous communities, including the Mandi of Bangladesh.",
+    "semantic_facts": [
+      "The Mandi use their indigenous identity to unite as a group that provide them with the political platform to struggle for their rights as indigenous people in the era of global attention to their indigenous identity as ‘children of the forest’."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "18"
+    },
+    "keywords": [
+      "forest",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-022",
+    "raw_text": "Studying indigenous knowledge has a vantage point from the political ecology approach.[39] Political ecology opened up the category of environment to explore its multi-form representations. One way to approach this environment is to examine knowledge of the environment and why and how particular forms of knowledge predominate. Critiques of indigenous knowledge argued that it is outlandish for any knowledge to be forever marked or fixed as 'indigenous' or 'western'.[40] In fact the same knowledge can be classified one way or the other, depending on the interests it serves, the purposes for which it is harnessed, or the manner in which it is generated. Western scientific knowledge and the procedures of generating such knowledge serve western interests. To privilege this over other forms of knowledge and procedures of knowledge generation (indigenous) is ethnocentric and reductionist.",
+    "semantic_facts": [
+      "Studying indigenous knowledge has a vantage point from the political ecology approach.[39] Political ecology opened up the category of environment to explore its multi-form representations.",
+      "One way to approach this environment is to examine knowledge of the environment and why and how particular forms of knowledge predominate."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "18"
+    },
+    "keywords": [
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-023",
+    "raw_text": "for bio-prospecting for herbal medicine and many more. In the process of organizing, recording and separating the so-called useful indigenous knowledge, many local and national non-governmental organizations become involved and the remote indigenous habitat also opens up for their operation of ‘sustainable development’.",
+    "semantic_facts": [
+      "In the process of organizing, recording and separating the so-called useful indigenous knowledge, many local and national non-governmental organizations become involved and the remote indigenous habitat also opens up for their operation of ‘sustainable development’."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "19"
+    },
+    "keywords": [
+      "medicine",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-024",
+    "raw_text": "Therefore, the concept of indigenous knowledge in its romantic view implies a system that is static and outside history because dividing indigenous from nonindigenous knowledge obscures power relations, interactions and contestation between them. The concept of indigenous knowledge, therefore, glosses over differences in self-interest as differences in knowledge and represents political challenges of authority and rights as a pedagogical challenge to reveal unrecorded indigenous knowledge.[44]",
+    "semantic_facts": [
+      "Therefore, the concept of indigenous knowledge in its romantic view implies a system that is static and outside history because dividing indigenous from nonindigenous knowledge obscures power relations, interactions and contestation between them.",
+      "The concept of indigenous knowledge, therefore, glosses over differences in self-interest as differences in knowledge and represents political challenges of authority and rights as a pedagogical challenge to reveal unrecorded indigenous knowledge.[44]"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "20"
+    },
+    "keywords": [
+      "aus",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-025",
+    "raw_text": "Different communities residing even in the same ecological environment can have different indigenous knowledge bases, or different interpretations of the similar knowledge or practices. As such, demarking the territory of the concept, indigenous knowledge becomes problematic. Two tribal groups in Sarawak, Malaysia, had different reaction to timber logging when both were aware of the harmful affects of logging on their sacred environment.[45] When one group resisted excessive timber logging to save their homes, the other not only accepted such logging but also were involved in it. The second group was obligated to respect their elites who supported the timber merchants. Therefore,",
+    "semantic_facts": [
+      "Two tribal groups in Sarawak, Malaysia, had different reaction to timber logging when both were aware of the harmful affects of logging on their sacred environment.[45] When one group resisted excessive timber logging to save their homes, the other not only accepted such logging but also were involved in it.",
+      "The second group was obligated to respect their elites who supported the timber merchants."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "20"
+    },
+    "keywords": [
+      "timber",
+      "practice",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-CT-026",
+    "raw_text": "As described earlier, the Mandi now grow what the majority Bangalis grow for example banana, pineapple, wet rice, papaya instead of the Mi-mandi (Mandi paddy), cassava and more traditional jhum crops. This is because most of their traditional Mandi crops are either extinct or are cultivated by the Bangalis more profitably. According to an old farmer in Gayra,",
+    "semantic_facts": [
+      "As described earlier, the Mandi now grow what the majority Bangalis grow for example banana, pineapple, wet rice, papaya instead of the Mi-mandi (Mandi paddy), cassava and more traditional jhum crops.",
+      "This is because most of their traditional Mandi crops are either extinct or are cultivated by the Bangalis more profitably."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "21"
+    },
+    "keywords": [
+      "banana",
+      "cassava",
+      "aus",
+      "pineapple",
+      "jhum"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-CT-027",
+    "raw_text": "we do not grow the crops we used to grow during the jhum cultivation as those are no longer profitable. Now we grow wet rice three times a year; banana, pineapple, ginger, mustard, soybean, cassava, jute, papaya, vegetables and fruits of different kinds, etc. We grow crops that bring more profit or meet our consumption needs. We grow boro rice (High Yielding Variety) in the naama or low lands and other crops in their thaan or uplands.",
+    "semantic_facts": [
+      "We grow boro rice (High Yielding Variety) in the naama or low lands and other crops in their thaan or uplands."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "21"
+    },
+    "keywords": [
+      "ginger",
+      "banana",
+      "cassava",
+      "boro",
+      "pineapple",
+      "mustard"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-SA-028",
+    "raw_text": "Many other traditional agricultural roles of the Mandi farmers have changed or become obsolete due to the new farming technology they have now adopted. For example, their traditional role of preserving their own seeds is no longer relevant since they get rice seeds from the government owned Bangladesh Agriculture Development Corporation (BADC). They buy seeds for other crops like fruits and vegetables from either Bangali neighbours or traders in the marketplace. They also reported that they use chemical fertilizers, pesticides and hormones though only in their plantations or in their rice fields. They do not use these in kitchen gardens or where they grow vegetables for household consumption.",
+    "semantic_facts": [
+      "For example, their traditional role of preserving their own seeds is no longer relevant since they get rice seeds from the government owned Bangladesh Agriculture Development Corporation (BADC).",
+      "They buy seeds for other crops like fruits and vegetables from either Bangali neighbours or traders in the marketplace.",
+      "They also reported that they use chemical fertilizers, pesticides and hormones though only in their plantations or in their rice fields.",
+      "They do not use these in kitchen gardens or where they grow vegetables for household consumption."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "21"
+    },
+    "keywords": [
+      "crop",
+      "farm",
+      "rice",
+      "seed",
+      "pest"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-CT-029",
+    "raw_text": "Recently, most Mandi farmers lease out their plantations to mahajans[46] when they cannot afford all the input costs for the crops. Supendra (50) one of my key informants, leased out his land to Mahajan for 7 years for only Taka 50,000 (Bangladesh currency) in 2006, because he ‘did not have enough money for input costs’. This contrasts with the perceptions of the Bangali farmers in another part of the country. Many Bangali farmers from Trishal, Mymensingh",
+    "semantic_facts": [
+      "Recently, most Mandi farmers lease out their plantations to mahajans[46] when they cannot afford all the input costs for the crops."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "21"
+    },
+    "keywords": [
+      "aus",
+      "7 year",
+      "crop",
+      "farm"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-030",
+    "raw_text": "cultivated their own land even in the face of declining yields and financial disadvantages rather than leasing out.[47]",
+    "semantic_facts": [
+      "cultivated their own land even in the face of declining yields and financial disadvantages rather than leasing out.[47]"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "22"
+    },
+    "keywords": [
+      "cultivat",
+      "yield"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-CT-031",
+    "raw_text": "The decision to produce a crop was influenced by factors like cost of living and financial strength of the household. Mandi farmers chose the crops that had most potential for better yields and prices. They would grow rice for their own consumption and sell any excess. In the case of banana or pineapple plantations, they would prefer bananas over pineapple as bananas have a shorter growth period (9 months) than pineapple (18 months). Soybean, mustard, indigo also have similar advantages, as banana and Mandi farmers are interested to grow these crops.",
+    "semantic_facts": [
+      "Mandi farmers chose the crops that had most potential for better yields and prices.",
+      "They would grow rice for their own consumption and sell any excess.",
+      "In the case of banana or pineapple plantations, they would prefer bananas over pineapple as bananas have a shorter growth period (9 months) than pineapple (18 months).",
+      "Soybean, mustard, indigo also have similar advantages, as banana and Mandi farmers are interested to grow these crops."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "22"
+    },
+    "keywords": [
+      "banana",
+      "pineapple",
+      "ananas",
+      "mustard"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-PU-032",
+    "raw_text": "Keeping in mind the dangers of high yielding varieties, I realize that romanticizing about indigenous people as in idyllic harmony with nature while the western world reaches the stars is as ethnocentric as it is to neglect indigenous knowledge as superstition. All the respondents described mi-Mandi (Mandi rice) with respect and passion but none was convinced to produce those species for living because it was not a sustainable option today. Discussion on the Mandi agriculture with these farmers was full of front stage images (children of the forest) of the Mandis. This also described the Garo victimization and vulnerability that supports the theory about the front stage image of Garoness.[48]",
+    "semantic_facts": [
+      "All the respondents described mi-Mandi (Mandi rice) with respect and passion but none was convinced to produce those species for living because it was not a sustainable option today.",
+      "Discussion on the Mandi agriculture with these farmers was full of front stage images (children of the forest) of the Mandis."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "22"
+    },
+    "keywords": [
+      "aus",
+      "forest",
+      "farm",
+      "rice",
+      "yield",
+      "pond"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-RP-033",
+    "raw_text": "the soil, water, rainfall and trees. Mandi seeds had almost become extinct from the Madhupur forest area. The participants said since they no longer cultivate those crops they did not find any reason to save the seeds. This reveals a very significant point that the Mandi are no more (or less) environmentally conscious than the farmers of non-indigenous origin. Just as during crop selection the farmers would select to grow the crop that had shorter growth period and lower input cost and higher price in the market. In such decisions, environment is a minor issue. However, looking at it from a macro political ecology point of view, this loss of bio-diversity is non-repairable for our ecology.",
+    "semantic_facts": [
+      "Mandi seeds had almost become extinct from the Madhupur forest area.",
+      "The participants said since they no longer cultivate those crops they did not find any reason to save the seeds.",
+      "Just as during crop selection the farmers would select to grow the crop that had shorter growth period and lower input cost and higher price in the market."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Seasonal forecasting practices",
+    "category": "Rain Prediction",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "23"
+    },
+    "keywords": [
+      "rain",
+      "rainfall",
+      "soil",
+      "forest",
+      "crop",
+      "cultivat"
+    ]
+  },
+  {
+    "id": "MK-AUTO-DEBUNKING-THE-FA-034",
+    "raw_text": "The most important effect is a political one. Investigating who uses this database, shows clearly that the IDIs benefit the most and communities the least. This is more so because the local knowledge when coded and recorded and archived in national research centers, no longer remains the same knowledge nor is it the property of the people from whom it was collected. Therefore, they can easily be exploited by the bio-prospecting of multinational pharmaceuticals and other life industries, the third component of Cluster 1 (Figure 3).",
+    "semantic_facts": [
+      "Investigating who uses this database, shows clearly that the IDIs benefit the most and communities the least.",
+      "This is more so because the local knowledge when coded and recorded and archived in national research centers, no longer remains the same knowledge nor is it the property of the people from whom it was collected."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "25"
+    },
+    "keywords": [
+      "aus",
+      "knowledge"
+    ]
+  }
+]

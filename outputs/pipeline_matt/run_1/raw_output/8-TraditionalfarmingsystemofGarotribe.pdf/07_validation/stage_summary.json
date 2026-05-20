@@ -1,0 +1,7 @@
+{
+  "stage": "validation",
+  "input_entries": 44,
+  "accepted_entries": 27,
+  "rejected_chunks": 17,
+  "validation_errors": 24
+}

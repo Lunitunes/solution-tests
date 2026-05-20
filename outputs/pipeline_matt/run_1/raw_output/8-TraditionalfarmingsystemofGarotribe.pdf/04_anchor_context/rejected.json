@@ -1,0 +1,171 @@
+[
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "S."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Uddin1 , R."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Ahmed1, M."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "F."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "K."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Khan1, M."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "A."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "S."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "A."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Khan1, and M."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s012",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "S."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "anchor_text": "2)."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Aman and Aus rice."
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental Knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text": "In practicing traditional farming and regulating other livelihood activities the Garo tribe had developed indigenous knowledge of their own which was transmitted from generation to generation."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental Conservation'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text": "Consideri ng the present findings it is concluded that the indigenous knowledge of Garo tribes is helpful for the conservation of natural resources."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Traditional farming practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "Garos managed their plain land and homestead since time immemorial."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: empty",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "raw_text": "Traditional farming system There are three types of farming system found in the study area practiced by Garo community namely plain land agricultural cultivation, homestead Agroforestry, and participatory Agroforestry."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "The plain land is generally used for rain fed crop e.g."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "For Boro cultivation, they kept the land weed free at least for 40 -45 days."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: empty",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0002::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- • All dissolute fertilizer are broadcasted before ploughing and laddering the land • If the land is infertile, 30% urea fertilizer is broadcast in 7 -10 days"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "Then rice is collected from the rice strict."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Crop yield data'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "The production rate of Boro rice yield is 6 tons per hector."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "Planting materials Garo use seed, seedling and vegetative propagules to generate the plant in their home garden."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practice'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s013",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "After consuming the fruits they sow the seeds."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0002::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "Planting pattern Most of the Garo were found to"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: empty",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text": "Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text": "Every Garo participant gets one hectares land year to year as a renewable basis."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text": "Garo participant follows the agrisilvicultural system in this forest land ."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Community selection criteria'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text": "In case of Garo tribe poor, landless, and Garo households adjacent to the project area were selected as participants."
+  }
+]

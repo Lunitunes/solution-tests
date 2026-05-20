@@ -1,0 +1,7 @@
+{
+  "stage": "candidate_comparison",
+  "enabled": true,
+  "input_candidates": 145,
+  "candidates_accepted": 63,
+  "candidates_rejected": 82
+}

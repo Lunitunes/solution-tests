@@ -12,12 +12,12 @@ venv/
 env/
 
 # Benchmark outputs
-logs/
-outputs/
-benchmark_results/
-Results/
-build.log
-*-build.log
+# logs/
+# outputs/
+# benchmark_results/
+# Results/
+# build.log
+# *-build.log
 
 # Pipeline-generated artifacts
 pipelines/*/output/

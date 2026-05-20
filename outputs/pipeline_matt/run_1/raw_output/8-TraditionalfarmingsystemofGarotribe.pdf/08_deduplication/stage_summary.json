@@ -1,0 +1,5 @@
+{
+  "stage": "deduplication",
+  "input_entries": 27,
+  "duplicate_candidate_pairs": 0
+}

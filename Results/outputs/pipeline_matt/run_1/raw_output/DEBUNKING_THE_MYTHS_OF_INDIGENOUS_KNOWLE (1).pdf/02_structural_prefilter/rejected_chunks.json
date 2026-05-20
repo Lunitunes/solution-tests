@@ -1,0 +1,38 @@
+[
+  {
+    "status": "rejected",
+    "reason": "Author affiliation or document metadata",
+    "failed_checks": [
+      "author_affiliation_or_metadata"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p1:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text": "Watts (eds.), Violent Environment , New York: Cornell University Press, 2001 2 P.A. Walker, Political Ecology: Where is the ecology? Progress in Human Geography, Vol. 29, No. 1, 2005, p. 74"
+  },
+  {
+    "status": "rejected",
+    "reason": "Author affiliation or document metadata",
+    "failed_checks": [
+      "author_affiliation_or_metadata"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p2:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "Brookfield (Eds.), Land degradation and society . London: Methuen, 1987, pp. 13-17. 4 L. Gezon & S. Paulsen, ‘Pl ace, Power, Difference’ in Political Ecology across Spaces, Scales and Social Groups ; S. Paulson, L. Gezon & M. Watts (Eds.), New Jersey: Rutgers University Press, 2005, p. 2. 5 M.R. Dove. “The life cycle of indigenous knowledge, and the case of Natural Rubber anthropological perspectives R. Ellen, P. Parkes, A. Bicker (Eds.). Amsterdam:"
+  },
+  {
+    "status": "rejected",
+    "reason": "Author affiliation or document metadata",
+    "failed_checks": [
+      "author_affiliation_or_metadata"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "file_type": "pdf",
+    "raw_text": "The word ‘environment’ itself was not a significant part of Mandi lives. However, the Mandi farmers recognized and identified their relationships with 47 S. Luthfa, “Structural Ad justment Policy, Agriculture and Pauperization in Bangladesh”, The Social Science Review, The Dhaka University Studies Part D, Vol. 12, No. 1, 2004. 48 E. Bal, They Ask if We Eat Frogs, 2000"
+  }
+]

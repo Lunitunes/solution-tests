@@ -1,0 +1,3 @@
+timestamp,cpu_percent,memory_usage,memory_limit,memory_percent,net_io,block_io
+2026-05-17T12:40:14.872216+00:00,359.1,89296732.16,10737418240.0,0.83,910B / 84B,0B / 0B
+2026-05-17T12:40:16.943171+00:00,0.0,0.0,0.0,0.0,0B / 0B,0B / 0B

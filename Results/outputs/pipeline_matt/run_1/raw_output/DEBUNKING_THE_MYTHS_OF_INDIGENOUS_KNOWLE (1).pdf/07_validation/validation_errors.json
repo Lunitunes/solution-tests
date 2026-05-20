@@ -1,0 +1,37 @@
+[
+  {
+    "entry_id": "MK-CL-001",
+    "field": "category",
+    "error": "invalid value 'Environmental Knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-001",
+    "field": "knowledge_type",
+    "error": "invalid value 'Traditional agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-001",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-006",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-006",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-008",
+    "field": "knowledge_type",
+    "error": "invalid value 'Environmental knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-008",
+    "field": "category",
+    "error": "invalid value 'Climate and Environmental Change'"
+  }
+]

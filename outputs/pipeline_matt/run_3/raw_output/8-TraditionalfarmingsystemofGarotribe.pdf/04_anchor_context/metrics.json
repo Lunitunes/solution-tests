@@ -1,0 +1,8 @@
+{
+  "stage": "anchor_context",
+  "context_window": 1,
+  "input_paragraphs": 16,
+  "sentences_detected": 158,
+  "sentences_rejected_noise": 13,
+  "candidates_created": 145
+}

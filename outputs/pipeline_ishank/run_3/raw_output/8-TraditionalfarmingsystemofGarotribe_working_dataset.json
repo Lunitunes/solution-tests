@@ -1,0 +1,180 @@
+[
+  {
+    "raw_text": "The m livelihood activities of Garos are agricultu practices in the plain land, homestead and in forestland. They follow plough cultivation plain land for transplanting rice. But t managed their homesteads and forest land agroforestry system namely a",
+    "semantic_facts": [
+      "Garos manage their plain land homestead since time immemorial",
+      "They use an agrosilvipasto system for their agroforestry practices"
+    ],
+    "location": "Department of Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Because the information is from community practice and does not contain external references",
+    "keywords": [
+      "agriculture",
+      "plough",
+      "homestead",
+      "mandi",
+      "agroforestry"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 7"
+    },
+    "id": "GM-AUTO-001"
+  },
+  {
+    "raw_text": "The former two are associated with their o knowledge and activities and later associated with forest department Plain land Agriculture Topographically the area characterized by the large plane tract exc some tillas. The plain land is generally u for rain fed crop e.g. Aman and Aus ri Sometime the gentle slope between the til is used for growing maize, groundn mustard by applying minimum tillage. Slo around the tilla land are protected by rais hedges which also reduce the velocity of water reaching the plain land.",
+    "semantic_facts": [
+      "The community practices traditional environmental observations and agricultural adaptation strategies.",
+      "They know about the characteristics of plain land agriculture in the area.",
+      "The community applies minimum tillage for growing certain crops."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on community practice, which may not be comprehensive or up-to-date.",
+    "keywords": [
+      "mandi",
+      "rainfed",
+      "tillage",
+      "agriculture"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 15"
+    },
+    "id": "GM-AUTO-002"
+  },
+  {
+    "raw_text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- · All dissolute fertilizer are broadcasted before ploughing and laddering the · If the land is infertile, 30% urea fertilizer is broadcast in 7-10 days",
+    "semantic_facts": [
+      "Garo households follow specific rules for fertilizing their lands.",
+      "They use dissolute fertilizer before ploughing and laddering.",
+      "Infertile land receives 30% urea fertilizer after 7-10 days."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on community practice, but the accuracy of the rules is not verified.",
+    "keywords": [
+      "fertilizer",
+      "urea",
+      "land",
+      "ploughing",
+      "laddering",
+      "mandi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 20"
+    },
+    "id": "GM-AUTO-003"
+  },
+  {
+    "raw_text": "Paddy is harvested when 80% ripped. Then rice is collected from the r strict. The green straw is not dried in the s immediately. It is stored in a heap for days to increase chemical content and fo value in it. Rice is dried in the sun and kep the storeroom. The production rate of B rice yield is 6 tons per hector. Homestead Agroforestry Home garden farming system is ancient and widespread agroforestry syste Garo tribe follows agrosilvipastoral system their homesteads. There are three m components of this system namely tre crops and livestocks.",
+    "semantic_facts": [
+      "The community follows an agrosilvipastoral system to increase chemical content in rice.",
+      "Rice is stored for days after harvesting to enhance its value.",
+      "Homestead Agroforestry Home garden farming systems are ancient and widespread among the Garo tribe"
+    ],
+    "location": "the",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "This knowledge is based on community practice and observations.",
+    "keywords": [
+      "mandi",
+      "agroforestry",
+      "homestead",
+      "farming",
+      "system"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 22"
+    },
+    "id": "GM-AUTO-004"
+  },
+  {
+    "raw_text": "Land preparation for tree species is very similar to the establishment of forest tree plantation (viz. spot clearing- staking-hole digging). But for crops the preparation is more thorough and involves tillage operations. In general the purpose of field preparation is to provide a proper biophysical environment for the crops. Garo use seed, seedling and vegetative propagules to generate the plant in their home garden. They broadcast or put the seeds in a certain place and watering. After germination watering continued and keeps it free from goat and other cattle. Sometimes they throw the seeds after consuming the fruits.",
+    "semantic_facts": [
+      "The Garo use seed, seedling, and vegetative propagules to generate plants in their home garden.",
+      "They broadcast or put seeds in a certain place and watering."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Low",
+    "confidence_note": "Limited information available on Garo practices",
+    "keywords": [
+      "seeds",
+      "gardening",
+      "mandi",
+      "tillage"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 23"
+    },
+    "id": "GM-AUTO-005"
+  },
+  {
+    "raw_text": "The land which was occupied by the encroachers and on which agricultural crops are practiced is mainly selected for the woodlot plantation. Total area of woodlot plantation is 100 hectares and total number of the participants is 100. Every Garo participant gets one hectare land year to year as a renewable basis. Garo participant follows the agrisilvicultural system in this forest land.",
+    "semantic_facts": [
+      "The community selects this forest land for woodlot plantation",
+      "Garo participants follow an agrisilvicultural system"
+    ],
+    "location": "this forest land",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Community practice identified as High confidence",
+    "keywords": [
+      "mandi",
+      "woodlot",
+      "agrisilvicultural",
+      "forest land",
+      "renewable"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 29"
+    },
+    "id": "GM-AUTO-006"
+  },
+  {
+    "raw_text": "The indigenous people living in the upla area of our country depends on available lo natural resources to meet their needs respect to their agricultural production, ca rearing, food and medicine. They are natural protector of our forest. By adopt Agroforestry and participatory fores program, the hilly people again prove th willingness to save the forest in the stu area. Though they are managing their far well by their indigenous knowledge a management techniques, but there is modern farming technology and broad cre facilities. They are also facing a lot problems during cultivation, agroforestry a participation in joint forest management.",
+    "semantic_facts": [
+      "They depend on natural resources for agricultural production",
+      "They manage their land using indigenous knowledge",
+      "They have limited access to modern farming technology"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "Limited access to modern facilities.",
+    "confidence_level": "Medium",
+    "confidence_note": "The community's knowledge and practices are not fully documented.",
+    "keywords": [
+      "agroforestry",
+      "mandi",
+      "indigenous",
+      "farming",
+      "traditional"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 34"
+    },
+    "id": "GM-AUTO-007"
+  }
+]

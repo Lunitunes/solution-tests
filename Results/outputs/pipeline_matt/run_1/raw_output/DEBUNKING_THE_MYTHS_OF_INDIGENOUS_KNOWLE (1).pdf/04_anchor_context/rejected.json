@@ -1,0 +1,28 @@
+[
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "2.1."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "2004; P."
+  }
+]

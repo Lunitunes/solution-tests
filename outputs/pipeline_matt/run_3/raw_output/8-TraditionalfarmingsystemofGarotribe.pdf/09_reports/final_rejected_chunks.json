@@ -1,0 +1,1864 @@
+[
+  {
+    "status": "rejected",
+    "reason": "References section / bibliographic material",
+    "failed_checks": [
+      "references_section"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "file_type": "pdf",
+    "raw_text_preview": "References BBS (Bangladesh Bureau of Statistics), 1992. Bangladesh Population Cens us 1991, Zilla series: Bandarban. Ministry of planning, Government of the people’s Republics of Bangladesh, Dhaka, Bangladesh. De Wall, B. R. 1994. Using indigenous knowledge to improve agriculture and natural resource management. Human Organization. 53 (2): 123-131. Burling, R. 1997. The Strong Women of Modhupur. The University Press Limited, Dhaka1000, Bangladesh. 274p. Dwivedi A.P.1993. Forest : Non -Wood Resou",
+    "raw_text_truncated": true
+  },
+  {
+    "status": "rejected",
+    "reason": "References section / bibliographic material",
+    "failed_checks": [
+      "references_section"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p9:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "9",
+    "file_type": "pdf",
+    "raw_text_preview": "Wisdom: Indigenous Knowledge and Practices in Bangladesh . N.A. Khan (ed), BARCIK, Dhaka, 2000, pp15-21. Oviedo, G. and Maffi, K. 2000. Towand a Biocultural Approach to Conserving the Deversity of life in the World’s Eco - regions. Indigenous and traditional peoples of the world and Ecoregion conservation. PP. 4 -32.WWF, Gland, Switzerland. Rashid H.E. 1991. Geograpry of Bangladesh. Un iversity Press Limited. Dhak-1000.FAO, 1988; Land Resources Appraisal Of Bangladesh for Agricultural Developmen",
+    "raw_text_truncated": true
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text_preview": "Indigenous communities care much about their surrounding environment and employ a variety of systems and practices to deal with land resources, wild life plants and water etc. (Ovedeo, 2000). The Garo tribe have an ethnic identity are no exception. The latest record of ethnic groups in Bangladesh gives the number as 27 distributed in the various regions of Bangladesh (BBS, 1992). However, according to Khaleque (1995) the number of ethnic groups was 21. Garo is one of them. Khan (1998) reported t",
+    "paragraph_best_score": 0.5383,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text_preview": "We explored the techniques of traditional farming system of Garo tribe. The purpose of this study is to provide insights of the indigenous knowledge of Garos practiced on plain land, homestead and forest land management that would be useful to the agricultural department, relevant non -government organization, and forest department in the efforts to support their livelihoods. Material and Methods: The study was conducted in Durgapur upazila (sub-district) of Netrokona district, Bangladesh. Durga",
+    "paragraph_best_score": 0.5378,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "raw_text_preview": "Results and Discussion We revealed the total number of Garo households in our study site was 100. Family sizes were comparatively big ranging from 4 to 11 people as most of the families were combined. Average household size was 6.5. Fifty three p ercent of the total population was male and the remaining was female. The literacy rate of the Garo was satisfactory. We found the literacy rate 74%. Among them highest percentage was in primary level (45%) followed by secondary (17%) and higher seconda",
+    "paragraph_best_score": 0.5064,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text_preview": "These are as follows- • Each participant is granted usufruct right over 1 hectares forest land on a year to year renewable basis. • Agricultural inputs in Agroforestry model viz. forest tree seedling, crop seeds, fruits seedling, fertilizer, insecticides given free of cost to the participant by the forest department. • If any participant fails to satisfy the conditions set by the forest department, forest department holds the right to nullify the contract at any stage of contract tenure. • F",
+    "paragraph_best_score": 0.4566,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text_preview": "The participants get several technical supports from forest department. Proper training on how to plant and maintain the plantation is given to them by the forest department. Planting materials such as fertilizer, stick, strings are also provided to them. The forest department does protection from pest, disease and mortality and vacancy filling.",
+    "paragraph_best_score": 0.5048,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "S."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Uddin1 , R."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Ahmed1, M."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "F."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "K."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Khan1, M."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "A."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "S."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "A."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Khan1, and M."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s012",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "S."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "anchor_text": "2)."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Aman and Aus rice."
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s013",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Rahman2 1Department of Forestry, Shahjalal University of Science and Technology, Sylhet -3114, Bangladesh, 2Department of Agroforestry, Hajee Mohammad Danesh Science and Technology University, Dinajpur -5200, Bangladesh.",
+    "best_score": 0.5038,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s015",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "For this purpose an exploratory study was conducted in two villages namely Fulbari and Nollapara inhabited by both local people and Garo tribe.",
+    "best_score": 0.5631,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s016",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Primary informations we re collected thr ough households interview by a semi -structured questionnaire.",
+    "best_score": 0.2704,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s017",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "A total of 40 Garo households out of 100 were interviewed.",
+    "best_score": 0.4461,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s018",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Average family size of Garo tribe in the study area was 6.5.",
+    "best_score": 0.5676,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s019",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Overall, 53% of the total population was male and t he remaining was female .",
+    "best_score": 0.3005,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "In case of forestland management they share their knowledge with forest department through participatory management.",
+    "best_score": 0.3952,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "However, government and non -governmental supports were needed for the improvement of their indigenous knowledges.",
+    "best_score": 0.3992,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "INTRODUCTION Traditional knowledge and life style of the indigenous people have close link with nature.",
+    "best_score": 0.5113,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Traditional knowledge is also a fundamental component of natural resource manage ment.",
+    "best_score": 0.461,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "indigenous knowledge is the local knowledge unique to a society, community or culture.",
+    "best_score": 0.4722,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "But they managed the forestland from 1990 associated with forest department of Bangladesh.",
+    "best_score": 0.4584,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "They cultivate rice in the plain land and different vegetable, spices, timber, livestock in their home garden.",
+    "best_score": 0.5776,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Except salt and oil they produced most of their daily necessities.",
+    "best_score": 0.4066,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "They collecte d fodder, fuelwood, timber, medicinal drugs, and agricultural implements from the forest (Dwivedi, 1993).",
+    "best_score": 0.5395,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "The study was conducted in Fulbari and Nollapara villages within the Durgapur upazila of Netrakona district.",
+    "best_score": 0.443,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s012",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Till now, no extensive study has been car ried out to document the traditional farming system of Garos.",
+    "best_score": 0.5542,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Soil pH varies from 6 to 6.5 (Rashid, 1991).",
+    "best_score": 0.5274,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "We purposively selected Durgapur upazila of Netrakona district as maximum number of Garo tribe lived in this upazila.",
+    "best_score": 0.5038,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "We collected the list of Garo villages from Durgapur upazila statistics office.",
+    "best_score": 0.5767,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Two v illages namely Fulbari and Nollapara were selected randomly.",
+    "best_score": 0.2668,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "A total of 40 households were selected randomly for interviewing.",
+    "best_score": 0.3201,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Sampling intensity was 40%.",
+    "best_score": 0.2938,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Data were collected both by the interview and fro m direct observation during a long period of nine months from October’05 to June’06.",
+    "best_score": 0.3486,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "We used a semi structured questionnaire for households interviewing focusing on the traditional farming system.",
+    "best_score": 0.4394,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "On each topic the respondents were free to express his/her views.",
+    "best_score": 0.3113,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "anchor_text": "Overall 45% and 25% of households were fall under middle and rich category respectively (Fig.",
+    "best_score": 0.4255,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "anchor_text": "Household interviews indicated that for most people, monthly expenditures exceeded their income.",
+    "best_score": 0.3142,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "The former two are associated with their own knowledge and activities and later is associated with forest department of Bangladesh.",
+    "best_score": 0.4786,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Plain land Agriculture Topographically the area is characterized by the large plane tract except some tillas.",
+    "best_score": 0.5326,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Procedure of growing seedling The place where light and air is available and free from floodwater is suitable for nursery bed.",
+    "best_score": 0.57,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "The total area is fragmented into several unit plots, which are 125cm × 1000cm.",
+    "best_score": 0.2659,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "These seed are broadcasted on the nursery bed.",
+    "best_score": 0.4946,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "This is done in such a way that there would no damage in roots and shoots.",
+    "best_score": 0.442,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Seedlings are sowed in line about 25cm spacing from row to row and 15cm spacing about seedling to seedling.",
+    "best_score": 0.5158,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Weeding is done by rotary w eeder.",
+    "best_score": 0.5162,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s013",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "If there is any shortage of water, production will be low and even damages the crops.",
+    "best_score": 0.5619,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s014",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "To obtain maximum production equal water level irrigation is done by proper l eveling of the land.",
+    "best_score": 0.5611,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "About 175 harmful insects are found i n paddy field among them 20 -30 species are seriously harmful and 15 species are found all the year round.",
+    "best_score": 0.4903,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "The green straw is not dried in the sun immediately.",
+    "best_score": 0.4688,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "It is stored in a heap for 5 -6 days to increase chemical content and food value in it.",
+    "best_score": 0.4597,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Rice is dried in the sun and kept in the storeroom.",
+    "best_score": 0.4873,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s014",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "There are three main components of this system namely trees, crops and livestocks.",
+    "best_score": 0.5383,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Field Preparation Land preparation for tree species is very similar to the establishment of forest tree plantation (viz. spot clearing - staking-hole digging).",
+    "best_score": 0.4975,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "B ut for crops the preparation is more thorough and involves tillage operations.",
+    "best_score": 0.4837,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "In general the purpose of field preparation is to provide a proper biophysical environment for the crops.",
+    "best_score": 0.4544,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "After germination watering continued and keeps it free from goat and other cattle.",
+    "best_score": 0.5369,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Some trees are grown from vegetative propagules for budding grafting and cutting.",
+    "best_score": 0.4641,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Sometimes they collect vegetative propagules which produced from root viz.",
+    "best_score": 0.4501,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Teak, Sal, Taro and banana etc.",
+    "best_score": 0.4637,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Sources of planting materials Food and fruit s producing species are mostly originated from seed which is collected from their home garden.",
+    "best_score": 0.5714,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s012",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Sometimes they collect improved variety of fruits from their neighbors.",
+    "best_score": 0.5797,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0002::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "In case of exotics and timber producing sp ecies they use seedling which are collected from market.",
+    "best_score": 0.4754,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "follow traditional planting pattern.",
+    "best_score": 0.5066,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "They always make their house south facing in order to ensure maximum sunlight and wind.",
+    "best_score": 0.5656,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "They also do it in order to keep their rooms free from water from the Kal baishaki storm, which always comes from North West direction.",
+    "best_score": 0.5475,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Vegetables (climbing) were planted usually east and south side of their house.",
+    "best_score": 0.5527,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "They follow weeding operation in time when they had no agricultural works in the field.",
+    "best_score": 0.5641,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Their family members do weeding operation.",
+    "best_score": 0.55,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "The timing of harvesti ng agricultural crops could spell the difference between success and failure.",
+    "best_score": 0.4784,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Most horticultural crops are harvested by priming i.e. harvesting the crops at its peak physiological maturity.",
+    "best_score": 0.4935,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Participatory Forestry The territory of the Durgapur tract is almost plain but there are some tillas in the boarder l ine areas.",
+    "best_score": 0.4769,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "The tillas are under the protection of the forest department.",
+    "best_score": 0.464,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "This woodlot plantation was started in 1990 an d still it is going on successfully.",
+    "best_score": 0.4083,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Local forest department, settlers and the Garo are the key component of this program.",
+    "best_score": 0.5474,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "The land which was occupied by the encroachers and on which agricultural crops are practiced is mainly selected for the woodlot plan tation.",
+    "best_score": 0.4561,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Total area of woodlot plantation is 100 hectares and total number of the participants is 100.",
+    "best_score": 0.5089,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "There are two components namely tree and crops in this agroforestry system.",
+    "best_score": 0.5457,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "They plant different types of tree and crops species in confined land.",
+    "best_score": 0.5569,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "Most common medicinal and horticultural species are Neem, Bohera and pineapple papaya respectively.",
+    "best_score": 0.4979,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "They ge t whole benefit from the medicinal and horticultural species.",
+    "best_score": 0.5261,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "Few years ago this area was full of forest trees.",
+    "best_score": 0.5004,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "Terms of participation in participatory Forestry The local landless and small farmers living in and around the project area and encroacher were selected as participants.",
+    "best_score": 0.4326,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "Participatory Agroforestry approach is a continuous process.",
+    "best_score": 0.443,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s009",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "anchor_text": "Both forest department and participants follow some terms and conditions.",
+    "best_score": 0.3863,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "Conclusion The indigenous people living in the upland area of our country depends on available local natural resources to meet their needs in respect to their agricultural production, cattle rearing, food and medicine.",
+    "best_score": 0.5546,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "They are the natural protector of our forest.",
+    "best_score": 0.5473,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "By adopting Agroforestry and participatory forestry program, the hilly people again prove their willingness to save the forest in the study area.",
+    "best_score": 0.4586,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "Though they are managing their farms well by their indigenous knowledge a nd management techniques, but there is no modern farming technology and broad credit facilities.",
+    "best_score": 0.4491,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "They are also facing a lot of problems during cultivation, agroforestry and participation in joint forest management.",
+    "best_score": 0.5023,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "So, it is needed to solve their problems and provide more credit facilities by government and non -government organizations.",
+    "best_score": 0.2714,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "Modern suitable technology on agroforestry should introduce to them and motivate them to adopt it, which ultimately increase their income, uplift lifestyle and samely reduce their dependency on forest for their livelihoods that save the forest.",
+    "best_score": 0.5683,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Traditional farming system of Garo tribe in Netrokona district of Bangladesh M.",
+    "context_text": "Traditional farming system of Garo tribe in Netrokona district of Bangladesh M. S.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000::s014",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Abstract: This article explores the indigenous knowledge of traditional farming system of Garos on plain land, homestead and forestland with the objective of assessing its role in conserving the natural resources.",
+    "context_text": "Rahman2 1Department of Forestry, Shahjalal University of Science and Technology, Sylhet -3114, Bangladesh, 2Department of Agroforestry, Hajee Mohammad Danesh Science and Technology University, Dinajpur -5200, Bangladesh. Abstract: This article explores the indigenous knowledge of traditional farming system of Garos on plain land, homestead and forestland with the objective of assessing its role in conserving the natural resources. For this purpose an exploratory study was conducted in two villages namely Fulbari and Nollapara inhabited by both local people and Garo tribe.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental Knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text": "In practicing traditional farming and regulating other livelihood activities the Garo tribe had developed indigenous knowledge of their own which was transmitted from generation to generation."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "We found that Garo tribe applied their indigenous knowledge o n plain land and homestead management.",
+    "context_text": "In practicing traditional farming and regulating other livelihood activities the Garo tribe had developed indigenous knowledge of their own which was transmitted from generation to generation. We found that Garo tribe applied their indigenous knowledge o n plain land and homestead management. They mainly adopted Agroforestry farming technique for their early income and livelihoods.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Consideri ng the present findings it is concluded that the indigenous knowledge of Garo tribes is helpful for the conservation of natural resources.",
+    "context_text": "In case of forestland management they share their knowledge with forest department through participatory management. Consideri ng the present findings it is concluded that the indigenous knowledge of Garo tribes is helpful for the conservation of natural resources. However, government and non -governmental supports were needed for the improvement of their indigenous knowledges.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "keywords_count_invalid"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "anchor_text": "Keywords: Indigenous knowledge, farming system, agroforestry, Garo tribe.",
+    "context_text": "However, government and non -governmental supports were needed for the improvement of their indigenous knowledges. Keywords: Indigenous knowledge, farming system, agroforestry, Garo tribe. INTRODUCTION Traditional knowledge and life style of the indigenous people have close link with nature.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "Garos have th eir own traditional knowledge to manage natural resources for their livelihoods.",
+    "context_text": "indigenous knowledge is the local knowledge unique to a society, community or culture. Garos have th eir own traditional knowledge to manage natural resources for their livelihoods. The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor",
+      "keywords_count_invalid"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "They follow plough cultivation in plain land for transpl anting rice.",
+    "context_text": "The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland. They follow plough cultivation in plain land for transpl anting rice. But they managed their homesteads and forest land as agroforestry system namely agrosilvipastoral system and agrisilvicultural system respectively.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Traditional farming practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "Garos managed their plain land and homestead since time immemorial."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Demographic information'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "There were five villages in where Garos are dominant."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "anchor_text": "We found 100 Garo households in these two villages.",
+    "context_text": "Two v illages namely Fulbari and Nollapara were selected randomly. We found 100 Garo households in these two villages. A total of 40 households were selected randomly for interviewing.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "keywords_count_invalid"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "The plain land is generally used for rain fed crop e.g."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "But flo od free area is suitable for high yielding rice cultivation in monsoon.",
+    "context_text": "All land in the study area is suitable for paddy cultivation. But flo od free area is suitable for high yielding rice cultivation in monsoon. Procedure of growing seedling The place where light and air is available and free from floodwater is suitable for nursery bed.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "The land is prepared for nursery bed by plou ghing, watering and laddering and made it very soft and muddy.",
+    "context_text": "Procedure of growing seedling The place where light and air is available and free from floodwater is suitable for nursery bed. The land is prepared for nursery bed by plou ghing, watering and laddering and made it very soft and muddy. The total area is fragmented into several unit plots, which are 125cm × 1000cm.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "Proper watering is done in the seedbed.",
+    "context_text": "These seed are broadcasted on the nursery bed. Proper watering is done in the seedbed. The drain is filled with water.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s005",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "anchor_text": "The drain is filled with water.",
+    "context_text": "Proper watering is done in the seedbed. The drain is filled with water. After 6 -7 days interval they dragged the seedbed for 2-3 days.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001::s010",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "For Boro cultivation, they kept the land weed free at least for 40 -45 days."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: empty",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0002::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- • All dissolute fertilizer are broadcasted before ploughing and laddering the land • If the land is infertile, 30% urea fertilizer is broadcast in 7 -10 days"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "after planting the seedling. • If the crop is used for seed, the amount of the fertilizer is reduced into about 20%. • In acidic soil, Murate of Potash is broadcasted.",
+    "context_text": "after planting the seedling. • If the crop is used for seed, the amount of the fertilizer is reduced into about 20%. • In acidic soil, Murate of Potash is broadcasted. For Boro rice cultivation in haor or low land, Urea (135kg), TSP (200kg), Potash (70kg), Zipsum (60kg) and Zinc Sulphate (10kg) is used per hectors.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "For Boro rice cultivation in haor or low land, Urea (135kg), TSP (200kg), Potash (70kg), Zipsum (60kg) and Zinc Sulphate (10kg) is used per hectors.",
+    "context_text": "after planting the seedling. • If the crop is used for seed, the amount of the fertilizer is reduced into about 20%. • In acidic soil, Murate of Potash is broadcasted. For Boro rice cultivation in haor or low land, Urea (135kg), TSP (200kg), Potash (70kg), Zipsum (60kg) and Zinc Sulphate (10kg) is used per hectors. About 175 harmful insects are found i n paddy field among them 20 -30 species are seriously harmful and 15 species are found all the year round.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "keywords_count_invalid"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s006",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Paddy is harvested when 80% are ripped.",
+    "context_text": "Sometimes insecticides are applied for the removal of the pests and insects. Paddy is harvested when 80% are ripped. Then rice is collected from the rice strict.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Crop yield data'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s011",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "The production rate of Boro rice yield is 6 tons per hector."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000::s013",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "anchor_text": "Garo tribe follows agrosilvipastoral system in their homesteads.",
+    "context_text": "Homestead Agroforestry Home garden farming system is an ancient and widespread agroforestry system. Garo tribe follows agrosilvipastoral system in their homesteads. There are three main components of this system namely trees, crops and livestocks.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "keywords_count_invalid"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "Planting materials Garo use seed, seedling and vegetative propagules to generate the plant in their home garden."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practice'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001::s013",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "After consuming the fruits they sow the seeds."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0002::s002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "Planting pattern Most of the Garo were found to"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Garo households practices diff erent cultural operation in their homesteads.",
+    "context_text": "Vegetables (climbing) were planted usually east and south side of their house. Garo households practices diff erent cultural operation in their homesteads. They follow weeding operation in time when they had no agricultural works in the field.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000::s012",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "If it is fodde r species, the weeds are collected for their cattle.",
+    "context_text": "Weeds are used as mulch if they are herb and not used as fodder. If it is fodde r species, the weeds are collected for their cattle. In case of vegetable if any insect attack occurs they use ash to prevent those.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "To be sure about the maturity of trees, the farmers observed by st riking them with the back of the dao.",
+    "context_text": "Most horticultural crops are harvested by priming i.e. harvesting the crops at its peak physiological maturity. To be sure about the maturity of trees, the farmers observed by st riking them with the back of the dao. When they heard somewhat metallic sounds, they confirmed about the maturity of the plants.",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Farming Practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002::s003",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text": "Every Garo participant gets one hectares land year to year as a renewable basis."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002::s004",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "anchor_text": "Garo participant follows the agrisilvicultural system in this forest land .",
+    "context_text": "Every Garo participant gets one hectares land year to year as a renewable basis. Garo participant follows the agrisilvicultural system in this forest land .",
+    "reason": "LLM accepted output failed grounding/schema checks",
+    "failed_checks": [
+      "llm_postcheck_failed",
+      "raw_text_not_grounded_in_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Community selection criteria'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000::s007",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text": "In case of Garo tribe poor, landless, and Garo households adjacent to the project area were selected as participants."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000::s008",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "anchor_text": "Further research is strongly encouraged in this regard for other villages dominated by Garo tribe.",
+    "context_text": "Modern suitable technology on agroforestry should introduce to them and motivate them to adopt it, which ultimately increase their income, uplift lifestyle and samely reduce their dependency on forest for their livelihoods that save the forest. Further research is strongly encouraged in this regard for other villages dominated by Garo tribe.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  }
+]

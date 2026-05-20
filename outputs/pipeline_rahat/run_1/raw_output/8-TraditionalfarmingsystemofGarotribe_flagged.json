@@ -1,0 +1,49 @@
+[
+  {
+    "id": "FLAGGED-001",
+    "raw_text": "J. Agrofor. Environ. Vol 1 - Issue 1, 2017\nThe former two are associated with their own are broadcasted on the nursery bed. Proper\nknowledge and activities and later is watering is done in the seedbed. The drain is\nassociated with forest department of filled with water. After 6-7 days interval they\nBangladesh. dragged the seedbed for 2-3 days.\nPlain land Agriculture Pricking and planting of seedling\nTopographically the area is The seedbed is wetted about 10-12\ncharacterized by the large plane tract except hours before pricking the seedling. This is\nsome tillas. The plain land is generally used done in such a way that there would no\nfor rain fed crop e.g. Aman and Aus rice. damage in roots and shoots. Seedlings are\nSometime the gentle slope between the tillas sowed in line about 25cm spacing from row\nis used for growing maize, groundnut, to row and 15cm spacing about seedling to\nmustard by applying minimum tillage. Slopes seedling.\naround the tilla land are protected by raising\nhedges which also reduce the velocity of the Cultural practices\nwater reaching the plain land. All land in the For Boro cultivation, they kept the\nstudy area is suitable for paddy cultivation. land weed free at least for 40-45 days.\nBut flood free area is suitable for high Weeding is done by rotary weeder. On an\nyielding rice cultivation in monsoon. average, 120 cm water is applied for the\nlifetime of the Boro rice cultivation. If there\nProcedure of growing seedling is any shortage of water, production will be\nThe place where light and air is low and even damages the crops. To obtain\navailable and free from floodwater is suitable maximum production equal water level\nfor nursery bed. The land is prepared for irrigation is done by proper leveling of the\nnursery bed by ploughing, watering and land. The rate of the fertilizer depends on the\nladdering and made it very soft and muddy. fertility of the land, season and the type of\nThe total area is fragmented into several unit rice. To improve the effectiveness and utility\nplots, which are 125cm × 1000cm. In of the fertilizer the following rules are\nbetween the two units 50cm wide and 20 cm followed by Garo households-\ndeep drain is prepared for draining, watering, • All dissolute fertilizer are broadcasted\nand taking care of seedling. Seeds are poured before ploughing and laddering the\nloosely into the sack and remain it for 3-4 land\ndays by covering it with straw. After 3-4 days • If the land is infertile, 30% urea\nnew shoots come out from seeds. These seed fertilizer is broadcast in 7-10 days",
+    "semantic_facts": [
+      "The former two are associated with their own",
+      "Plain land Agriculture Pricking and planting of seedling"
+    ],
+    "location": "Modhupur, Tangail, Bangladesh",
+    "knowledge_type": "",
+    "category": "",
+    "exceptions": "not_applicable",
+    "confidence_level": "Medium",
+    "confidence_note": "Single observation from field survey 2003.",
+    "source": {
+      "citation": "Unknown source.",
+      "page": "4"
+    },
+    "keywords": [],
+    "_verification_issues": [
+      "FAIL 9: category '' invalid",
+      "FAIL 10: knowledge_type '' invalid"
+    ]
+  },
+  {
+    "id": "FLAGGED-002",
+    "raw_text": "J. Agrofor. Environ. Vol 1 - Issue 1, 2017\nafter planting the seedling. Land preparation for tree species is\n• If the crop is used for seed, the very similar to the establishment of forest tree\namount of the fertilizer is reduced into plantation (viz. spot clearing- staking-hole\nabout 20%. digging). But for crops the preparation is\n• In acidic soil, Murate of Potash is more thorough and involves tillage\nbroadcasted. operations. In general the purpose of field\nFor Boro rice cultivation in haor or low land, preparation is to provide a proper biophysical\nUrea (135kg), TSP (200kg), Potash (70kg), environment for the crops.\nZipsum (60kg) and Zinc Sulphate (10kg) is Planting materials\nused per hectors. About 175 harmful insects Garo use seed, seedling and\nare found in paddy field among them 20-30 vegetative propagules to generate the plant in\nspecies are seriously harmful and 15 species their home garden. They broadcast or put the\nare found all the year round. About 13% Boro seeds in a certain place and watering. After\ncrops are destroyed by the insects attack. germination watering continued and keeps it\nSometimes insecticides are applied for the free from goat and other cattle. Sometimes\nremoval of the pests and insects. they throw the seeds after consuming the\nfruits. Some trees are grown from vegetative\nHarvesting propagules for budding grafting and cutting.\nPaddy is harvested when 80% are Sometimes they collect vegetative propagules\nripped. Then rice is collected from the rice which produced from root viz. Teak, Sal,\nstrict. The green straw is not dried in the sun Taro and banana etc.\nimmediately. It is stored in a heap for 5-6\ndays to increase chemical content and food Sources of planting materials\nvalue in it. Rice is dried in the sun and kept in Food and fruits producing species\nthe storeroom. The production rate of Boro are mostly originated from seed which is\nrice yield is 6 tons per hector. collected from their home garden. Sometimes\nHomestead Agroforestry they collect improved variety of fruits from\nHome garden farming system is an their neighbors. After consuming the fruits\nancient and widespread agroforestry system. they sow the seeds. In case of exotics and\nGaro tribe follows agrosilvipastoral system in timber producing species they use seedling\ntheir homesteads. There are three main which are collected from market.\ncomponents of this system namely trees,\ncrops and livestocks. Planting pattern\nField Preparation Most of the Garo were found to",
+    "semantic_facts": [
+      "After planting the seedling.",
+      "Land preparation for tree species is"
+    ],
+    "location": "Modhupur, Tangail, Bangladesh",
+    "knowledge_type": "",
+    "category": "",
+    "exceptions": "not_applicable",
+    "confidence_level": "",
+    "confidence_note": "Confidence assigned as  based on field observation in source.",
+    "source": {
+      "citation": "Unknown source.",
+      "page": "5"
+    },
+    "keywords": [],
+    "_verification_issues": [
+      "FAIL 7: confidence_level '' invalid",
+      "FAIL 9: category '' invalid",
+      "FAIL 10: knowledge_type '' invalid"
+    ]
+  }
+]

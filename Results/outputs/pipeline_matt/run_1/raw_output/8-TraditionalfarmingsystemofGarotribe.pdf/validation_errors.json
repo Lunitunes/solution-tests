@@ -1,0 +1,122 @@
+[
+  {
+    "entry_id": "MK-CL-001",
+    "field": "category",
+    "error": "invalid value 'Environmental Knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-003",
+    "field": "category",
+    "error": "invalid value 'Environmental Conservation'"
+  },
+  {
+    "entry_id": "MK-CL-003",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "knowledge_type",
+    "error": "invalid value 'Traditional farming practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "confidence_note",
+    "error": "empty"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-012",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-014",
+    "field": "confidence_note",
+    "error": "empty"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "knowledge_type",
+    "error": "invalid value 'Crop yield data'"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "category",
+    "error": "invalid value 'Agriculture'"
+  },
+  {
+    "entry_id": "MK-CL-017",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-017",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-019",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practice'"
+  },
+  {
+    "entry_id": "MK-CL-019",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-019",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-028",
+    "field": "confidence_note",
+    "error": "empty"
+  },
+  {
+    "entry_id": "MK-CL-028",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-028",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-028",
+    "field": "knowledge_type",
+    "error": "invalid value 'Community selection criteria'"
+  },
+  {
+    "entry_id": "MK-CL-028",
+    "field": "category",
+    "error": "invalid value 'Farming and Community'"
+  }
+]

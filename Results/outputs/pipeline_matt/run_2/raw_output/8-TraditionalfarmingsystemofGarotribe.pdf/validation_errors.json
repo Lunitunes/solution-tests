@@ -1,0 +1,122 @@
+[
+  {
+    "entry_id": "MK-CL-001",
+    "field": "category",
+    "error": "invalid value 'Farming and Livelihoods'"
+  },
+  {
+    "entry_id": "MK-CL-003",
+    "field": "category",
+    "error": "invalid value 'Environmental Conservation'"
+  },
+  {
+    "entry_id": "MK-CL-003",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "knowledge_type",
+    "error": "invalid value 'Traditional farming practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-005",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-005",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-013",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "knowledge_type",
+    "error": "invalid value 'Fertilizer application for Boro rice cultivation'"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "category",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-016",
+    "field": "confidence_note",
+    "error": "empty"
+  },
+  {
+    "entry_id": "MK-CL-018",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-018",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-018",
+    "field": "knowledge_type",
+    "error": "invalid value 'Crop yield data'"
+  },
+  {
+    "entry_id": "MK-CL-018",
+    "field": "category",
+    "error": "invalid value 'Agriculture'"
+  },
+  {
+    "entry_id": "MK-CL-019",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-019",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-020",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practice'"
+  },
+  {
+    "entry_id": "MK-CL-020",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-020",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-030",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-030",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-030",
+    "field": "knowledge_type",
+    "error": "invalid value 'Community selection criteria'"
+  },
+  {
+    "entry_id": "MK-CL-030",
+    "field": "category",
+    "error": "invalid value 'Cultural knowledge'"
+  }
+]

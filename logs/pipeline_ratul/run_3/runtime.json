@@ -1,0 +1,15 @@
+{
+  "pipeline_name": "pipeline_ratul",
+  "run_number": 3,
+  "container_name": "benchmark_pipeline_ratul_3_1779022893",
+  "started_at": "2026-05-17T13:01:33.003276+00:00",
+  "finished_at": "2026-05-17T13:02:04.587922+00:00",
+  "runtime_seconds": 29.826180699999895,
+  "exit_code": 0,
+  "success": true,
+  "resources": {
+    "cpus": "4",
+    "memory": "10g",
+    "gpus": "all"
+  }
+}

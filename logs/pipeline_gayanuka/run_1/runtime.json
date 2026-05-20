@@ -1,0 +1,15 @@
+{
+  "pipeline_name": "pipeline_gayanuka",
+  "run_number": 1,
+  "container_name": "benchmark_pipeline_gayanuka_1_1779243834",
+  "started_at": "2026-05-20T02:23:54.914881+00:00",
+  "finished_at": "2026-05-20T02:24:43.204478+00:00",
+  "runtime_seconds": 47.155694200017024,
+  "exit_code": 0,
+  "success": true,
+  "resources": {
+    "cpus": "4",
+    "memory": "10g",
+    "gpus": "all"
+  }
+}

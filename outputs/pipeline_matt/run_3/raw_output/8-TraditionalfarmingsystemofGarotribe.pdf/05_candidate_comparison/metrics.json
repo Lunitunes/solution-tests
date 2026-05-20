@@ -1,0 +1,8 @@
+{
+  "stage": "candidate_comparison",
+  "sentence_relevance_threshold": 0.58,
+  "input_candidates": 145,
+  "candidates_accepted": 63,
+  "candidates_rejected": 82,
+  "average_anchor_score": 0.5752
+}

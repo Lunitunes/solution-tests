@@ -1,0 +1,6 @@
+{
+  "stage": "structural_prefilter",
+  "input_chunks": 23,
+  "accepted_chunks": 21,
+  "rejected_chunks": 2
+}

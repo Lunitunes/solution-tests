@@ -1,0 +1,50 @@
+[
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental Knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "Methodology Ethnographic research on agricultural practices, indigenous knowledge and environment of the Mandi was conducted in two villages named Beribaid and Gayrabaid of Madhupur in Tangail district of Bangladesh in summer of 2005 and 2007."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Traditional agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "My interviews generated information about the Mandi agriculture and indigenous knowledge including sifting cultivation, the history of use of modern farming methods among the Mandi, and the current mode of agriculture and their perception of the relationship between agriculture and the environment."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "file_type": "pdf",
+    "raw_text": "We grow boro rice (High Yielding Variety) in the naama or low lands and other crops in their thaan or uplands."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "file_type": "pdf",
+    "raw_text": "Mandi seeds had almost become extinct from the Madhupur forest area."
+  }
+]

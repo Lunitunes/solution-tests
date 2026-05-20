@@ -1,0 +1,77 @@
+[
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text_preview": "Indigenous communities care much about their surrounding environment and employ a variety of systems and practices to deal with land resources, wild life plants and water etc. (Ovedeo, 2000). The Garo tribe have an ethnic identity are no exception. The latest record of ethnic groups in Bangladesh gives the number as 27 distributed in the various regions of Bangladesh (BBS, 1992). However, according to Khaleque (1995) the number of ethnic groups was 21. Garo is one of them. Khan (1998) reported t",
+    "paragraph_best_score": 0.5383,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text_preview": "We explored the techniques of traditional farming system of Garo tribe. The purpose of this study is to provide insights of the indigenous knowledge of Garos practiced on plain land, homestead and forest land management that would be useful to the agricultural department, relevant non -government organization, and forest department in the efforts to support their livelihoods. Material and Methods: The study was conducted in Durgapur upazila (sub-district) of Netrokona district, Bangladesh. Durga",
+    "paragraph_best_score": 0.5378,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "raw_text_preview": "Results and Discussion We revealed the total number of Garo households in our study site was 100. Family sizes were comparatively big ranging from 4 to 11 people as most of the families were combined. Average household size was 6.5. Fifty three p ercent of the total population was male and the remaining was female. The literacy rate of the Garo was satisfactory. We found the literacy rate 74%. Among them highest percentage was in primary level (45%) followed by secondary (17%) and higher seconda",
+    "paragraph_best_score": 0.5064,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text_preview": "These are as follows- • Each participant is granted usufruct right over 1 hectares forest land on a year to year renewable basis. • Agricultural inputs in Agroforestry model viz. forest tree seedling, crop seeds, fruits seedling, fertilizer, insecticides given free of cost to the participant by the forest department. • If any participant fails to satisfy the conditions set by the forest department, forest department holds the right to nullify the contract at any stage of contract tenure. • F",
+    "paragraph_best_score": 0.4566,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text_preview": "The participants get several technical supports from forest department. Proper training on how to plant and maintain the plantation is given to them by the forest department. Planting materials such as fertilizer, stick, strings are also provided to them. The forest department does protection from pest, disease and mortality and vacancy filling.",
+    "paragraph_best_score": 0.5048,
+    "paragraph_threshold": 0.55
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "entry_id": "MK-CL-001",
+    "field": "category",
+    "error": "invalid value 'Environmental Knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-001",
+    "field": "knowledge_type",
+    "error": "invalid value 'Traditional knowledge about agriculture and environment'"
+  },
+  {
+    "entry_id": "MK-CL-001",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-003",
+    "field": "category",
+    "error": "invalid value 'Environmental Knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-003",
+    "field": "confidence_note",
+    "error": "empty"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "knowledge_type",
+    "error": "invalid value 'Agricultural practices'"
+  },
+  {
+    "entry_id": "MK-CL-004",
+    "field": "category",
+    "error": "invalid value 'Farming Practices'"
+  },
+  {
+    "entry_id": "MK-CL-005",
+    "field": "knowledge_type",
+    "error": "invalid value 'Traditional cultural knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-005",
+    "field": "category",
+    "error": "invalid value 'Cultural Knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-005",
+    "field": "knowledge_type",
+    "error": "invalid value 'Environmental knowledge'"
+  },
+  {
+    "entry_id": "MK-CL-005",
+    "field": "category",
+    "error": "invalid value 'Climate and Environmental Change'"
+  }
+]

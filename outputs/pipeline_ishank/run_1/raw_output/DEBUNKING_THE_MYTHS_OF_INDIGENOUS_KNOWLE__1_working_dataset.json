@@ -1,0 +1,207 @@
+[
+  {
+    "raw_text": "13 h unique physical features, social, they are closer to the South East , they used to have slash and burn ice in the low-lying lands of the n grow cash crops like pineapple, their rice agriculture hardly differs men continue to use agricultural he slash and burn period in their ess of the Mandi women is one of ike their neighbors, more than 90 the presence of educated Christian have high level of literacy. going debate about some community’s alis tend to call them Garo.",
+    "semantic_facts": [
+      "they are closer to the South East ",
+      "they grow cash crops like pineapple",
+      "the Mandi women use slash and burn period"
+    ],
+    "location": "the low",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Medium due to limited information provided",
+    "keywords": [
+      "mandi",
+      "slash",
+      "burn",
+      "rice",
+      "pineapple"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 23"
+    },
+    "id": "GM-AUTO-001"
+  },
+  {
+    "raw_text": "eir generation-old jhum cultivation ques for the following reasons: the access to the forests of Madhupur, essure on jhum land and yield, production led to search for new hnological changes made modern andi farmers had to stop jhum.",
+    "semantic_facts": [
+      "the community has been doing jhum cultivation",
+      "modern andi farmers stopped jhum due to changes"
+    ],
+    "location": "forests of Madhupur",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Limited information available on the reasons for jhum cultivation cessation",
+    "keywords": [
+      "jhum",
+      "hnological",
+      "mandi",
+      "farmers",
+      "andi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 47"
+    },
+    "id": "GM-AUTO-002"
+  },
+  {
+    "raw_text": "The farmers used to make decision had after performing the site selec your dream and you still went ah killed while trying to cut a very ol This was a sign of a trained unde indigenousism.",
+    "semantic_facts": [
+      "They have a deep connection with nature",
+      "Their way of life emphasizes rituals and agricultural rites",
+      "They live in harmony with the forest"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The community's responses were moderate, indicating a mix of confidence and uncertainty",
+    "keywords": [
+      "mandi",
+      "farmers",
+      "traditional",
+      "observations",
+      "nature"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 59"
+    },
+    "id": "GM-AUTO-003"
+  },
+  {
+    "raw_text": "forms of agricultural practices. ous knowledge. The respondents of rom books and they did not have he western concept of ‘knowledge’ Secondly, indigenous knowledge my based on the representation of di conception of knowledge and exemplified by the portrayal of old ndly by younger Mandi males. he ‘days of jhum’ site selection for d and soil fertility. The latter was s in the land",
+    "semantic_facts": [
+      "The community knows about 'days of jhum'",
+      "They use old methods for site selection",
+      "Younger Mandi males are involved in this knowledge"
+    ],
+    "location": "the land",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Due to lack of specific details on the community's practices.",
+    "keywords": [
+      "jhum",
+      "mandi",
+      "agriculture",
+      "traditional",
+      "soil"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 61"
+    },
+    "id": "GM-AUTO-004"
+  },
+  {
+    "raw_text": "grouping these very diverse set of broad category obscures diversity. Example: the Mandi Way As described earlier, the Mandi no example banana, pineapple, wet ri paddy), cassava and more tradition traditional Mandi crops are either e profitably. According to an old farm we do not grow the crops we used no longer profitable. Now we gro ginger, mustard, soybean, cassav kinds, etc. We grow crops that b We grow boro rice (High Yieldin crops in their thaan or uplands.",
+    "semantic_facts": [
+      "We grow crops that are no longer profitable.",
+      "Mandi crops are often grown in the thaan or uplands.",
+      "The community has adapted to changing crop profitability."
+    ],
+    "location": "their thaan or uplands",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Because the community's knowledge is based on personal experience and observation.",
+    "keywords": [
+      "mandi",
+      "thaan",
+      "uplands",
+      "boro",
+      "rice"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 79"
+    },
+    "id": "GM-AUTO-005"
+  },
+  {
+    "raw_text": "Many other traditional agricultural become obsolete due to the new f For example, their traditional role relevant since they get rice seed Agriculture Development Corporat like fruits and vegetables from e marketplace. They also reported t and hormones though only in thei not use these in kitchen gardens o Recently, most Mandi farmers lea they cannot afford all the input cos informants, leased out his land to (Bangladesh currency) in 2006, b input costs’ This contrasts with another part of the country. Many 46 Traditional money-lenders were cal denote the usury collectors in ru mahajans is very rare now.",
+    "semantic_facts": [
+      "They get rice seed from Agriculture Development Corporation",
+      "Many Mandi farmers cannot afford all input costs",
+      "Traditional role relevant since they get fruits and vegetables from marketplace"
+    ],
+    "location": "(Bangladesh)",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Confidence level based on the general statement that traditional agricultural practices are becoming obsolete",
+    "keywords": [
+      "mandi",
+      "agriculture",
+      "input costs",
+      "marketplace",
+      "traditional"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 80"
+    },
+    "id": "GM-AUTO-006"
+  },
+  {
+    "raw_text": "Answering Mandi farmer reported, “the Man traders to cut trees of the forest ille cash for the trial and other legal cos Keeping in mind the dangers romanticizing about indigenous pe the western world reaches the s indigenous knowledge as superstit (Mandi rice) with respect and pass species for living because it was n the Mandi agriculture with these (children of the forest) of the victimization and vulnerability tha image of Garoness.",
+    "semantic_facts": [
+      "the community recognizes the importance of preserving indigenous knowledge",
+      "the farmers are vulnerable to environmental hazards due to their reliance on traditional practices"
+    ],
+    "location": "Adjustm Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on reported statements from Mandi farmers",
+    "keywords": [
+      "mandi",
+      "agriculture",
+      "forest",
+      "traditional",
+      "indigenous"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 85"
+    },
+    "id": "GM-AUTO-007"
+  },
+  {
+    "raw_text": "For the developers knowledge is extracted little is lef process of scientization itself is reg The most important effect is a database, shows clearly that the I least. This is more so because the and archived in national resear knowledge nor is it the property Therefore, they can easily be explo pharmaceuticals and other life in This cluster includes the indigen representatives, and the environme International, Third World Netwo political lobbyists for transnational indigenous people of the south. No indigenousists. The Mandi activis Madhupur are included in this clu 49 P. Sillitoe, “The development of I Current Anthropology, 1998; A.",
+    "semantic_facts": [
+      "This cluster includes the indigen representatives and environmental organizations",
+      "Pharmaceuticals can be extracted from community knowledge"
+    ],
+    "location": "Madhupur",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Limited information on the specific effects of community knowledge on farming adaptation",
+    "keywords": [
+      "mandi",
+      "indigenous",
+      "environmental",
+      "pharmaceuticals",
+      "traditional"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 97"
+    },
+    "id": "GM-AUTO-008"
+  }
+]

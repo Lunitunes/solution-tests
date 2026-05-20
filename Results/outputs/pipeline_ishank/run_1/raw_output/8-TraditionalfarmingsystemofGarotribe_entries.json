@@ -1,0 +1,210 @@
+[
+  {
+    "raw_text": "The m livelihood activities of Garos are agricultu practices in the plain land, homestead and in forestland. They follow plough cultivation plain land for transplanting rice.",
+    "semantic_facts": [
+      "Garos manage their plain land homesteads since time immemorial.",
+      "They use an agrosilvipasto system to manage their forest land.",
+      "The Garos have a traditional knowledge of agriculture practices."
+    ],
+    "location": "Department of Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Due to the community's historical and ongoing participation in agricultural practices.",
+    "keywords": [
+      "plough",
+      "mandi",
+      "homestead",
+      "agrosilvipasto"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 7"
+    },
+    "id": "GM-AUTO-001"
+  },
+  {
+    "raw_text": "The soil pattern of the Durgapur is complex. Most of the upland has deep, moderately well drained permeable clay to heavy clay in the valleys. Some of the upland has impervious clayey sub soil. Soil pH varies from 6 to 6.5 (Rashid, 1991). We purposively selected Durgapur upazila of Netrakona district as maximum number of Garo tribe lived in this upazila. We collected the list of Garo villages from Durgapur upazila statistics office. There were five villages in where Garos are dominant. Two villages namely Fulbari and Nollapara were selected randomly. We found 100 Garo households in these two villages.",
+    "semantic_facts": [
+      "They purposively selected the area with maximum number of Garo tribe",
+      "They collected list of Garo villages from Durgapur upazila statistics office",
+      "There are five villages where Garos are dominant"
+    ],
+    "location": "Durgapur, Netrakona district",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Because they purposively selected the area",
+    "keywords": [
+      "clayey",
+      "soil",
+      "pH",
+      "Rashid",
+      "mandi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 11"
+    },
+    "id": "GM-AUTO-002"
+  },
+  {
+    "raw_text": "are broadcasted on the nursery bed. Proper watering is done in the seedbed. The drain is filled with water. After 6-7 days interval they dragged the seedbed for 2-3 days. Pricking and planting of seedling The seedbed is wetted about 10-12 hours before pricking the seedling. This is done in such a way that there would no damage in roots and shoots. Seedlings are sowed in line about 25cm spacing from row to row and 15cm spacing about seedling to For Boro cultivation, they kept the land weed free at least for 40-45 days. Weeding is done by rotary weeder.",
+    "semantic_facts": [
+      "Seedlings are broadcasted on the nursery bed",
+      "Proper watering is done in the seedbed",
+      "Seedlings are sowed in line about 25cm spacing from row to row and 15cm spacing about seedling"
+    ],
+    "location": "the seedbed",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Community practice identified",
+    "keywords": [
+      "mandi",
+      "forboro",
+      "seeds",
+      "watering",
+      "weeding"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 18"
+    },
+    "id": "GM-AUTO-003"
+  },
+  {
+    "raw_text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- · All dissolute fertilizer are broadcasted before ploughing and laddering the · If the land is infertile, 30% urea fertilizer is broadcast in 7-10 days",
+    "semantic_facts": [
+      "Garo households use fertilizer for agricultural purposes.",
+      "They follow specific rules to improve fertilizer effectiveness.",
+      "Fertilizer is broadcasted before ploughing and laddering"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on community practice and not verified through other sources.",
+    "keywords": [
+      "mandi",
+      "fertilizer",
+      "ploughing",
+      "laddering",
+      "urea"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 20"
+    },
+    "id": "GM-AUTO-004"
+  },
+  {
+    "raw_text": "Some trees are grown from vegetative propagules for budding grafting and cutting. Sometimes they collect vegetative propagules which produced from root viz. Teak, Sal, Taro and banana etc. Sources of planting materials Food and fruits producing species are mostly originated from seed which is collected from their home garden. Sometimes they collect improved variety of fruits from their neighbors. After consuming the fruits they sow the seeds. In case of exotics and timber producing species they use seedling which are collected from market. Most of the Garo were found to",
+    "semantic_facts": [
+      "They grow trees from vegetative propagules",
+      "They collect seeds from home garden",
+      "They collect improved variety of fruits"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Low",
+    "confidence_note": "Because the information is not enough to make accurate prediction",
+    "keywords": [
+      "planting",
+      "vegetative",
+      "gardens",
+      "seeds",
+      "fruit",
+      "mandi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 24"
+    },
+    "id": "GM-AUTO-005"
+  },
+  {
+    "raw_text": "Garo households practices differ cultural operation in their homesteads. Th follow weeding operation in time when th had no agricultural works in the field. Th family members do weeding operati Weeds are used as mulch if they are herb a not used as fodder. If it is fodder species, weeds are collected for their cattle. In case vegetable if any insect attack occurs they ash to prevent those. Most of them use c dung and ash as manure, no chemi fertilizer was reported to use. The timing of harvesting agricultu crops could spell the difference betwe success and failure.",
+    "semantic_facts": [
+      "Weeds are used as mulch if they are herb",
+      "If it is fodder species, weeds are collected for their cattle",
+      "They ash to prevent any insect attack"
+    ],
+    "location": "their homesteads",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on community practice identified.",
+    "keywords": [
+      "weeding",
+      "mulch",
+      "fodder",
+      "ash",
+      "mandi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 26"
+    },
+    "id": "GM-AUTO-006"
+  },
+  {
+    "raw_text": "Participatory Forestry The territory of the Durgapur tract is almost plain but there are some tillas in the boarder line areas. The tillas are under the protection of the forest department. Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos. This woodlot plantation was started in 1990 and still it is going on successfully. Local forest department, settlers and the Garo are the key component of this program.",
+    "semantic_facts": [
+      "The community uses participatory forestry practices",
+      "The forest department protects tillas along borders",
+      "Woodlot plantation has been successful since 1990"
+    ],
+    "location": "Durgapur tract",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "None documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "No specific seasonal data available",
+    "keywords": [
+      "agroforestry",
+      "woodlot",
+      "mandi",
+      "forest",
+      "plantation"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 28"
+    },
+    "id": "GM-AUTO-007"
+  },
+  {
+    "raw_text": "The land which was occupied by the encroachers and on which agricultural crops are practiced is mainly selected for the woodlot plantation. Total area of woodlot plantation is 100 hectares and total number of the participants is 100. Every Garo participant gets one hectares land year to year as a renewable basis. Garo participant follows the agrisilvicultural system in this forest land.",
+    "semantic_facts": [
+      "The community selects forest land for woodlot plantation",
+      "Agricultural crops are practiced on selected land",
+      "Garo participants have a long-term agreement with their assigned land"
+    ],
+    "location": "this forest land",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Community practice identified through observation and experience",
+    "keywords": [
+      "mandi",
+      "woodlot",
+      "agricultural",
+      "forest",
+      "plantation"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 29"
+    },
+    "id": "GM-AUTO-008"
+  }
+]

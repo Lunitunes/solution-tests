@@ -1,0 +1,15 @@
+{
+  "pipeline_name": "pipeline_rahat",
+  "run_number": 1,
+  "container_name": "benchmark_pipeline_rahat_1_1779021426",
+  "started_at": "2026-05-17T12:37:06.891534+00:00",
+  "finished_at": "2026-05-17T12:38:06.514194+00:00",
+  "runtime_seconds": 58.32989070000076,
+  "exit_code": 0,
+  "success": true,
+  "resources": {
+    "cpus": "4",
+    "memory": "10g",
+    "gpus": "all"
+  }
+}

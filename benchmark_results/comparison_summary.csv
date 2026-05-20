@@ -1,0 +1,2 @@
+pipeline_name,run_number,runtime_seconds,exit_code,success,peak_memory_mb,average_memory_mb,peak_cpu_percent,average_cpu_percent,peak_gpu_percent,average_gpu_percent,peak_gpu_memory_mb,average_gpu_memory_mb,peak_gpu_power_watts,average_gpu_power_watts,raw_output_files,raw_output_json_files,raw_output_bytes
+pipeline_ratul,1,30.491718100005528,0,True,406.0,340.45214285714286,393.99,358.7192857142857,28.0,3.962962962962963,4705.0,4605.333333333333,28.75,28.063703703703705,3,3,132286

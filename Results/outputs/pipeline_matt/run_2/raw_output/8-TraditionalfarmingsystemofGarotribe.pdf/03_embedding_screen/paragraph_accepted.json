@@ -1,0 +1,1302 @@
+[
+  {
+    "chunk_index": 0,
+    "text": "Traditional farming system of Garo tribe in Netrokona district of Bangladesh M. S. Uddin1 , R. Ahmed1, M. F. K. Khan1, M. A. S. A. Khan1, and M. S. Rahman2 1Department of Forestry, Shahjalal University of Science and Technology, Sylhet -3114, Bangladesh, 2Department of Agroforestry, Hajee Mohammad Danesh Science and Technology University, Dinajpur -5200, Bangladesh. Abstract: This article explores the indigenous knowledge of traditional farming system of Garos on plain land, homestead and forestland with the objective of assessing its role in conserving the natural resources. For this purpose an exploratory study was conducted in two villages namely Fulbari and Nollapara inhabited by both local people and Garo tribe. Primary informations we re collected thr ough households interview by a semi -structured questionnaire. A total of 40 Garo households out of 100 were interviewed. Average family size of Garo tribe in the study area was 6.5. Overall, 53% of the total population was male and t he remaining was female .",
+    "char_count": 1028,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6377,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.6377,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-MP-056__SF001",
+          "parent_id": "MK-MP-056",
+          "score": 0.6195,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "Before fifty years ago most Garo villages were surrounded by forest from each direction - females collected fuel, fodder and wild edibles from the nearby jungle within 0.5-1 km.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "111-112"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.598,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.5654,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-MP-058__SF007",
+          "parent_id": "MK-MP-058",
+          "score": 0.5614,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The subsistence economic pattern of the Garo community is about to be extinct mainly due to destruction of the natural forest.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "124-125"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "In practicing traditional farming and regulating other livelihood activities the Garo tribe had developed indigenous knowledge of their own which was transmitted from generation to generation. We found that Garo tribe applied their indigenous knowledge o n plain land and homestead management. They mainly adopted Agroforestry farming technique for their early income and livelihoods. In case of forestland management they share their knowledge with forest department through participatory management. Consideri ng the present findings it is concluded that the indigenous knowledge of Garo tribes is helpful for the conservation of natural resources. However, government and non -governmental supports were needed for the improvement of their indigenous knowledges. Keywords: Indigenous knowledge, farming system, agroforestry, Garo tribe. INTRODUCTION Traditional knowledge and life style of the indigenous people have close link with nature. Traditional knowledge is also a fundamental component of natural resource manage ment.",
+    "char_count": 1030,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p1:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6589,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.6589,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.6493,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-058__SF007",
+          "parent_id": "MK-MP-058",
+          "score": 0.574,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The subsistence economic pattern of the Garo community is about to be extinct mainly due to destruction of the natural forest.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "124-125"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-MP-056__SF001",
+          "parent_id": "MK-MP-056",
+          "score": 0.5705,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "Before fifty years ago most Garo villages were surrounded by forest from each direction - females collected fuel, fodder and wild edibles from the nearby jungle within 0.5-1 km.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "111-112"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.5575,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "indigenous knowledge is the local knowledge unique to a society, community or culture. Garos have th eir own traditional knowledge to manage natural resources for their livelihoods. The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland. They follow plough cultivation in plain land for transpl anting rice. But they managed their homesteads and forest land as agroforestry system namely agrosilvipastoral system and agrisilvicultural system respectively. Garos managed their plain land and homestead since time immemorial. But they managed the forestland from 1990 associated with forest department of Bangladesh. They cultivate rice in the plain land and different vegetable, spices, timber, livestock in their home garden. Except salt and oil they produced most of their daily necessities. They collecte d fodder, fuelwood, timber, medicinal drugs, and agricultural implements from the forest (Dwivedi, 1993). The study was conducted in Fulbari and Nollapara villages within the Durgapur upazila of Netrakona district. Till now, no extensive study has been car ried out to document the traditional farming system of Garos.",
+    "char_count": 1188,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.7521,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.7521,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.6884,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-054__SF003",
+          "parent_id": "MK-MP-054",
+          "score": 0.6849,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The Garos prepared soil for crop cultivation by clearing and burning the forest.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "91"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.6457,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-MP-056__SF001",
+          "parent_id": "MK-MP-056",
+          "score": 0.6049,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "Before fifty years ago most Garo villages were surrounded by forest from each direction - females collected fuel, fodder and wild edibles from the nearby jungle within 0.5-1 km.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "111-112"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "Soil pH varies from 6 to 6.5 (Rashid, 1991). We purposively selected Durgapur upazila of Netrakona district as maximum number of Garo tribe lived in this upazila. We collected the list of Garo villages from Durgapur upazila statistics office. There were five villages in where Garos are dominant. Two v illages namely Fulbari and Nollapara were selected randomly. We found 100 Garo households in these two villages. A total of 40 households were selected randomly for interviewing. Sampling intensity was 40%. Data were collected both by the interview and fro m direct observation during a long period of nine months from October’05 to June’06. We used a semi structured questionnaire for households interviewing focusing on the traditional farming system. On each topic the respondents were free to express his/her views.",
+    "char_count": 822,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p2:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.5682,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.5682,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-MP-058__SF001",
+          "parent_id": "MK-MP-058",
+          "score": 0.5455,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo females grew different crops at a time in the same jum plot for household consumption.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "124-125"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.5397,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-PA-040__SF001",
+          "parent_id": "MK-PA-040",
+          "score": 0.5395,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers traditionally practised jhum (shifting cultivation) on chala lands — higher land covered with bushes and trees — with a fallow period of 7 to 8 years between cultivation cycles.",
+          "source": {
+            "citation": "Khaleque K, Gold MA (1993). Pineapple Agroforestry: An Indigenous System Among the Garo Community of Bangladesh. Society and Natural Resources, Volume 6, pp. 71-78",
+            "page": "72"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-MP-056__SF001",
+          "parent_id": "MK-MP-056",
+          "score": 0.5318,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "Before fifty years ago most Garo villages were surrounded by forest from each direction - females collected fuel, fodder and wild edibles from the nearby jungle within 0.5-1 km.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "111-112"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "Overall 45% and 25% of households were fall under middle and rich category respectively (Fig. 2). Household interviews indicated that for most people, monthly expenditures exceeded their income. Traditional farming system There are three types of farming system found in the study area practiced by Garo community namely plain land agricultural cultivation, homestead Agroforestry, and participatory Agroforestry.",
+    "char_count": 413,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p3:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6263,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.6263,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.6151,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-058__SF001",
+          "parent_id": "MK-MP-058",
+          "score": 0.6051,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo females grew different crops at a time in the same jum plot for household consumption.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "124-125"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-MP-058__SF007",
+          "parent_id": "MK-MP-058",
+          "score": 0.5754,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The subsistence economic pattern of the Garo community is about to be extinct mainly due to destruction of the natural forest.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "124-125"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.5568,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "The former two are associated with their own knowledge and activities and later is associated with forest department of Bangladesh. Plain land Agriculture Topographically the area is characterized by the large plane tract except some tillas. The plain land is generally used for rain fed crop e.g. Aman and Aus rice. Sometime the gentle slope between the tillas is used for growin g maize, groundnut, mustard by applying minimum tillage. Slopes around the tilla land are protected by raising hedges which also reduce the velocity of the water reaching the plain land. All land in the study area is suitable for paddy cultivation. But flo od free area is suitable for high yielding rice cultivation in monsoon. Procedure of growing seedling The place where light and air is available and free from floodwater is suitable for nursery bed. The land is prepared for nursery bed by plou ghing, watering and laddering and made it very soft and muddy. The total area is fragmented into several unit plots, which are 125cm × 1000cm. In between the two units 50cm wide and 20 cm deep drain is prepared for draining, watering, and taking care of seedling.",
+    "char_count": 1145,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6736,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-MG-076__SF001",
+          "parent_id": "MK-MG-076",
+          "score": 0.6736,
+          "category": "Flood Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Plain land is generally used for rain-fed Aman and Aus rice, while flood-free areas are suitable for high-yielding rice cultivation in monsoon.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017), Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, 1(1): 43-53",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-003__SF001",
+          "parent_id": "MK-NF-003",
+          "score": 0.6497,
+          "category": "Flood Response",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "All land in the study area is suitable for paddy cultivation, but flood-free areas are suitable for high-yielding rice cultivation in monsoon.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.6245,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-002__SF001",
+          "parent_id": "MK-NF-002",
+          "score": 0.5463,
+          "category": "Flood Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers plant hedges around tilla slopes to protect the land and slow down water flow reaching the plain land below.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.5246,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "Seeds are poured loosely into the sack and remain it for 3 -4 days by covering it with straw. After 3 -4 days new shoots come out from seeds. These seed are broadcasted on the nursery bed. Proper watering is done in the seedbed. The drain is filled with water. After 6 -7 days interval they dragged the seedbed for 2-3 days. Pricking and planting of seedling The seedbed is wetted about 10 -12 hours before pricking the seedling. This is done in such a way that there would no damage in roots and shoots. Seedlings are sowed in line about 25cm spacing from row to row and 15cm spacing about seedling to seedling. For Boro cultivation, they kept the land weed free at least for 40 -45 days. Weeding is done by rotary w eeder. On an average, 120 cm water is applied for the lifetime of the Boro rice cultivation. If there is any shortage of water, production will be low and even damages the crops. To obtain maximum production equal water level irrigation is done by proper l eveling of the land. The rate of the fertilizer depends on the fertility of the land, season and the type of rice.",
+    "char_count": 1089,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.7759,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-010__SF001",
+          "parent_id": "MK-NF-010",
+          "score": 0.7759,
+          "category": "Drought Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers keep Boro rice fields weed-free for at least 40-45 days and apply an average of 120cm of water throughout the growing period, knowing that water shortage leads to low production or crop damage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-MG-085__SF001",
+          "parent_id": "MK-MG-085",
+          "score": 0.7605,
+          "category": "Flood Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "On average, 120 cm water is applied for the lifetime of Boro rice cultivation. Water shortage lowers production or damages crops, and equal water level irrigation is done by proper land leveling to obtain maximum production.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017), Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, 1(1): 43-53",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-009__SF001",
+          "parent_id": "MK-NF-009",
+          "score": 0.6049,
+          "category": "Crop Timing",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers wet the seedbed 10-12 hours before transplanting seedlings to prevent damage to roots and shoots during the pricking process.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-MG-084__SF001",
+          "parent_id": "MK-MG-084",
+          "score": 0.6022,
+          "category": "Soil Assessment",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The rate of fertilizer depends on land fertility, season, and type of rice. Dissolved fertilizer is broadcast before ploughing and laddering the land, and if the land is infertile, 30% urea fertilizer is broadcast 7-10 days after planting the seedlin...",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017), Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, 1(1): 43-53",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-007__SF001",
+          "parent_id": "MK-NF-007",
+          "score": 0.5662,
+          "category": "Crop Timing",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Seeds are poured loosely into a sack and kept covered with straw for 3-4 days, after which new shoots come out from the seeds.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- • All dissolute fertilizer are broadcasted before ploughing and laddering the land • If the land is infertile, 30% urea fertilizer is broadcast in 7 -10 days",
+    "char_count": 271,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p4:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.8599,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-011__SF001",
+          "parent_id": "MK-NF-011",
+          "score": 0.8599,
+          "category": "Soil Assessment",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers assess land fertility and apply 30% urea fertilizer 7-10 days after planting when the land is identified as infertile.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4-5"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-MG-084__SF001",
+          "parent_id": "MK-MG-084",
+          "score": 0.6769,
+          "category": "Soil Assessment",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The rate of fertilizer depends on land fertility, season, and type of rice. Dissolved fertilizer is broadcast before ploughing and laddering the land, and if the land is infertile, 30% urea fertilizer is broadcast 7-10 days after planting the seedlin...",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017), Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, 1(1): 43-53",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-005__SF001",
+          "parent_id": "MK-NF-005",
+          "score": 0.563,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers prepare nursery beds by ploughing, watering, and laddering the land until it becomes very soft and muddy.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.5426,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.5334,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "after planting the seedling. • If the crop is used for seed, the amount of the fertilizer is reduced into about 20%. • In acidic soil, Murate of Potash is broadcasted. For Boro rice cultivation in haor or low land, Urea (135kg), TSP (200kg), Potash (70kg), Zipsum (60kg) and Zinc Sulphate (10kg) is used per hectors. About 175 harmful insects are found i n paddy field among them 20 -30 species are seriously harmful and 15 species are found all the year round. About 13% Boro crops are destroyed by the insects attack. Sometimes insecticides are applied for the removal of the pests and insects. Paddy is harvested when 80% are ripped. Then rice is collected from the rice strict. The green straw is not dried in the sun immediately. It is stored in a heap for 5 -6 days to increase chemical content and food value in it. Rice is dried in the sun and kept in the storeroom. The production rate of Boro rice yield is 6 tons per hector. Homestead Agroforestry Home garden farming system is an ancient and widespread agroforestry system. Garo tribe follows agrosilvipastoral system in their homesteads. There are three main components of this system namely trees, crops and livestocks.",
+    "char_count": 1185,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.7038,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-014__SF001",
+          "parent_id": "MK-NF-014",
+          "score": 0.7038,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "About 13% of Boro crops are destroyed by insect attack, and insecticides are sometimes applied to remove pests and insects.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "5"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-010__SF001",
+          "parent_id": "MK-NF-010",
+          "score": 0.6709,
+          "category": "Drought Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers keep Boro rice fields weed-free for at least 40-45 days and apply an average of 120cm of water throughout the growing period, knowing that water shortage leads to low production or crop damage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MG-085__SF001",
+          "parent_id": "MK-MG-085",
+          "score": 0.6609,
+          "category": "Flood Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "On average, 120 cm water is applied for the lifetime of Boro rice cultivation. Water shortage lowers production or damages crops, and equal water level irrigation is done by proper land leveling to obtain maximum production.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017), Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, 1(1): 43-53",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.5891,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-015__SF001",
+          "parent_id": "MK-NF-015",
+          "score": 0.5646,
+          "category": "Crop Timing",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers harvest paddy when 80% of the crop is ripe, then store green straw in a heap for 5-6 days before sun drying to increase its chemical content and food value.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "5"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "Field Preparation Land preparation for tree species is very similar to the establishment of forest tree plantation (viz. spot clearing - staking-hole digging). B ut for crops the preparation is more thorough and involves tillage operations. In general the purpose of field preparation is to provide a proper biophysical environment for the crops. Planting materials Garo use seed, seedling and vegetative propagules to generate the plant in their home garden. They broadcast or put the seeds in a certain place and watering. After germination watering continued and keeps it free from goat and other cattle. Sometimes they throw the seeds after consuming the fruits. Some trees are grown from vegetative propagules for budding grafting and cutting. Sometimes they collect vegetative propagules which produced from root viz. Teak, Sal, Taro and banana etc. Sources of planting materials Food and fruit s producing species are mostly originated from seed which is collected from their home garden. Sometimes they collect improved variety of fruits from their neighbors. After consuming the fruits they sow the seeds.",
+    "char_count": 1114,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6487,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-016__SF001",
+          "parent_id": "MK-NF-016",
+          "score": 0.6487,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers plant seeds in their home gardens, continue watering after germination, and protect newly germinated plants from goats and other livestock.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "5"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-005__SF001",
+          "parent_id": "MK-NF-005",
+          "score": 0.5873,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers prepare nursery beds by ploughing, watering, and laddering the land until it becomes very soft and muddy.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.5812,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-MP-054__SF003",
+          "parent_id": "MK-MP-054",
+          "score": 0.5725,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The Garos prepared soil for crop cultivation by clearing and burning the forest.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "91"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.5623,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "In case of exotics and timber producing sp ecies they use seedling which are collected from market. Planting pattern Most of the Garo were found to",
+    "char_count": 147,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p5:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6528,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-016__SF001",
+          "parent_id": "MK-NF-016",
+          "score": 0.6528,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers plant seeds in their home gardens, continue watering after germination, and protect newly germinated plants from goats and other livestock.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "5"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.6521,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-043__SF007",
+          "parent_id": "MK-MP-043",
+          "score": 0.6296,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "84% of Garo females preserve different types of seeds, plant roots and seedlings.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "57-59"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-CI-128__SF001",
+          "parent_id": "MK-CI-128",
+          "score": 0.6265,
+          "category": "Drought Response",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Tripura and Garo communities plant seedlings with circular or square covers made from plastic and bamboo, and replace dead seedlings with new physically strong seedlings.",
+          "source": {
+            "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+            "page": "15, Section 3.5.4",
+            "location": "Gilachara village, Lawachara National Park, Bangladesh"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-005__SF001",
+          "parent_id": "MK-NF-005",
+          "score": 0.6126,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers prepare nursery beds by ploughing, watering, and laddering the land until it becomes very soft and muddy.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "follow traditional planting pattern. They always make their house south facing in order to ensure maximum sunlight and wind. They also do it in order to keep their rooms free from water from the Kal baishaki storm, which always comes from North West direction. Fruit trees are always planted near the house. Timber species are planted usually away from their home especially in the northwest side of home to protect their living houses. Most of the Garo houses have two - entrance road, which are planted with Supari. Vegetables (climbing) were planted usually east and south side of their house. Garo households practices diff erent cultural operation in their homesteads. They follow weeding operation in time when they had no agricultural works in the field. Their family members do weeding operation. Weeds are used as mulch if they are herb and not used as fodder. If it is fodde r species, the weeds are collected for their cattle. In case of vegetable if any insect attack occurs they use ash to prevent those. Most of them use cow dung and ash as manure, no chemical fertilizer was reported to use.",
+    "char_count": 1106,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.7614,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-018__SF001",
+          "parent_id": "MK-NF-018",
+          "score": 0.7614,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers orient their houses to face south to maximise sunlight and ventilation, and to protect against the Kal Baishaki storm which consistently comes from the northwest direction.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-020__SF001",
+          "parent_id": "MK-NF-020",
+          "score": 0.7581,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Most Garo houses have two entrance roads planted with Supari, and climbing vegetables are usually planted on the east and south sides of the house.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.7328,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.7163,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-016__SF001",
+          "parent_id": "MK-NF-016",
+          "score": 0.6938,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers plant seeds in their home gardens, continue watering after germination, and protect newly germinated plants from goats and other livestock.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "5"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "The timing of harvesti ng agricultural crops could spell the difference between success and failure. Most horticultural crops are harvested by priming i.e. harvesting the crops at its peak physiological maturity. To be sure about the maturity of trees, the farmers observed by st riking them with the back of the dao. When they heard somewhat metallic sounds, they confirmed about the maturity of the plants. It was reported that they harvested the tree species during the winter season. Sattar (1998) assed the scientific basis of the reason that trees has lesser chance of attach by the fungus and insects during winter season due to low temperature and humidity. Participatory Forestry The territory of the Durgapur tract is almost plain but there are some tillas in the boarder l ine areas. The tillas are under the protection of the forest department. Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos. This woodlot plantation was started in 1990 an d still it is going on successfully. Local forest department, settlers and the Garo are the key component of this program.",
+    "char_count": 1163,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0001",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.5558,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-023__SF001",
+          "parent_id": "MK-NF-023",
+          "score": 0.5558,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Seasonal forecasting practices",
+          "matched_fact": "Tree species are harvested during the winter season, when trees have a lesser chance of fungal and insect attack due to low temperature and humidity.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "6"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.5206,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-054__SF003",
+          "parent_id": "MK-MP-054",
+          "score": 0.5027,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "The Garos prepared soil for crop cultivation by clearing and burning the forest.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "91"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-MG-080__SF001",
+          "parent_id": "MK-MG-080",
+          "score": 0.5008,
+          "category": "Crop Timing",
+          "knowledge_type": "Seasonal forecasting practices",
+          "matched_fact": "Tree species were harvested during winter, when low temperature and humidity give trees a lower chance of fungal and insect attack.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017), Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, 1(1): 43-53",
+            "page": "7"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-MP-050__SF003",
+          "parent_id": "MK-MP-050",
+          "score": 0.4863,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "The jumias of Modhupur Garh also used forest plants for treating domestic animals.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "69-70"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "The land which was occupied by the encroachers and on which agricultural crops are practiced is mainly selected for the woodlot plan tation. Total area of woodlot plantation is 100 hectares and total number of the participants is 100. Every Garo participant gets one hectares land year to year as a renewable basis. Garo participant follows the agrisilvicultural system in this forest land .",
+    "char_count": 391,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p6:c0002",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.7152,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.7152,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.6439,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-056__SF001",
+          "parent_id": "MK-MP-056",
+          "score": 0.6296,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "Before fifty years ago most Garo villages were surrounded by forest from each direction - females collected fuel, fodder and wild edibles from the nearby jungle within 0.5-1 km.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "111-112"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-NF-005__SF001",
+          "parent_id": "MK-NF-005",
+          "score": 0.6247,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers prepare nursery beds by ploughing, watering, and laddering the land until it becomes very soft and muddy.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-CI-135__SF001",
+          "parent_id": "MK-CI-135",
+          "score": 0.6205,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "The Garo community has a tendency to collect more tree branches, saplings, and leaves because their homestead garden is not rich in tree species.",
+          "source": {
+            "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+            "page": "5, Section 2.1",
+            "location": "Gilachara village, Lawachara National Park, Bangladesh"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "There are two components namely tree and crops in this agroforestry system. They plant different types of tree and crops species in confined land. Most common medicinal and horticultural species are Neem, Bohera and pineapple papaya respectively. They ge t whole benefit from the medicinal and horticultural species. Few years ago this area was full of forest trees. Terms of participation in participatory Forestry The local landless and small farmers living in and around the project area and encroacher were selected as participants. In case of Garo tribe poor, landless, and Garo households adjacent to the project area were selected as participants. Participatory Agroforestry approach is a continuous process. Both forest department and participants follow some terms and conditions.",
+    "char_count": 789,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p7:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.5972,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.5972,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.576,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-MP-050__SF003",
+          "parent_id": "MK-MP-050",
+          "score": 0.5198,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "The jumias of Modhupur Garh also used forest plants for treating domestic animals.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "69-70"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-CI-135__SF001",
+          "parent_id": "MK-CI-135",
+          "score": 0.5162,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "The Garo community has a tendency to collect more tree branches, saplings, and leaves because their homestead garden is not rich in tree species.",
+          "source": {
+            "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+            "page": "5, Section 2.1",
+            "location": "Gilachara village, Lawachara National Park, Bangladesh"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-MP-056__SF002",
+          "parent_id": "MK-MP-056",
+          "score": 0.486,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Local indicators of climate variability",
+          "matched_fact": "Satellite analysis shows forest coverage has become unidirectional from most Garo villages due to deforestation.",
+          "source": {
+            "citation": "Dey, S. (2004). Degrading Forest Environment and Local Garo Females in Modhupur Garh, Bangladesh. MPhil Thesis, Department of Geography and Environment, University of Dhaka.",
+            "page": "111-112"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "chunk_index": 0,
+    "text": "Conclusion The indigenous people living in the upland area of our country depends on available local natural resources to meet their needs in respect to their agricultural production, cattle rearing, food and medicine. They are the natural protector of our forest. By adopting Agroforestry and participatory forestry program, the hilly people again prove their willingness to save the forest in the study area. Though they are managing their farms well by their indigenous knowledge a nd management techniques, but there is no modern farming technology and broad credit facilities. They are also facing a lot of problems during cultivation, agroforestry and participation in joint forest management. So, it is needed to solve their problems and provide more credit facilities by government and non -government organizations. Modern suitable technology on agroforestry should introduce to them and motivate them to adopt it, which ultimately increase their income, uplift lifestyle and samely reduce their dependency on forest for their livelihoods that save the forest. Further research is strongly encouraged in this regard for other villages dominated by Garo tribe.",
+    "char_count": 1168,
+    "chunk_type": "paragraph",
+    "chunk_id": "8-TraditionalfarmingsystemofGarotribe.pdf:p8:c0000",
+    "source_document": "8-TraditionalfarmingsystemofGarotribe.pdf",
+    "page": "8",
+    "file_type": "pdf",
+    "paragraph_screen": {
+      "best_score": 0.6756,
+      "threshold": 0.55,
+      "top_matches": [
+        {
+          "rank": 1,
+          "embedding_id": "MK-NF-025__SF001",
+          "parent_id": "MK-NF-025",
+          "score": 0.6756,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers use plough cultivation on plain land for rice transplanting and manage homesteads and forestland as distinct agroforestry systems — agrosilvipastoral for homesteads and agrisilvicultural for forestland.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 2,
+          "embedding_id": "MK-NF-026__SF001",
+          "parent_id": "MK-NF-026",
+          "score": 0.6602,
+          "category": "Plant Use",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "Garo farmers meet nearly all daily necessities from their own production and collect fodder, fuelwood, timber, medicinal drugs, and agricultural implements directly from the forest.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "2"
+          }
+        },
+        {
+          "rank": 3,
+          "embedding_id": "MK-NF-001__SF001",
+          "parent_id": "MK-NF-001",
+          "score": 0.58,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers use plain land for rain-fed Aman and Aus rice cultivation, and use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        },
+        {
+          "rank": 4,
+          "embedding_id": "MK-CI-135__SF001",
+          "parent_id": "MK-CI-135",
+          "score": 0.5645,
+          "category": "Seasonal Observation",
+          "knowledge_type": "Traditional environmental observations",
+          "matched_fact": "The Garo community has a tendency to collect more tree branches, saplings, and leaves because their homestead garden is not rich in tree species.",
+          "source": {
+            "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+            "page": "5, Section 2.1",
+            "location": "Gilachara village, Lawachara National Park, Bangladesh"
+          }
+        },
+        {
+          "rank": 5,
+          "embedding_id": "MK-NF-005__SF001",
+          "parent_id": "MK-NF-005",
+          "score": 0.5524,
+          "category": "Farming Adaptation",
+          "knowledge_type": "Agricultural adaptation strategies",
+          "matched_fact": "Garo farmers prepare nursery beds by ploughing, watering, and laddering the land until it becomes very soft and muddy.",
+          "source": {
+            "citation": "Uddin MS, Ahmed R, Khan MFK, Khan MASA, Rahman MS (2017). Traditional farming system of Garo tribe in Netrokona district of Bangladesh. Journal of Agroforestry and Environment, Vol 1, Issue 1",
+            "page": "4"
+          }
+        }
+      ]
+    }
+  }
+]

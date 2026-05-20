@@ -1,0 +1,183 @@
+[
+  {
+    "raw_text": "eir generation-old jhum cultivation ques for the following reasons: the access to the forests of Madhupur, essure on jhum land and yield, production led to search for new hnological changes made modern andi farmers had to stop jhum.",
+    "semantic_facts": [
+      "They have traditional knowledge about wet rice cultivation.",
+      "Jhum cultivation is an old practice in the region.",
+      "Modern andi farmers had to stop jhum due to production issues."
+    ],
+    "location": "orests of Madhupur",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Lack of information about the specific reasons for jhum cultivation.",
+    "keywords": [
+      "jhum",
+      "mandi",
+      "modern",
+      "hnological",
+      "traditional"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 47"
+    },
+    "id": "GM-AUTO-001"
+  },
+  {
+    "raw_text": "Not so educated participants of the FGDs the Mandi consciousness about the British rulers against cutting sa reinforces the …farmers used to make decision had after performing the site selec your dream and you still went ah killed while trying to cut a very ol This was a sign of a trained unde indigenousism.",
+    "semantic_facts": [
+      "The Mandi way of life emphasizes rituals and agricultural rites with nature and the forest.",
+      "Farmers make decisions based on performing site selection and dreams.",
+      "This indicates a strong connection between farming practices and indigenous knowledge."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The text lacks specific details to quantify the connection between Mandi practices and environmental observations.",
+    "keywords": [
+      "mandi",
+      "farmers",
+      "traditional",
+      "observations",
+      "indigenous"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 59"
+    },
+    "id": "GM-AUTO-002"
+  },
+  {
+    "raw_text": "forms of agricultural practices. ous knowledge. The respondents of rom books and they did not have he western concept of ‘knowledge’ Secondly, indigenous knowledge my based on the representation of di conception of knowledge and exemplified by the portrayal of old ndly by younger Mandi males. he ‘days of jhum’ site selection for d and soil fertility.",
+    "semantic_facts": [
+      "The respondents know how to select sites for agriculture based on soil fertility.",
+      "They have knowledge about the land",
+      "Mandi males are involved in agricultural practices"
+    ],
+    "location": "the land",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The community's knowledge is based on traditional practices.",
+    "keywords": [
+      "jhum",
+      "soil",
+      "mandi",
+      "fertility",
+      "agriculture"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 61"
+    },
+    "id": "GM-AUTO-003"
+  },
+  {
+    "raw_text": "us values and knowledge into one hat the majority Bangalis grow for a instead of the Mi-mandi (Mandi rops. This is because most of their are cultivated by the Bangalis more uring the jhum cultivation as those are three times a year; banana, pineapple, aya, vegetables and fruits of different profit or meet our consumption needs. in the naama or low lands and other he Mandi farmers have changed or chnology they have now adopted. ving their own seeds is no longer e government owned Bangladesh C).",
+    "semantic_facts": [
+      "The majority Bangalis grow various crops for self-sufficiency.",
+      "Mandi farmers have adopted new technologies after adopting their own seeds.",
+      "Jhum cultivation takes place three times a year."
+    ],
+    "location": "Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Limited information available on the community's practices.",
+    "keywords": [
+      "mandi",
+      "jhum",
+      "seeds",
+      "technology",
+      "agriculture"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 81"
+    },
+    "id": "GM-AUTO-004"
+  },
+  {
+    "raw_text": "the Man traders to cut trees of the forest ille cash for the trial and other legal cos Keeping in mind the dangers romanticizing about indigenous pe the western world reaches the s indigenous knowledge as superstit (Mandi rice) with respect and pass species for living because it was n the Mandi agriculture with these (children of the forest) of the victimization and vulnerability tha image of Garoness.",
+    "semantic_facts": [
+      "The community acknowledges the importance of respecting indigenous knowledge",
+      "Mandi farmers recognize the value of their traditional practices",
+      "The community is vulnerable to victimization by outsiders"
+    ],
+    "location": "Adjustm Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Due to lack of specific data on the subject",
+    "keywords": [
+      "mandi",
+      "forest",
+      "indigenous",
+      "rice",
+      "agriculture"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 85"
+    },
+    "id": "GM-AUTO-005"
+  },
+  {
+    "raw_text": "ds had almost become extinct from said since they no longer cultivate save the seeds. This reveals a very (or less) environmentally conscious Just as during crop selection the ad shorter growth period and lower n such decisions, environment is a a macro political ecology point of ble for our ecology. ifferent than any Bangali farmers. option is also similar to that of the ge is not indigenous in especially ny farmers anywhere in the world s.",
+    "semantic_facts": [
+      "Community practices have been observed where certain species have become extinct due to lack of cultivation.",
+      "Environmental awareness is crucial for crop selection and growth period decisions.",
+      "Bangali farmers have distinct knowledge about their environment."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "Limited data on the specific conditions that led to extinction.",
+    "confidence_level": "Medium",
+    "confidence_note": "Lack of information on the specific reasons for the species' decline.",
+    "keywords": [
+      "mandi",
+      "crop",
+      "selection",
+      "growth",
+      "period"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 92"
+    },
+    "id": "GM-AUTO-006"
+  },
+  {
+    "raw_text": "They v instrument to get heard in the resea by the information collected by the Bangalis, who had better knowledg often settled in the lands that wer Mandi lacked enough knowledge systems they suffered a lot. Howe themselves to obtain land ownership UN declaration for indigenous pop most significant political and soc years. In this struggle, the concept Moreover respondents did not hav ‘indigenous knowledge’, they use Mandi farmers takes in to account t this to protect their natural habit invasions, for example setting up o criticize the Mandi efforts to fight it utilizes its inherited dualism an own service.",
+    "semantic_facts": [
+      "The community uses indigenous knowledge to obtain land ownership",
+      "They struggle with lack of knowledge systems"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Lack of documentation limits the accuracy of information",
+    "keywords": [
+      "mandi",
+      "indigenous",
+      "knowledge",
+      "farmers",
+      "struggle"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 101"
+    },
+    "id": "GM-AUTO-007"
+  }
+]

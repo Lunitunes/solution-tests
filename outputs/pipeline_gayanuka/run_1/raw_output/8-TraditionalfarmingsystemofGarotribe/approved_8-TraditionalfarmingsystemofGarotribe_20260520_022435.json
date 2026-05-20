@@ -1,0 +1,97 @@
+[
+  {
+    "id": "8-TRADITIONALF-001",
+    "raw_text": "The seedbed is wetted about 10-12 hours before pricking the seedling.",
+    "semantic_fact": "Seedlings are watered 10-12 hours before pricking.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Based on the text, this is a specific practice described by the community.",
+    "source": {
+      "citation": "Author not specified (Year not specified). Title not specified. Journal not specified",
+      "page": "Page 4"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "8-TRADITIONALF-002",
+    "raw_text": "On an average, 120 cm water is applied for the lifetime of the Boro rice cultivation.",
+    "semantic_fact": "Boro rice cultivation requires approximately 120 cm of water.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Water Use",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Based on the text, this is a specific practice described by the community.",
+    "source": {
+      "citation": "Author not specified (Year not specified). Title not specified. Journal not specified",
+      "page": "Page 4"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "8-TRADITIONALF-003",
+    "raw_text": "They always make their house south facing in order to ensure maximum sunlight and wind.",
+    "semantic_fact": "The Garo community orients their houses towards the south to maximize sunlight and wind.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Stated explicitly in the text.",
+    "source": {
+      "citation": "Author not specified (Year not specified). Title not specified. Journal not specified",
+      "page": "Page 6"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "8-TRADITIONALF-004",
+    "raw_text": "When they heard somewhat metallic sounds, they confirmed about the maturity of the plants.",
+    "semantic_fact": "The Garo community uses a method involving striking trees with the back of a dao to determine their maturity.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Stated explicitly in the text.",
+    "source": {
+      "citation": "Author not specified (Year not specified). Title not specified. Journal not specified",
+      "page": "Page 6"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "8-TRADITIONALF-005",
+    "raw_text": "Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos.",
+    "semantic_fact": "The Mandi or Garo community practices participatory agroforestry, specifically woodlot plantations.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states the practice of participatory agroforestry by the Garo community.",
+    "source": {
+      "citation": "Author not specified (Year not specified). Title not specified. Journal not specified",
+      "page": "Page 6"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  }
+]

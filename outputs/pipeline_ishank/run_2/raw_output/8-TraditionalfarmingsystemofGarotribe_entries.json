@@ -1,0 +1,179 @@
+[
+  {
+    "raw_text": "The m livelihood activities of Garos are agricultu practices in the plain land, homestead and in forestland. They follow plough cultivation plain land for transplanting rice. But t managed their homesteads and forest land agroforestry system namely a",
+    "semantic_facts": [
+      "Garos have their own traditional knowledge to manage natural resources.",
+      "They follow agrosilvipasto and agrisilvicultural systems to manage their land.",
+      "Garos have been managing their plain land homesteads since time immemorial."
+    ],
+    "location": "forest department of Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Given the historical context and specific practices mentioned in the paragraph.",
+    "keywords": [
+      "agriculture",
+      "plough",
+      "agroforestry",
+      "mandi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 7"
+    },
+    "id": "GM-AUTO-001"
+  },
+  {
+    "raw_text": "The soil pattern of the Durgapur is complex. Most of the upland has deep, moderately well drained permeable clay to heavy clay in the valleys. Some of the upland has impervious clayey sub soil. Soil pH varies from 6 to 6.5 (Rashid, 1991). We purposively selected Durgapur upazila of Netrakona district as maximum number of Garo tribe lived in this upazila. We collected the list of Garo villages from Durgapur upazila statistics office. There were five villages in where Garos are dominant. Two villages namely Fulbari and Nollapara were selected randomly. We found 100 Garo households in these two villages.",
+    "semantic_facts": [
+      "The community has knowledge of soil types and pH levels",
+      "They purposively selected areas with maximum number of Garo tribe",
+      "They collected data from the statistics office"
+    ],
+    "location": "Durgapur upazila, Netrakona district",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Due to lack of data on seasonal variability",
+    "keywords": [
+      "soil",
+      "pH",
+      "clay",
+      "mandi"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 11"
+    },
+    "id": "GM-AUTO-002"
+  },
+  {
+    "raw_text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- · All dissolute fertilizer are broadcasted before ploughing and laddering the · If the land is infertile, 30% urea fertilizer is broadcast in 7-10 days",
+    "semantic_facts": [
+      "Garo households follow specific rules for fertilizer use.",
+      "Dissolute fertilizer is broadcasted before ploughing and laddering."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Reason not stated",
+    "keywords": [
+      "mandi",
+      "fertilizer",
+      "ploughing",
+      "laddering",
+      "urea"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 20"
+    },
+    "id": "GM-AUTO-003"
+  },
+  {
+    "raw_text": "Paddy is harvested when 80% ripped. Then rice is collected from the r strict. The green straw is not dried in the s immediately. It is stored in a heap for days to increase chemical content and fo value in it. Rice is dried in the sun and kep the storeroom. The production rate of B rice yield is 6 tons per hector. Homestead Agroforestry Home garden farming system is ancient and widespread agroforestry syste Garo tribe follows agrosilvipastoral system their homesteads. There are three m components of this system namely tre crops and livestocks.",
+    "semantic_facts": [
+      "The community harvests paddy when it is 80% ripe, indicating a traditional knowledge of crop timing.",
+      "They store green straw for days to increase its chemical content and value.",
+      "Their homestead agroforestry system is an ancient and widespread practice"
+    ],
+    "location": "the",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "The information is based on a community practice identified through observation.",
+    "keywords": [
+      "mandi",
+      "agroforestry",
+      "home garden",
+      "rice yield"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 22"
+    },
+    "id": "GM-AUTO-004"
+  },
+  {
+    "raw_text": "Some trees are grown from vegetative propagules for budding grafting and cutting. Sometimes they collect vegetative propagules which produced from root viz. Teak, Sal, Taro and banana etc. Sources of planting materials Food and fruits producing species are mostly originated from seed which is collected from their home garden. Sometimes they collect improved variety of fruits from their neighbors. After consuming the fruits they sow the seeds. In case of exotics and timber producing species they use seedling which are collected from market. Most of the Garo were found to",
+    "semantic_facts": [
+      "Community collects vegetative propagules for budding grafting and cutting.",
+      "Fruits from home gardens provide seeds for planting materials.",
+      "Garo people use seedlings from markets"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Low",
+    "confidence_note": "Due to limited information on the topic.",
+    "keywords": [
+      "planting",
+      "gardens",
+      "mandi",
+      "vegetative",
+      "grafting"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 24"
+    },
+    "id": "GM-AUTO-005"
+  },
+  {
+    "raw_text": "Garo households practices differ cultural operation in their homesteads. Th follow weeding operation in time when th had no agricultural works in the field. Th family members do weeding operati Weeds are used as mulch if they are herb a not used as fodder. If it is fodder species, weeds are collected for their cattle. In case vegetable if any insect attack occurs they ash to prevent those. Most of them use c dung and ash as manure, no chemi fertilizer was reported to use. The timing of harvesting agricultu crops could spell the difference betwe success and failure.",
+    "semantic_facts": [
+      "The community uses weeds as mulch if herbaceous, and not as fodder. If it's a fodder species, they collect it for their cattle.",
+      "They ash to prevent insect attacks on vegetables.",
+      "Most use cow dung and ash as manure."
+    ],
+    "location": "their homesteads",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Medium because the information is specific to Garo households practices.",
+    "keywords": [
+      "mandi",
+      "weeding",
+      "mulch",
+      "fodder",
+      "manure"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 26"
+    },
+    "id": "GM-AUTO-006"
+  },
+  {
+    "raw_text": "Participatory Forestry The territory of the Durgapur tract is almost plain but there are some tillas in the boarder line areas. The tillas are under the protection of the forest department. Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos. This woodlot plantation was started in 1990 and still it is going on successfully. Local forest department, settlers and the Garo are the key component of this program.",
+    "semantic_facts": [
+      "Most of the land property of the forest department is used as participatory agroforestry",
+      "The tillas are under the protection of the forest department"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Because it is based on community practice and observation of the forest department.",
+    "keywords": [
+      "agroforestry",
+      "mandi",
+      "woodlot",
+      "garo",
+      "forest"
+    ],
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied by benchmark wrapper.",
+      "page": "paragraph 28"
+    },
+    "id": "GM-AUTO-007"
+  }
+]

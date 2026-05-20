@@ -1,0 +1,314 @@
+[
+  {
+    "id": "MK-AUTO-8-TRADITIONA-PU-001",
+    "raw_text": "indigenous knowledge is the local knowledge unique to a society, community or culture. Garos have their own traditional knowledge to manage natural resources for their livelihoods. The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland. They follow plough cultivation in plain land for transplanting rice. But they managed their homesteads and forest land as agroforestry system namely agrosilvipastoral system and agrisilvicultural system respectively.",
+    "semantic_facts": [
+      "Garos have their own traditional knowledge to manage natural resources for their livelihoods.",
+      "The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland.",
+      "They follow plough cultivation in plain land for transplanting rice.",
+      "But they managed their homesteads and forest land as agroforestry system namely agrosilvipastoral system and agrisilvicultural system respectively."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "3"
+    },
+    "keywords": [
+      "agroforestry",
+      "agrosilvipastoral",
+      "agrisilvicultural",
+      "plough",
+      "plain land",
+      "homestead"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-PU-002",
+    "raw_text": "Garos managed their plain land and homestead since time immemorial. But they managed the forestland from 1990 associated with forest department of Bangladesh. They cultivate rice in the plain land and different vegetable, spices, timber, livestock in their home garden. Except salt and oil they produced most of their daily necessities. They collected fodder, fuelwood, timber, medicinal drugs, and agricultural implements from the forest (Dwivedi, 1993).",
+    "semantic_facts": [
+      "Garos managed their plain land and homestead since time immemorial.",
+      "But they managed the forestland from 1990 associated with forest department of Bangladesh.",
+      "They cultivate rice in the plain land and different vegetable, spices, timber, livestock in their home garden.",
+      "Except salt and oil they produced most of their daily necessities."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Described as a consistent and well-established community practice",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "3"
+    },
+    "keywords": [
+      "sal",
+      "plain land",
+      "homestead",
+      "forest",
+      "cultivat",
+      "rice"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-PU-003",
+    "raw_text": "There are three types of farming system found in the study area practiced by Garo community namely plain land agricultural cultivation, homestead Agroforestry, and participatory Agroforestry.",
+    "semantic_facts": [
+      "There are three types of farming system found in the study area practiced by Garo community namely plain land agricultural cultivation, homestead Agroforestry, and participatory Agroforestry."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "4"
+    },
+    "keywords": [
+      "agroforestry",
+      "plain land",
+      "homestead",
+      "forest",
+      "cultivat",
+      "farm"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-RP-004",
+    "raw_text": "are broadcasted on the nursery bed. Proper watering is done in the seedbed. The drain is filled with water. After 6-7 days interval they dragged the seedbed for 2-3 days.",
+    "semantic_facts": [
+      "After 6-7 days interval they dragged the seedbed for 2-3 days."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Seasonal forecasting practices",
+    "category": "Rain Prediction",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "5"
+    },
+    "keywords": [
+      "nursery bed",
+      "6-7 day",
+      "2-3 day",
+      "rain",
+      "seed",
+      "nursery"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-DR-005",
+    "raw_text": "For Boro cultivation, they kept the land weed free at least for 40-45 days. Weeding is done by rotary weeder. On an average, 120 cm water is applied for the lifetime of the Boro rice cultivation. If there is any shortage of water, production will be low and even damages the crops. To obtain maximum production equal water level irrigation is done by proper leveling of the land. The rate of the fertilizer depends on the fertility of the land, season and the type of rice. To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households-",
+    "semantic_facts": [
+      "For Boro cultivation, they kept the land weed free at least for 40-45 days.",
+      "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households-"
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Drought Response",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Contains specific measurable quantities confirming established practice",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "5"
+    },
+    "keywords": [
+      "boro",
+      "rotary weeder",
+      "40-45 day",
+      "120 cm"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-CT-006",
+    "raw_text": "Home garden farming system is an ancient and widespread agroforestry system. Garo tribe follows agrosilvipastoral system in their homesteads. There are three main components of this system namely trees, crops and livestocks.",
+    "semantic_facts": [
+      "Garo tribe follows agrosilvipastoral system in their homesteads."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "6"
+    },
+    "keywords": [
+      "agroforestry",
+      "agrosilvipastoral",
+      "homestead",
+      "forest",
+      "crop",
+      "farm"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-CT-007",
+    "raw_text": "Garo use seed, seedling and vegetative propagules to generate the plant in their home garden. They broadcast or put the seeds in a certain place and watering. After germination watering continued and keeps it free from goat and other cattle. Sometimes they throw the seeds after consuming the fruits. Some trees are grown from vegetative propagules for budding grafting and cutting. Sometimes they collect vegetative propagules which produced from root viz. Teak, Sal, Taro and banana etc.",
+    "semantic_facts": [
+      "Garo use seed, seedling and vegetative propagules to generate the plant in their home garden.",
+      "They broadcast or put the seeds in a certain place and watering.",
+      "Sometimes they throw the seeds after consuming the fruits.",
+      "Sometimes they collect vegetative propagules which produced from root viz."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Low",
+    "confidence_note": "Stated tentatively in source with uncertain frequency or scope",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "6"
+    },
+    "keywords": [
+      "sal",
+      "taro",
+      "banana",
+      "seed"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-SO-008",
+    "raw_text": "follow traditional planting pattern. They always make their house south facing in order to ensure maximum sunlight and wind. They also do it in order to keep their rooms free from water from the Kal baishaki storm, which always comes from North West direction. Fruit trees are always planted near the house. Timber species are planted usually away from their home especially in the northwest side of home to protect their living houses. Most of the Garo houses have twoentrance road, which are planted with Supari. Vegetables (climbing) were planted usually east and south side of their house.",
+    "semantic_facts": [
+      "They always make their house south facing in order to ensure maximum sunlight and wind.",
+      "They also do it in order to keep their rooms free from water from the Kal baishaki storm, which always comes from North West direction.",
+      "Timber species are planted usually away from their home especially in the northwest side of home to protect their living houses.",
+      "Most of the Garo houses have twoentrance road, which are planted with Supari."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Described as a consistent and well-established community practice",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "7"
+    },
+    "keywords": [
+      "supari",
+      "kal baishaki",
+      "storm",
+      "wind",
+      "timber"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-SA-009",
+    "raw_text": "Garo households practices different cultural operation in their homesteads. They follow weeding operation in time when they had no agricultural works in the field. Their family members do weeding operation. Weeds are used as mulch if they are herb and not used as fodder. If it is fodder species, the weeds are collected for their cattle. In case of vegetable if any insect attack occurs they use ash to prevent those. Most of them use cow dung and ash as manure, no chemical fertilizer was reported to use.",
+    "semantic_facts": [
+      "Garo households practices different cultural operation in their homesteads.",
+      "They follow weeding operation in time when they had no agricultural works in the field.",
+      "Weeds are used as mulch if they are herb and not used as fodder.",
+      "If it is fodder species, the weeds are collected for their cattle."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Soil Assessment",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "7"
+    },
+    "keywords": [
+      "homestead",
+      "insect",
+      "practice"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-SO-010",
+    "raw_text": "crops at its peak physiological maturity. To be sure about the maturity of trees, the farmers observed by striking them with the back of the dao . When they heard somewhat metallic sounds, they confirmed about the maturity of the plants. It was reported that they harvested the tree species during the winter season. Sattar (1998) assed the scientific basis of the reason that trees has lesser chance of attach by the fungus and insects during winter season due to low temperature and humidity.",
+    "semantic_facts": [
+      "To be sure about the maturity of trees, the farmers observed by striking them with the back of the dao .",
+      "When they heard somewhat metallic sounds, they confirmed about the maturity of the plants.",
+      "It was reported that they harvested the tree species during the winter season."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "7"
+    },
+    "keywords": [
+      "dao",
+      "season",
+      "temperature",
+      "crop",
+      "harvest",
+      "farm"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-CT-011",
+    "raw_text": "The territory of the Durgapur tract is almost plain but there are some tillas in the boarder line areas. The tillas are under the protection of the forest department. Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos. This woodlot plantation was started in 1990 and still it is going on successfully. Local forest department, settlers and the Garo are the key component of this program. The land which was occupied by the encroachers and on which agricultural crops are practiced is mainly selected for the woodlot plantation. Total area of woodlot plantation is 100 hectares and total number of the participants is 100. Every Garo participant gets one hectares land year to year as a renewable basis. Garo participant follows the agrisilvicultural system in this forest land.",
+    "semantic_facts": [
+      "Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos.",
+      "Local forest department, settlers and the Garo are the key component of this program.",
+      "Every Garo participant gets one hectares land year to year as a renewable basis.",
+      "Garo participant follows the agrisilvicultural system in this forest land."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "High",
+    "confidence_note": "Described as a consistent and well-established community practice",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "7"
+    },
+    "keywords": [
+      "agroforestry",
+      "agrisilvicultural",
+      "woodlot",
+      "tilla",
+      "100 hectare"
+    ]
+  },
+  {
+    "id": "MK-AUTO-8-TRADITIONA-CT-012",
+    "raw_text": "There are two components namely tree and crops in this agroforestry system. They plant different types of tree and crops species in confined land. Most common medicinal and horticultural species are Neem, Bohera and pineapple papaya respectively. They get whole benefit from the medicinal and horticultural species. Few years ago this area was full of forest trees.",
+    "semantic_facts": [
+      "They plant different types of tree and crops species in confined land.",
+      "They get whole benefit from the medicinal and horticultural species."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source with no corroborating confirmation documented",
+    "source": {
+      "citation": "Benchmark input dataset. Citation not supplied.",
+      "page": "8"
+    },
+    "keywords": [
+      "pineapple",
+      "neem",
+      "agroforestry",
+      "forest",
+      "crop"
+    ]
+  }
+]

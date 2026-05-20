@@ -1,0 +1,42 @@
+{
+  "run_id": "20260517T122519Z",
+  "input_path": "/app/input/DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+  "output_path": "/app/raw_output/DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+  "total_runtime_seconds": 73.6787,
+  "peak_memory_mb": 1227.08,
+  "average_cpu_percent": 1.7,
+  "input_files": 1,
+  "pdf_files": 1,
+  "txt_files": 0,
+  "chunks_created": 78,
+  "accepted_entries": 5,
+  "rejected_chunks": 128,
+  "validation_errors": 11,
+  "ingestion_warnings": 0,
+  "stage_timings": {
+    "ingestion_seconds": 0.2282,
+    "chunking_seconds": 0.0,
+    "prefilter_seconds": 0.0021,
+    "paragraph_screen_seconds": 8.2489,
+    "anchor_context_seconds": 0.0005,
+    "candidate_comparison_seconds": 5.2474,
+    "extraction_seconds": 59.6391,
+    "validation_seconds": 0.0001,
+    "deduplication_seconds": 0.0,
+    "reporting_seconds": 0.2377
+  },
+  "embedding_filter_enabled": true,
+  "embedding_screened_chunks": 75,
+  "embedding_rejected_chunks": 115,
+  "extraction_mode": "llm",
+  "gpu": {
+    "available": true,
+    "name": "NVIDIA GeForce RTX 4080",
+    "memory_total_mb": 16376,
+    "memory_used_start_mb": 10046,
+    "memory_used_end_mb": 9860,
+    "peak_memory_used_mb": 10046,
+    "utilization_start_percent": 0,
+    "utilization_end_percent": 37
+  }
+}

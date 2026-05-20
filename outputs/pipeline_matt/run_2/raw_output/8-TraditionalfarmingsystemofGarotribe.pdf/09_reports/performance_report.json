@@ -1,0 +1,42 @@
+{
+  "run_id": "20260517T122010Z",
+  "input_path": "/app/input/8-TraditionalfarmingsystemofGarotribe.pdf",
+  "output_path": "/app/raw_output/8-TraditionalfarmingsystemofGarotribe.pdf",
+  "total_runtime_seconds": 308.337,
+  "peak_memory_mb": 1238.78,
+  "average_cpu_percent": 1.7,
+  "input_files": 1,
+  "pdf_files": 1,
+  "txt_files": 0,
+  "chunks_created": 23,
+  "accepted_entries": 29,
+  "rejected_chunks": 136,
+  "validation_errors": 24,
+  "ingestion_warnings": 0,
+  "stage_timings": {
+    "ingestion_seconds": 0.1133,
+    "chunking_seconds": 0.0,
+    "prefilter_seconds": 0.0006,
+    "paragraph_screen_seconds": 20.4723,
+    "anchor_context_seconds": 0.0014,
+    "candidate_comparison_seconds": 5.2053,
+    "extraction_seconds": 282.2311,
+    "validation_seconds": 0.0004,
+    "deduplication_seconds": 0.0008,
+    "reporting_seconds": 0.2302
+  },
+  "embedding_filter_enabled": true,
+  "embedding_screened_chunks": 21,
+  "embedding_rejected_chunks": 100,
+  "extraction_mode": "llm",
+  "gpu": {
+    "available": true,
+    "name": "NVIDIA GeForce RTX 4080",
+    "memory_total_mb": 16376,
+    "memory_used_start_mb": 4488,
+    "memory_used_end_mb": 10011,
+    "peak_memory_used_mb": 10011,
+    "utilization_start_percent": 0,
+    "utilization_end_percent": 38
+  }
+}

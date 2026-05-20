@@ -1,0 +1,7 @@
+{
+  "stage": "embedding_screen",
+  "enabled": true,
+  "input_chunks": 21,
+  "paragraphs_accepted": 16,
+  "paragraphs_rejected": 5
+}

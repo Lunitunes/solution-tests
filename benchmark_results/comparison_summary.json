@@ -1,0 +1,22 @@
+[
+  {
+    "pipeline_name": "pipeline_ratul",
+    "run_number": 1,
+    "runtime_seconds": 30.491718100005528,
+    "exit_code": 0,
+    "success": true,
+    "peak_memory_mb": 406.0,
+    "average_memory_mb": 340.45214285714286,
+    "peak_cpu_percent": 393.99,
+    "average_cpu_percent": 358.7192857142857,
+    "peak_gpu_percent": 28.0,
+    "average_gpu_percent": 3.962962962962963,
+    "peak_gpu_memory_mb": 4705.0,
+    "average_gpu_memory_mb": 4605.333333333333,
+    "peak_gpu_power_watts": 28.75,
+    "average_gpu_power_watts": 28.063703703703705,
+    "raw_output_files": 3,
+    "raw_output_json_files": 3,
+    "raw_output_bytes": 132286
+  }
+]

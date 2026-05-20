@@ -1,0 +1,192 @@
+[
+  {
+    "id": "MK-CL-001",
+    "raw_text": "In the recent past, they used to have slash and burn agriculture but now mostly cultivate wet rice in the low-lying lands of the Madhupur forest tract (Figure 1).",
+    "semantic_facts": [
+      "Slash and burn agriculture was previously practiced.",
+      "Wet rice is currently cultivated in low-lying lands."
+    ],
+    "location": "Madhupur forest tract",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the anchor.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "slash and burn agriculture",
+      "wet rice",
+      "Madhupur forest tract",
+      "agricultural adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-002",
+    "raw_text": "Although their rice agriculture hardly differs from their Bangali neighbors, Mandi women continue to use agricultural knowledge and practices learned during the slash and burn period in their homestead gardens.",
+    "semantic_facts": [
+      "Mandi women use agricultural knowledge and practices learned during the slash and burn period"
+    ],
+    "location": "homestead gardens",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on comparison with top matches, but no direct evidence of specific practices.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Mandi women",
+      "agricultural knowledge",
+      "slash and burn period",
+      "homestead gardens",
+      "Farming Adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-003",
+    "raw_text": "The front stage discourse about the Mandi conception of knowledge and relationship about environment is similarly exemplified by the portrayal of old agriculture as inherently environment-friendly by younger Mandi males.",
+    "semantic_facts": [
+      "site selection for cultivation was based on slopes of land and soil fertility"
+    ],
+    "location": "Mandi",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "16"
+    },
+    "keywords": [
+      "Mandi",
+      "site selection",
+      "slope",
+      "soil fertility"
+    ]
+  },
+  {
+    "id": "MK-CL-004",
+    "raw_text": "the Mandi now grow what the majority Bangalis grow for example banana, pineapple, wet rice, papaya instead of the Mi-mandi (Mandi paddy), cassava and more traditional jhum crops.",
+    "semantic_facts": [
+      "The Mandi people have shifted from growing Mi-mandi to growing crops like banana, pineapple, and wet rice."
+    ],
+    "location": "Mandi",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the anchor text.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "20"
+    },
+    "keywords": [
+      "Mandi people",
+      "agricultural adaptation",
+      "banana",
+      "pineapple",
+      "wet rice"
+    ]
+  },
+  {
+    "id": "MK-CL-005",
+    "raw_text": "This is because most of their traditional Mandi crops are either extinct or are cultivated by the Bangalis more profitably.",
+    "semantic_facts": [
+      "Mandi crops are mostly extinct",
+      "Bangalis cultivate Mandi crops more profitably"
+    ],
+    "location": "Mandi region",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the anchor text",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "20"
+    },
+    "keywords": [
+      "Mandi crops",
+      "extinct",
+      "Bangalis",
+      "profitability"
+    ]
+  },
+  {
+    "id": "MK-CL-006",
+    "raw_text": "Many other traditional agricultural roles of the Mandi farmers have changed or become obsolete due to the new farming technology they have now adopted.",
+    "semantic_facts": [
+      "Mandi farmers' traditional agricultural roles have changed"
+    ],
+    "location": "Mandi (presumably in Bangladesh, but not explicitly stated)",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on the comparison hints and the context provided.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "20"
+    },
+    "keywords": [
+      "Mandi farmers",
+      "traditional agricultural roles",
+      "new farming technology",
+      "agricultural adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-007",
+    "raw_text": "Discussion on the Mandi agriculture with these farmers was full of front stage images (children of the forest) of the Mand is.",
+    "semantic_facts": [
+      "Mandi farmers have a deep respect and passion for mi-Mandi (Mandi rice)"
+    ],
+    "location": "Mandi",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on the context, it is clear that Mandi farmers have a strong emotional connection to their land and agriculture.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "21"
+    },
+    "keywords": [
+      "Mandi",
+      "mi-Mandi",
+      "Mandi rice",
+      "front stage images",
+      "children of the forest"
+    ]
+  },
+  {
+    "id": "MK-CL-008",
+    "raw_text": "This reveals a very significant point that the Mandi are no more (or less) environmentally conscious than the farmers of non-indigenous origin.",
+    "semantic_facts": [
+      "Mandi farmers have similar environmental consciousness as non-indigenous farmers"
+    ],
+    "location": "Bangladesh, specifically Modhupur Garh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on the comparison hints and top matches, but no direct evidence from the anchor.",
+    "source": {
+      "citation": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+      "page": "22"
+    },
+    "keywords": [
+      "Mandi farmers",
+      "environmental consciousness",
+      "non-indigenous farmers",
+      "Bangladesh",
+      "Modhupur Garh"
+    ]
+  }
+]

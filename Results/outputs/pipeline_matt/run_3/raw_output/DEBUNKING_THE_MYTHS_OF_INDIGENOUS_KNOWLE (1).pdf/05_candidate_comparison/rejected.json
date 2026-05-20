@@ -1,0 +1,646 @@
+[
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "I conducted elite interviews and focus group discussions with Mandi farmers and Bangali executives of local non-government organizations.",
+    "best_score": 0.3716,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "I also used detailed observations of Mandi farmlands, homesteads and marketing process (including transportation of the produce from the remote areas) to gain knowledge about the popular crops and current cropping pattern.",
+    "best_score": 0.5376,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "The Mandi as a group was selected because of their unique lineage features and convenience of access to the community.",
+    "best_score": 0.4912,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Due to the weather extremes, time and resource constraints no other contrasting groups could be studied.",
+    "best_score": 0.3466,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Taking into consideration of the limitation of one case based research I consider this case study to be the essential first step towards an empirical understanding of functioning of indigenous knowledge.",
+    "best_score": 0.4092,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s008",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Methods In order to keep record of the observation, I took extensive field notes and photos.",
+    "best_score": 0.2592,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "I conducted semi-structured interviews of two local Mandi farmers (one 8 G.K.",
+    "best_score": 0.5466,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Chakma, Bangladesh: Report on indigenous people and protected areas.",
+    "best_score": 0.4616,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Dhaka: International Indigenous Forum on Biodiversity Indigenous Peoples Conservation Committee.",
+    "best_score": 0.4301,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Dhaka: SHED, 1998; and P.",
+    "best_score": 0.3602,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Parkes, “Enclaved knowledge: indigent and indignant representations of Environmental Management and development among the Kalasha of Pakistan”, Indigenous Knowledge and its transformations: critical anthropological perspectives, Amsterdam: Harwood, 2000.",
+    "best_score": 0.3681,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "Debunking the Myths of Indigenous Knowledge 215 female) and two NGO-workers that work with the Mandi.",
+    "best_score": 0.4761,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "Interviews of the NGO workers generated information about the perception of the NGO and the project personnel about the Mandi, their agriculture, environment and indigenous knowledge.",
+    "best_score": 0.4795,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "The data identified the processes that these organizations perform in order to motivate such development through the planning and implementation of their projects.",
+    "best_score": 0.2142,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "There were 6 (six) FGDs performed with Mandi farmers of different age and sex groups (Table 1).",
+    "best_score": 0.4875,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "All FGDs used the same checklist that generated information on the current agricultural practices, their advantages and disadvantages, justification for changing the form of cultivation from swidden to wet rice and other plantation agriculture, and the Mandi’s perception of environment, agriculture and indigenous knowledge.",
+    "best_score": 0.544,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "216 Samina Luthfa 2.2.",
+    "best_score": 0.2651,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "Introducing my case: The Mandi of Madhupur Bangladesh has about 20 - 56 10 different indigenous tribal groups.",
+    "best_score": 0.4488,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "The Mandi 11 are a matrilineal ethnic group living mostly in North Central Bangladesh.",
+    "best_score": 0.4869,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "12 In Bangladesh, there are about 100,000 Mandis who live mainly in the old Mymensingh district and in its bordering areas of the Indian State of Meghalaya at the southern edge of the Garo hills and adjacent plains.",
+    "best_score": 0.4676,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "Gradually, they have spread through Mymensingh, Netrokona, Sherpur, and Tangail districts.",
+    "best_score": 0.3605,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "Physically they are closer to the South East Asians than South Asians.",
+    "best_score": 0.3001,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s009",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "They often grow cash crops like pineapple, banana, etc. on their higher lands.",
+    "best_score": 0.4979,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "226 Samina Luthfa such, they possess knowledge about both forms of agricultural practices.",
+    "best_score": 0.4435,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "However, they did not regard this as indigenous knowledge.",
+    "best_score": 0.3846,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "The respondents of the study claimed that knowledge comes from books and they did not have knowledge.",
+    "best_score": 0.3092,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "This points to two things: first, the western concept of ‘knowledge’ had a different meaning to the Mandi.",
+    "best_score": 0.4486,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "Secondly, indigenous knowledge represents an empirically untenable dichotomy based on the representation of the ‘indigenous’ through western lenses.",
+    "best_score": 0.448,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s008",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "The latter was ascertained by the abundance of earth-worms in the land.",
+    "best_score": 0.4875,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s009",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "Moreover, due to the British government imposed ban on cutting of sal trees, the presence of smaller number of sal trees in the particular piece of land to be used for jhum was an important deciding factor.",
+    "best_score": 0.5792,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "230 Samina Luthfa grouping these very diverse set of indigenous values and knowledge into one broad category obscures diversity.",
+    "best_score": 0.389,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "According to an old farmer in Gayra, we do not grow the crops we used to grow during the jhum cultivation as those are no longer profitable.",
+    "best_score": 0.5558,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "Now we grow wet rice three times a year; banana, pineapple, ginger, mustard, soybean, cassava, jute, papaya, vegetables and fruits of different kinds, etc.",
+    "best_score": 0.5603,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "We grow crops that bring more profit or meet our consumption needs.",
+    "best_score": 0.479,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "They have children to feed, and for this reason they needed money which comes quickly only from cash crops like bananas or pineapples.",
+    "best_score": 0.5082,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "Answering why they always need so much cash, one Mandi farmer reported, “the Mandi day-laborers were hired by the big tree traders to cut trees of the forest illegally and when they got caught they needed cash for the trial and other legal costs.” Keeping in mind the dangers of high yielding varieties, I realize that romanticizing about indigenous people as in idyllic harmony with nature while the western world reaches the stars is as ethnocentric as it is to neglect indigenous knowledge as superstition.",
+    "best_score": 0.4733,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "All the respondents described mi-Mandi (Mandi rice) with respect and passion but none was convinced to produce those species for living because it was not a sustainable option today.",
+    "best_score": 0.561,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "This also described the Garo victimization and vulnerability that supports the theory about the front stage image of Garoness.",
+    "best_score": 0.437,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "232 Samina Luthfa the soil, water, rainfall and trees.",
+    "best_score": 0.44,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "The participants said since they no longer cultivate those crops they did not find any reason to save the seeds.",
+    "best_score": 0.4717,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Just as during crop selection the farmers would select to grow the crop that had shorter growth period and lower input cost and higher price in the market.",
+    "best_score": 0.5392,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "In such decisions, environment is a minor issue.",
+    "best_score": 0.4171,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "However, looking at it from a macro political ecology point of view, this loss of bio-diversity is non-repairable for our ecology.",
+    "best_score": 0.4542,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s008",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Their recent agricultural practices are no different than any Bangali farmers.",
+    "best_score": 0.4523,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s009",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Their knowledge about this new livelihood option is also similar to that of the Bangali farmers.",
+    "best_score": 0.461,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s010",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Therefore, their knowledge is not indigenous in especially positive way, rather it is knowledge that any farmers anywhere in the world could possess about their specific livelihoods.",
+    "best_score": 0.547,
+    "threshold": 0.58
+  }
+]

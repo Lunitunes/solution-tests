@@ -1,0 +1,91 @@
+[
+  {
+    "status": "rejected",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Gain, The last forests of Bangladesh: dying forests, mistaken plantations and immense sufferings of the forest people feature the forests of Bangladesh .",
+    "context_text": "2004; P. Gain, The last forests of Bangladesh: dying forests, mistaken plantations and immense sufferings of the forest people feature the forests of Bangladesh . Dhaka: SHED, 1998; and P.",
+    "reason": "ANCHOR is metadata, specifically the title/header of a book.",
+    "failed_checks": [
+      "ANCHOR is not an extractable community knowledge claim"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "The Mandi are a distinct ethnic group with unique physical features, social, cultural and economic practices.",
+    "context_text": "Gradually, they have spread through Mymensingh, Netrokona, Sherpur, and Tangail districts. The Mandi are a distinct ethnic group with unique physical features, social, cultural and economic practices. Physically they are closer to the South East Asians than South Asians.",
+    "reason": "ANCHOR does not contain a community knowledge claim related to climate, farming, environment, or culture.",
+    "failed_checks": [
+      "category",
+      "knowledge_type",
+      "semantic_facts"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "According to the oldest respondents, during the ‘days of jhum’ site selection for cultivation was based on the slopes of land and soil fertility.",
+    "context_text": "The front stage discourse about the Mandi conception of knowledge and relationship about environment is similarly exemplified by the portrayal of old agriculture as inherently environment-friendly by younger Mandi males. According to the oldest respondents, during the ‘days of jhum’ site selection for cultivation was based on the slopes of land and soil fertility. The latter was ascertained by the abundance of earth-worms in the land.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental Knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "Methodology Ethnographic research on agricultural practices, indigenous knowledge and environment of the Mandi was conducted in two villages named Beribaid and Gayrabaid of Madhupur in Tangail district of Bangladesh in summer of 2005 and 2007."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Traditional agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "My interviews generated information about the Mandi agriculture and indigenous knowledge including sifting cultivation, the history of use of modern farming methods among the Mandi, and the current mode of agriculture and their perception of the relationship between agriculture and the environment."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "file_type": "pdf",
+    "raw_text": "We grow boro rice (High Yielding Variety) in the naama or low lands and other crops in their thaan or uplands."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "file_type": "pdf",
+    "raw_text": "Mandi seeds had almost become extinct from the Madhupur forest area."
+  }
+]

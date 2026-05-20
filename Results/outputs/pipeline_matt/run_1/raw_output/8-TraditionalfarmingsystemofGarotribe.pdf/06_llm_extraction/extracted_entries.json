@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "MK-CL-001",
+    "raw_text": "In practicing traditional farming and regulating other livelihood activities the Garo tribe had developed indigenous knowledge of their own which was transmitted from generation to generation.",
+    "semantic_facts": [
+      "Garo tribe has indigenous knowledge",
+      "indigenous knowledge is transmitted from generation to generation"
+    ],
+    "location": "not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Environmental Knowledge",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement of indigenous knowledge transmission",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "1"
+    },
+    "keywords": [
+      "Garo tribe",
+      "indigenous knowledge",
+      "traditional farming",
+      "environmental observations"
+    ]
+  },
+  {
+    "id": "MK-CL-001",
+    "raw_text": "We found that Garo tribe applied their indigenous knowledge o n plain land and homestead management.",
+    "semantic_facts": [
+      "Garo tribe has indigenous knowledge of plain land and homestead management"
+    ],
+    "location": "Bangladesh (implied by the mention of Netrokona district in top_matches)",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on comparison hints and context, but not directly stated in anchor.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "1"
+    },
+    "keywords": [
+      "Garo tribe",
+      "indigenous knowledge",
+      "plain land management",
+      "homestead management"
+    ]
+  },
+  {
+    "id": "MK-CL-002",
+    "raw_text": "They mainly adopted Agroforestry farming technique for their early income and livelihoods.",
+    "semantic_facts": [
+      "Garo tribe uses Agroforestry farming technique"
+    ],
+    "location": "Garo tribe's location not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement in anchor",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "1"
+    },
+    "keywords": [
+      "Garo tribe",
+      "Agroforestry farming technique",
+      "Farming Adaptation",
+      "Traditional environmental observations"
+    ]
+  },
+  {
+    "id": "MK-CL-003",
+    "raw_text": "Consideri ng the present findings it is concluded that the indigenous knowledge of Garo tribes is helpful for the conservation of natural resources.",
+    "semantic_facts": [
+      "Garo tribes' indigenous knowledge is helpful for natural resource conservation"
+    ],
+    "location": "Bangladesh (implied by context)",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Environmental Conservation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement of conclusion based on findings",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "1"
+    },
+    "keywords": [
+      "Garo tribes",
+      "indigenous knowledge",
+      "natural resource conservation",
+      "Bangladesh"
+    ]
+  },
+  {
+    "id": "MK-CL-003",
+    "raw_text": "The main livelihood activities of Garos are agricultural practices in the plain land, homestead and in the forestland.",
+    "semantic_facts": [
+      "Garo people engage in agriculture as a primary source of livelihood"
+    ],
+    "location": "plain land, homestead, forestland",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "2"
+    },
+    "keywords": [
+      "Garo people",
+      "agriculture",
+      "plain land",
+      "homestead",
+      "forestland"
+    ]
+  },
+  {
+    "id": "MK-CL-003",
+    "raw_text": "But they managed their homesteads and forest land as agroforestry system namely agrosilvipastoral system and agrisilvicultural system respectively.",
+    "semantic_facts": [
+      "Garo people manage their homesteads and forest land using agroforestry systems"
+    ],
+    "location": "Garo tribe's land",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "2"
+    },
+    "keywords": [
+      "Garo people",
+      "agroforestry systems",
+      "homesteads",
+      "forest land"
+    ]
+  },
+  {
+    "id": "MK-CL-004",
+    "raw_text": "Garos managed their plain land and homestead since time immemorial.",
+    "semantic_facts": [
+      "Garos have been managing their plain land and homestead for a long time"
+    ],
+    "location": "Garo tribe's traditional lands",
+    "knowledge_type": "Traditional farming practices",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the source document",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "2"
+    },
+    "keywords": [
+      "Garo tribe",
+      "traditional farming practices",
+      "plain land management",
+      "homestead management"
+    ]
+  },
+  {
+    "id": "MK-CL-004",
+    "raw_text": "Traditional farming system There are three types of farming system found in the study area practiced by Garo community namely plain land agricultural cultivation, homestead Agroforestry, and participatory Agroforestry.",
+    "semantic_facts": [
+      "Garo community practices three types of farming systems: plain land agricultural cultivation, homestead Agroforestry, and participatory Agroforestry."
+    ],
+    "location": "study area",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "3"
+    },
+    "keywords": [
+      "Garo community",
+      "farming systems",
+      "plain land agricultural cultivation",
+      "homestead Agroforestry",
+      "participatory Agroforestry"
+    ]
+  },
+  {
+    "id": "MK-CL-004",
+    "raw_text": "The plain land is generally used for rain fed crop e.g.",
+    "semantic_facts": [
+      "Plain land is used for rain-fed crops"
+    ],
+    "location": "Garo region, Bangladesh",
+    "knowledge_type": "Agricultural practices",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "plain land",
+      "rain-fed crops",
+      "Garo region",
+      "Bangladesh",
+      "Agricultural practices"
+    ]
+  },
+  {
+    "id": "MK-CL-004",
+    "raw_text": "Sometime the gentle slope between the tillas is used for growin g maize, groundnut, mustard by applying minimum tillage.",
+    "semantic_facts": [
+      "Garo farmers use gentle slopes between tilla hills for growing maize, groundnut, and mustard with minimum tillage."
+    ],
+    "location": "Mandi/Garo region",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on the anchor text and context, this fact is likely true but not explicitly stated in the top matches.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Garo farmers",
+      "minimum tillage",
+      "maize",
+      "groundnut",
+      "mustard"
+    ]
+  },
+  {
+    "id": "MK-CL-005",
+    "raw_text": "Slopes around the tilla land are protected by raising hedges which also reduce the velocity of the water reaching the plain land.",
+    "semantic_facts": [
+      "Hedges are raised on slopes to protect tilla land from water velocity"
+    ],
+    "location": "Tilla land, plain land",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Flood Response",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Hedges",
+      "Slopes",
+      "Tilla land",
+      "Plain land",
+      "Flood Response"
+    ]
+  },
+  {
+    "id": "MK-CL-006",
+    "raw_text": "All land in the study area is suitable for paddy cultivation.",
+    "semantic_facts": [
+      "paddy cultivation is suitable on all land"
+    ],
+    "location": "study area",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Flood Response",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "ANCHOR text matches top match with high confidence score",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "paddy cultivation",
+      "flood response",
+      "local indicators of climate variability",
+      "study area"
+    ]
+  },
+  {
+    "id": "MK-CL-007",
+    "raw_text": "In between the two units 50cm wide and 20 cm deep drain is prepared for draining, watering, and taking care of seedling.",
+    "semantic_facts": [
+      "A 50cm wide and 20cm deep drain is prepared for drainage, watering, and seedling care."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Based on comparison hints with high confidence hint.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "drainage",
+      "watering",
+      "seedling care",
+      "farming adaptation",
+      "agricultural adaptation strategies"
+    ]
+  },
+  {
+    "id": "MK-CL-008",
+    "raw_text": "Seeds are poured loosely into the sack and remain it for 3 -4 days by covering it with straw.",
+    "semantic_facts": [
+      "Seeds are left to germinate in a sack covered with straw for 3-4 days."
+    ],
+    "location": "Garo tribe, Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Garo tribe",
+      "Bangladesh",
+      "seeds germination",
+      "sack covered with straw"
+    ]
+  },
+  {
+    "id": "MK-CL-009",
+    "raw_text": "After 3 -4 days new shoots come out from seeds.",
+    "semantic_facts": [
+      "Seeds germinate after 3-4 days"
+    ],
+    "location": "Garo region, Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Garo region",
+      "Bangladesh",
+      "Crop Timing",
+      "Agricultural adaptation strategies",
+      "Seed germination"
+    ]
+  },
+  {
+    "id": "MK-CL-010",
+    "raw_text": "After 6 -7 days interval they dragged the seedbed for 2-3 days.",
+    "semantic_facts": [
+      "dragging of seedbed after 6-7 days"
+    ],
+    "location": "Garo tribe in Netrokona district of Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in ANCHOR, supported by top matches",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Garo tribe",
+      "Netrokona district",
+      "Bangladesh",
+      "seedbed",
+      "dragging"
+    ]
+  },
+  {
+    "id": "MK-CL-011",
+    "raw_text": "Pricking and planting of seedling The seedbed is wetted about 10 -12 hours before pricking the seedling.",
+    "semantic_facts": [
+      "Wetting the seedbed 10-12 hours before pricking the seedling prevents damage to roots and shoots."
+    ],
+    "location": "Garo tribe in Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Supported by top matches with high scores.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Garo tribe",
+      "wetting seedbed",
+      "pricking seedling",
+      "roots and shoots damage prevention"
+    ]
+  },
+  {
+    "id": "MK-CL-012",
+    "raw_text": "For Boro cultivation, they kept the land weed free at least for 40 -45 days.",
+    "semantic_facts": [
+      "Boro cultivation requires land to be weed-free for at least 40-45 days"
+    ],
+    "location": "Garo region, Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Boro cultivation",
+      "land weed-free",
+      "Garo region",
+      "Bangladesh",
+      "Agricultural adaptation strategies"
+    ]
+  },
+  {
+    "id": "MK-CL-012",
+    "raw_text": "On an average, 120 cm water is applied for the lifetime of the Boro rice cultivation.",
+    "semantic_facts": [
+      "Boro rice cultivation requires 120 cm of water on average"
+    ],
+    "location": "Garo tribe in Bangladesh (implied by context)",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Flood Response",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "ANCHOR is directly stated as an average water application for Boro rice cultivation, and the context supports this fact.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Boro rice cultivation",
+      "water application",
+      "Garo tribe",
+      "flood response",
+      "agricultural adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-013",
+    "raw_text": "The rate of the fertilizer depends on the fertility of the land, season and the type of rice.",
+    "semantic_facts": [
+      "Fertilizer application rate is variable based on land fertility, season, and crop type."
+    ],
+    "location": "Garo tribe's farming practices in Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Soil Assessment",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Fertilizer application rate",
+      "Land fertility",
+      "Seasonal variation",
+      "Crop type"
+    ]
+  },
+  {
+    "id": "MK-CL-014",
+    "raw_text": "To improve the effectiveness and utility of the fertilizer the following rules are followed by Garo households- • All dissolute fertilizer are broadcasted before ploughing and laddering the land • If the land is infertile, 30% urea fertilizer is broadcast in 7 -10 days",
+    "semantic_facts": [
+      "Garo households use 30% urea fertilizer if the land is infertile.",
+      "Dissolute fertilizer is broadcasted before ploughing and laddering the land."
+    ],
+    "location": "Netrokona district of Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Soil Assessment",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "4"
+    },
+    "keywords": [
+      "Garo households",
+      "30% urea fertilizer",
+      "infertile land",
+      "dissolute fertilizer"
+    ]
+  },
+  {
+    "id": "MK-CL-014",
+    "raw_text": "About 13% Boro crops are destroyed by the insects attack.",
+    "semantic_facts": [
+      "Boro crops are destroyed by insect attacks"
+    ],
+    "location": "Garo tribe in Netrokona district of Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Based on comparison hints and anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Boro crops",
+      "insect attacks",
+      "Garo tribe",
+      "Bangladesh",
+      "farming adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-015",
+    "raw_text": "Sometimes insecticides are applied for the removal of the pests and insects.",
+    "semantic_facts": [
+      "Insecticides are sometimes used to remove pests and insects."
+    ],
+    "location": "Netrokona district, Bangladesh (implied by context)",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on comparison hints and anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Insecticides",
+      "Pests",
+      "Insects",
+      "Farming Adaptation",
+      "Traditional environmental observations"
+    ]
+  },
+  {
+    "id": "MK-CL-016",
+    "raw_text": "Then rice is collected from the rice strict.",
+    "semantic_facts": [
+      "Rice collection occurs after a certain percentage of ripeness"
+    ],
+    "location": "Garo region",
+    "knowledge_type": "Agricultural practices",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on the provided anchor text and context.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Rice collection",
+      "Garo region",
+      "Agricultural practices",
+      "Farming Practices"
+    ]
+  },
+  {
+    "id": "MK-CL-016",
+    "raw_text": "The production rate of Boro rice yield is 6 tons per hector.",
+    "semantic_facts": [
+      "Boro rice yield production rate is 6 tons per hectare."
+    ],
+    "location": "Mandi/Garo region",
+    "knowledge_type": "Crop yield data",
+    "category": "Agriculture",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement of crop yield production rate.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Boro rice",
+      "yield",
+      "production rate",
+      "hectare",
+      "Mandi/Garo"
+    ]
+  },
+  {
+    "id": "MK-CL-016",
+    "raw_text": "Homestead Agroforestry Home garden farming system is an ancient and widespread agroforestry system.",
+    "semantic_facts": [
+      "The Homestead Agroforestry Home garden farming system is an ancient and widespread agroforestry system."
+    ],
+    "location": "Garo tribe's homesteads",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Homestead Agroforestry Home garden farming system",
+      "Garo tribe",
+      "agroforestry system",
+      "Farming Adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-017",
+    "raw_text": "Planting materials Garo use seed, seedling and vegetative propagules to generate the plant in their home garden.",
+    "semantic_facts": [
+      "Garo people use seeds, seedlings, and vegetative propagules for planting in their home gardens."
+    ],
+    "location": "home garden",
+    "knowledge_type": "Agricultural practices",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Garo people",
+      "seeds",
+      "seedlings",
+      "vegetative propagules",
+      "home garden"
+    ]
+  },
+  {
+    "id": "MK-CL-017",
+    "raw_text": "They broadcast or put the seeds in a certain place and watering.",
+    "semantic_facts": [
+      "Broadcasting or direct seeding is used by Garo farmers.",
+      "Watering continues after germination."
+    ],
+    "location": "Garo home garden",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct match with top matches.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Garo",
+      "broadcasting",
+      "direct seeding",
+      "watering",
+      "germination"
+    ]
+  },
+  {
+    "id": "MK-CL-018",
+    "raw_text": "Sometimes they throw the seeds after consuming the fruits.",
+    "semantic_facts": [
+      "Seeds are thrown away after consumption of fruits."
+    ],
+    "location": "Mandi/Garo region",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on direct statement in anchor.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Seeds",
+      "Fruits",
+      "Mandi/Garo region",
+      "Agricultural adaptation strategies",
+      "Farming Adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-019",
+    "raw_text": "After consuming the fruits they sow the seeds.",
+    "semantic_facts": [
+      "They sow seeds after consuming fruits."
+    ],
+    "location": "Mandi/Garo region",
+    "knowledge_type": "Agricultural practice",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on the anchor text and context, this fact is a common agricultural practice in the Mandi/Garo region.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Farming Practices",
+      "Agricultural Practice",
+      "Mandi/Garo Region",
+      "Seeds Sowing",
+      "Fruit Consumption"
+    ]
+  },
+  {
+    "id": "MK-CL-019",
+    "raw_text": "Planting pattern Most of the Garo were found to",
+    "semantic_facts": [
+      "Most of the Garo people use a specific planting pattern"
+    ],
+    "location": "Garo tribe in Bangladesh (implied by context)",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "Medium",
+    "confidence_note": "Based on comparison hints and anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "5"
+    },
+    "keywords": [
+      "Garo tribe",
+      "planting pattern",
+      "farming practices",
+      "traditional environmental observations"
+    ]
+  },
+  {
+    "id": "MK-CL-019",
+    "raw_text": "Fruit trees are always planted near the house.",
+    "semantic_facts": [
+      "Fruit trees are planted near houses for protection"
+    ],
+    "location": "Garo community in Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor and supported by context.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Fruit trees",
+      "Planting near houses",
+      "Garo community",
+      "Bangladesh",
+      "Agricultural adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-020",
+    "raw_text": "Timber species are planted usually away from their home especially in the northwest side of home to protect their living houses.",
+    "semantic_facts": [
+      "Timber species are planted away from homes",
+      "Protection of living houses is a consideration for planting timber"
+    ],
+    "location": "Northwest side of home",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "ANCHOR matches with top_match (1) with high confidence",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Timber species",
+      "Farming Adaptation",
+      "Traditional environmental observations",
+      "Garo tribe",
+      "Northwest side"
+    ]
+  },
+  {
+    "id": "MK-CL-021",
+    "raw_text": "Most of the Garo houses have two - entrance road, which are planted with Supari.",
+    "semantic_facts": [
+      "Garo houses often have two entrance roads planted with Supari."
+    ],
+    "location": "Garo tribe's homestead garden",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "ANCHOR matches top_match (0.91) in category and knowledge type.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Garo houses",
+      "Supari",
+      "Farming Adaptation",
+      "Traditional environmental observations",
+      "Homestead garden"
+    ]
+  },
+  {
+    "id": "MK-CL-022",
+    "raw_text": "Weeds are used as mulch if they are herb and not used as fodder.",
+    "semantic_facts": [
+      "Weeds can be used as mulch.",
+      "Herb weeds should not be fed to cattle."
+    ],
+    "location": "Not specified",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Weeds",
+      "Mulch",
+      "Herb",
+      "Fodder",
+      "Garo"
+    ]
+  },
+  {
+    "id": "MK-CL-023",
+    "raw_text": "In case of vegetable if any insect attack occurs they use ash to prevent those.",
+    "semantic_facts": [
+      "Ash is used to prevent insect attacks on vegetables."
+    ],
+    "location": "Garo tribe in Netrokona district, Bangladesh (implied by context)",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Garo tribe",
+      "vegetable farming",
+      "insect attack prevention",
+      "ash use"
+    ]
+  },
+  {
+    "id": "MK-CL-024",
+    "raw_text": "Most of them use cow dung and ash as manure, no chemical fertilizer was reported to use.",
+    "semantic_facts": [
+      "Cow dung and ash are used as manure.",
+      "No chemical fertilizers are used."
+    ],
+    "location": "Mandi/Garo region",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Cow dung",
+      "Ash",
+      "Manure",
+      "Chemical fertilizers",
+      "Farming adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-025",
+    "raw_text": "When they heard somewhat metallic sounds, they confirmed about the maturity of the plants.",
+    "semantic_facts": [
+      "The Garo farmers check tree maturity by striking them with a dao and listening for a metallic sound."
+    ],
+    "location": "Garo tribe in Bangladesh",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Seasonal Observation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the anchor text.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Garo farmers",
+      "tree maturity",
+      "dao",
+      "metallic sound",
+      "seasonal observation"
+    ]
+  },
+  {
+    "id": "MK-CL-026",
+    "raw_text": "It was reported that they harvested the tree species during the winter season.",
+    "semantic_facts": [
+      "Tree species are harvested in winter"
+    ],
+    "location": "Garo tribe's traditional farming system, Netrokona district of Bangladesh",
+    "knowledge_type": "Seasonal forecasting practices",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Confirmed by multiple top matches with high scores",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Tree species",
+      "Winter season",
+      "Fungal and insect attack",
+      "Low temperature and humidity"
+    ]
+  },
+  {
+    "id": "MK-CL-027",
+    "raw_text": "Sattar (1998) assed the scientific basis of the reason that trees has lesser chance of attach by the fungus and insects during winter season due to low temperature and humidity.",
+    "semantic_facts": [
+      "Trees have a lower chance of fungal and insect attack during winter due to low temperature and humidity."
+    ],
+    "location": "Durgapur tract",
+    "knowledge_type": "Seasonal forecasting practices",
+    "category": "Crop Timing",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Based on the anchor text, which directly states the reason for trees having a lower chance of fungal and insect attack during winter.",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Trees",
+      "Fungal and insect attack",
+      "Winter season",
+      "Low temperature",
+      "Humidity"
+    ]
+  },
+  {
+    "id": "MK-CL-028",
+    "raw_text": "Most of the land property of the forest department is used as participatory agroforestry that is called woodlot plantation by the Garos.",
+    "semantic_facts": [
+      "The Garo people use participatory agroforestry, known as woodlot plantation."
+    ],
+    "location": "forest department",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Garo people",
+      "participatory agroforestry",
+      "woodlot plantation",
+      "forest department",
+      "agricultural adaptation"
+    ]
+  },
+  {
+    "id": "MK-CL-028",
+    "raw_text": "Every Garo participant gets one hectares land year to year as a renewable basis.",
+    "semantic_facts": [
+      "Garo participants receive 1 hectare of land per year",
+      "land allocation is renewable"
+    ],
+    "location": "Garo community, Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from source document",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Garo community",
+      "land allocation",
+      "renewable basis",
+      "farming practices",
+      "traditional environmental observations"
+    ]
+  },
+  {
+    "id": "MK-CL-028",
+    "raw_text": "Garo participant follows the agrisilvicultural system in this forest land .",
+    "semantic_facts": [
+      "Garo participants follow an agrisilvicultural system"
+    ],
+    "location": "forest land",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Practices",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Direct statement from the anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "6"
+    },
+    "keywords": [
+      "Garo",
+      "agrisilvicultural system",
+      "forest land",
+      "farming practices"
+    ]
+  },
+  {
+    "id": "MK-CL-028",
+    "raw_text": "In case of Garo tribe poor, landless, and Garo households adjacent to the project area were selected as participants.",
+    "semantic_facts": [
+      "Garo tribe",
+      "poor",
+      "landless",
+      "households adjacent to the project area"
+    ],
+    "location": "project area",
+    "knowledge_type": "Community selection criteria",
+    "category": "Farming and Community",
+    "exceptions": "",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in anchor text",
+    "source": {
+      "citation": "8-TraditionalfarmingsystemofGarotribe.pdf",
+      "page": "7"
+    },
+    "keywords": [
+      "Garo tribe",
+      "poor",
+      "landless",
+      "households",
+      "project area"
+    ]
+  }
+]

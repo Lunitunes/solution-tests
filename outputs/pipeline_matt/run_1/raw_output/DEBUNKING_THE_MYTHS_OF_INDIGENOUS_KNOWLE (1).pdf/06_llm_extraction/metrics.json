@@ -1,0 +1,33 @@
+{
+  "stage": "llm_extraction",
+  "mode": "llm",
+  "input_candidates": 15,
+  "accepted_records": 8,
+  "rejected_records": 7,
+  "llm_calls": 14,
+  "llm_failures": 0,
+  "llm_timeouts": 0,
+  "precheck_rejections": 1,
+  "postcheck_rejections": 0,
+  "estimated_prompt_chars": 55027,
+  "estimated_response_chars": 10491,
+  "ollama_base_url": "http://127.0.0.1:11434",
+  "ollama_model": "llama3.1:8b",
+  "ollama_reachable": true,
+  "model_available": true,
+  "processed_candidates": 15,
+  "max_llm_candidates": null,
+  "total_llm_seconds": 58.12,
+  "average_llm_seconds": 4.15,
+  "slowest_llm_seconds": 5.07,
+  "gpu": {
+    "available": true,
+    "name": "NVIDIA GeForce RTX 4080",
+    "memory_total_mb": 16376,
+    "memory_used_start_mb": 10031,
+    "memory_used_end_mb": 10029,
+    "peak_memory_used_mb": 10031,
+    "utilization_start_percent": 2,
+    "utilization_end_percent": 41
+  }
+}

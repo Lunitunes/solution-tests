@@ -1,0 +1,1800 @@
+[
+  {
+    "status": "rejected",
+    "reason": "Author affiliation or document metadata",
+    "failed_checks": [
+      "author_affiliation_or_metadata"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p1:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text": "Watts (eds.), Violent Environment , New York: Cornell University Press, 2001 2 P.A. Walker, Political Ecology: Where is the ecology? Progress in Human Geography, Vol. 29, No. 1, 2005, p. 74"
+  },
+  {
+    "status": "rejected",
+    "reason": "Author affiliation or document metadata",
+    "failed_checks": [
+      "author_affiliation_or_metadata"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p2:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text": "Brookfield (Eds.), Land degradation and society . London: Methuen, 1987, pp. 13-17. 4 L. Gezon & S. Paulsen, ‘Pl ace, Power, Difference’ in Political Ecology across Spaces, Scales and Social Groups ; S. Paulson, L. Gezon & M. Watts (Eds.), New Jersey: Rutgers University Press, 2005, p. 2. 5 M.R. Dove. “The life cycle of indigenous knowledge, and the case of Natural Rubber anthropological perspectives R. Ellen, P. Parkes, A. Bicker (Eds.). Amsterdam:"
+  },
+  {
+    "status": "rejected",
+    "reason": "Author affiliation or document metadata",
+    "failed_checks": [
+      "author_affiliation_or_metadata"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "file_type": "pdf",
+    "raw_text": "The word ‘environment’ itself was not a significant part of Mandi lives. However, the Mandi farmers recognized and identified their relationships with 47 S. Luthfa, “Structural Ad justment Policy, Agriculture and Pauperization in Bangladesh”, The Social Science Review, The Dhaka University Studies Part D, Vol. 12, No. 1, 2004. 48 E. Bal, They Ask if We Eat Frogs, 2000"
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Mostly citation/reference text",
+    "failed_checks": [
+      "mostly_citation_reference_text"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p17:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "17",
+    "file_type": "pdf",
+    "raw_text_preview": "Agrawal, Indigenous and Scientific Knowledge: Some Critical Comments” in comments and response in Indigenous Knowledge and Development Monitor, Vol.3(3-4), Vol.4(1-2), 1995b; A. Agrawal, “Indigenous knowledge and the politics of classification” in International Social Science Journal: Indigenous Knowledge, Special Issue September 2002, p.173; A. Agrawal, “Environmentality: Community, intimate government and environmental subjects in Kumaon, India” in Current Anthropology, Vol.46(2), 2005."
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p1:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text_preview": "Journal of the Asiatic Society of Bangladesh (Hum.), Vol. 59(1), 2014, pp. 211-237 DEBUNKING THE MYTHS OF INDIGENOUS KNOWLEDGE: TOWARDS A POLITICAL ECOLOGY OF THE MANDI OF MADHUPUR, BANGLADESH* Samina Luthfa** Abstract This paper examines the concept of indi genous knowledge and its role in the politics of indigenous movements from a political ecology perspective. It offers an empirical analysis of indigenous knowledge among the Mandi (Mande/Garo), a matrilineal ethnic group in Bangladesh. This ",
+    "paragraph_best_score": 0.4445,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p1:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "1",
+    "file_type": "pdf",
+    "raw_text_preview": "Indigenous knowledge lives because it serves the role of a weapon for both sides of the development apparatus. 1. Introduction This reciprocal relationship between nature and humans– humans are naturalized and nature is humanized—in which labor is active, transformative, and social (the appropriation of Nature is determined by social relations, particularly relations of ownership and control). The properties of natural resources and environmental processes shape, in complex ways, the transformat",
+    "paragraph_best_score": 0.4282,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p2:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text_preview": "212 Samina Luthfa economy that encompasses the constantly shifting dialectic between society (classes and groups within it) and land-based resources. 3 Political ecology developed around a set of core concepts: first, resource use is organized and transmitted through social relations that may result in the imposition of excessive pressure of production on the environment. Second, the field recognizes plurality of positions, perceptions, interests and rationalities in relation to the environment ",
+    "paragraph_best_score": 0.5056,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p2:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "2",
+    "file_type": "pdf",
+    "raw_text_preview": "The concept of indigenous knowledge has been widely used by academics as well as development activists throughout the world to explain the relationship between indigenous populations and their environments to bring sustainable development to the indigenous populations worldwide. My research inquires how the concept of indigenous knowledge functions theoretically and empirically. Since there has been considerable debate about the content, usage and impact of indigenous knowledge in sustainable de",
+    "paragraph_best_score": 0.4838,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p3:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 213 suggests that indigenous knowledge is ‘the science of the people’ that is inherently conservationist and in harmony with the eco-system. 6 However, there is a third perspective, which is close to political ecology approach. According to this perspective, dividing knowledge into scientific and indigenous is flawed, since scientifically valid knowledge cannot be separated from its indigenous base. 7 According to this view, indigenous knowledge does n",
+    "paragraph_best_score": 0.4864,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p3:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "raw_text_preview": "Moreover, I show that the local space is not only shaped by his connectedness, it also shapes. I show these through an empirical case. The major problems that I address in this research are; how does indigenous knowledge as a concept function in academic and development discourse? How does indigenous knowledge function in a particular indigenous community in question? Also, how does the indigenous community negotiate with the globally connected processes of development through using indigenous k",
+    "paragraph_best_score": 0.4167,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p3:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "3",
+    "file_type": "pdf",
+    "raw_text_preview": "Sundar, “The management programme” Indigenous Knowledge and its transformations: critical anthropological perspectives , R. Ellen, P. Parkes & A. Bicker (Eds.), Amsterdam: Harwood, 2000 7 A. Agrawal, “Dismantling the divide between Indigenous and Scientific Knowledge” in Development and Change Vol. 26, 1995a, pp. 413-439; and R. Ellen & H. Harris, “Introduction” in Indigenous Knowledge and its transformations , Amsterdam: Harwood, 2000",
+    "paragraph_best_score": 0.4405,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text_preview": "214 Samina Luthfa practices that are rooted in local knowledge. This decade-long predominance led governments of many countries to plan projects to conserve local ecology by removing the indigenous people from their environment. 8 However, the opposite ‘romantic’ view of indigenous knowledge suggesting that indigenous knowledge is more eco-friendly than west ern science has political implications since it allows indigenous communities to lobby for and/or fight for their land rights. Therefore, t",
+    "paragraph_best_score": 0.5246,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text_preview": "The basic focus of these FGDs was on the current agricultural practices and their relationship with indigenous knowledge and environment. Age and sex differentiated data revealed differences of opinion and even of facts and experiences. 9 All of the participants were married. The males started their agricultural activities only after their marriage when they moved into the wife’s or her parents’ house. Table 1: Demographic Features of the Mandi of Madhupur. Age Groups Sex Level of Education 20-3",
+    "paragraph_best_score": 0.4912,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text_preview": "The strength and openness of the Mandi women is one of the most appealing features of the group.",
+    "paragraph_best_score": 0.5174,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text_preview": "Christianity and changing government policies have had the largest impact on Mandi communities in recent decades. Unlike their neighbors, more than 90 percent of the Mandi are Christians.15 Due to the presence of educated Christian missionaries in the neighborhood, the Mandi have high level of literacy. 10 The broad range may be the result of the ongoing debate about some community’s indigenous identity. 11 Other ethnonyms are: Garo and Mande. Bangalis tend to call them Garo. Though for the Garo",
+    "paragraph_best_score": 0.4661,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "file_type": "pdf",
+    "raw_text_preview": "Bal, They Say We Eat Frogs, 2000.",
+    "paragraph_best_score": 0.4691,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p7:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "7",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 217 Source: Islam, S. (Ed.) 2004. Banglapedia: National Encyclopedia of Bangladesh. Figure 1: Madhupur Tract The Mandis constitute less than one tenth of one per cent of the population in Bangladesh, a tiny minority among more than one hundred fifty million Bangladeshis. Inevitably, the Bangalis have a far larger presence in the day-to- day life of the Mandis than Mandis have in the lives of Bangalis. Historically, the Mandi did not own land and whatev",
+    "paragraph_best_score": 0.5217,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p8:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "8",
+    "file_type": "pdf",
+    "raw_text_preview": "218 Samina Luthfa 2.3. Indigenous Knowledge A very early definitio 16 of indigenous technical knowledge regards this knowledge as the result of a general intellectual process of creating order out of disorder and not simply as a response to practical human needs. 17 Indigenous knowledge is the unique, traditional, local knowledge existing within and developed around the specific conditions of women and men localized for generations to a particular geographic area. Such knowledge systems are cumu",
+    "paragraph_best_score": 0.5455,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p8:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "8",
+    "file_type": "pdf",
+    "raw_text_preview": "I came across the following terminologies in existing literature - traditional, local, folk, indigenous environmental/ technical knowledge, ethnoscience, rural peoples’ knowledge, and so on. All these have been used interchangeably and with shared inter-subjective understanding with the term indigenous knowledge. I shall use the term indigenous knowledge instead of one or the other of all these variants since they all refer to the same focal semantic space. 17 M. Howes and R. Chambers. “Indigeno",
+    "paragraph_best_score": 0.4589,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p8:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "8",
+    "file_type": "pdf",
+    "raw_text_preview": "Jerome. “Intellectual Property Rights and indigenous peoples: a history of the topic as an object of study” in Regional Worlds: cultural environments and development debate, 1996.; A. Agrawal. “Dismantling the divide between Indigenous and Scientific Knowledge” in Development and Change Vol. 26, 1995a, pp. 413-439; A. Agrawal, “Indigenous and Scientific Knowledg e: Some Critical Comments” in comments and response in Indigenous Knowledge and Development Monitor, Vol. 3(3-4), Vol. 4(1-2), 1995b; P",
+    "paragraph_best_score": 0.4349,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p9:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "9",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 219 Robert Chambers’ group at the Institute of Development Studies in 1979 influenced by the disillusionment with the top-down development practices by the end of 1970s due to the lack of understanding of local situations and reliance on misconceptions and erroneous information 21 As a result development activists started to look for ‘alternative wisdom in development initiatives’ for their projects’ success. Indigenous knowledge for sustainable develo",
+    "paragraph_best_score": 0.4002,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p9:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "9",
+    "file_type": "pdf",
+    "raw_text_preview": "Modernism/ Tribalist Discourse The inherent ethnocentrism and elitism of twentieth century global science presents a heritage of denial, which has been justified by methodological reductionism and evaluative process in the realm of scientific knowledge that render indigenous knowledge as “unscientific”. During the late European colonial period, in scientific fieldwork at South and South-East Asia, traditional local knowledge was evident but mute since the source of such local knowledge in the sc",
+    "paragraph_best_score": 0.3589,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p9:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "9",
+    "file_type": "pdf",
+    "raw_text_preview": "Sillitoe, “The development of Indi genous Knowledge: a new Anthropology” in Current Anthropology, Vol. 39, No. 2, 1999, pp. 223-252 22 M. Howes, “The use of Indigenous Technical Knowledge in development” in Indigenous Knowledge Systems and Development , D. Brokensha, D.M. Warren and O. Werner (Eds.), Washington DC: Univer sity Press of America, 1980; M. Howes and R. Chambers, 1980, “Indigenous Technical Knowledge: Analysis, Implications and Issues” in Indigenous Knowledge Systems and Development",
+    "paragraph_best_score": 0.4245,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p10:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "10",
+    "file_type": "pdf",
+    "raw_text_preview": "220 Samina Luthfa Political Ecology of Indigenous Tribalist discourse Indigenousism/ people’s discourse Politics of IK Discourse Development Research on indigenous Academic Research on indigenous IFIs, IDIs, INGOs, NNGOs, LNGO Pharmaceuticals, Life Industry & Biodiversity businesses (MNCs) Western empiricism Local empiricism Front stage presentations & movement for rights for share in development pie Scientizing Academic and Action research - Praxis Political Leaders & ‘environmentalit y’ Commun",
+    "paragraph_best_score": 0.4109,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p10:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "10",
+    "file_type": "pdf",
+    "raw_text_preview": "To these scholars, indigenous knowledge had little scientific validity and had negative impact on the environment via abusive practices such as use of fire in the swidden fields and overexploitation of the resource base. 23 Chamber and Richards 1995 , cited in R. Ellen, R and H. Harris, “Introduction” in Indigenous Knowledge and its transformations: critical anthropological perspectives, 2000. 24 A. Masipiquena, G.A. Persoon and D.J. Snelder, “The Use of Fire in the Northeastern Luzon” 2000.",
+    "paragraph_best_score": 0.4117,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p11:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "11",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 221 3.1. Modernism – the Mandi Case In the case of the Mandi, the Garo self image presented a critique of ‘Garo’ as a social category.25 The Garo discourse is shaped by the interaction of both the tribalist and indigenous discourse. In the tribalist discourse, scholars, and tribal people themselves reproduce the image of indigenous groups as primitive and isolated people without history. Even though historical scrutiny refutes the very notion of a trib",
+    "paragraph_best_score": 0.4214,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p11:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "11",
+    "file_type": "pdf",
+    "raw_text_preview": "The Mandi self image reflects the difference between the image they wish to convey to outsiders (front stage) and the image they have of themselves (backstage). In backstage discourse, Mandi present their identity first as primitive - fixed by birth and tied with nature in a deterministic and inflexible way. Secondly, their identity is of a ‘pure tribe’ loosing its distinct culture through ‘feeling Garo, acting Bangali’ image. However, in the public image of the Mandi in national, international ",
+    "paragraph_best_score": 0.4387,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p11:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "11",
+    "file_type": "pdf",
+    "raw_text_preview": "Although the Mandi self image depends on being a pure natural tribe, due to the negative social connotation of ‘tribal’ arising from modernism, they create a public image that they have outgrown this tribalness. Memories of victimization by the Bangali Muslims motivate the Mandis to project images of their vulnerability so that state, national and international development and humanitarian organizations can help protect them from the majority. The Mandi 25 E. Bal, They Ask if We Eat Frog, 2000. ",
+    "paragraph_best_score": 0.4797,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p12:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "12",
+    "file_type": "pdf",
+    "raw_text_preview": "222 Samina Luthfa image as ‘the children of the forest’ is crucial for those living in Madhupur to make sure that their forest does not become an eco-park forcing eviction of the community from their ancestral land. 3.1.1. Madhupur Forest and the Mandi Agriculture After the independence of Pakistan in 1947 from British rule, Madhupur was declared a reserve forest in 1952 and a national park in 1961. 28 However, in 1971 with the establishment of Bangladesh, the Forest Department banned the Mandi ",
+    "paragraph_best_score": 0.4592,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p12:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "12",
+    "file_type": "pdf",
+    "raw_text_preview": "The other is through creating a new self-image as indigenous community victimized by the majority. The first presents us with how the tribalist discourse works for the Mandi and the second one shows how the indigenousim works. Farmers participating in the FGDs reported that they were engaged in wet rice cultivation and fruit and vegetable plantations like their neighboring Bangalis. According to their account, they stopped their generation-old jhum cultivation and switched to ‘modern’ cultivatio",
+    "paragraph_best_score": 0.5483,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p12:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "12",
+    "file_type": "pdf",
+    "raw_text_preview": "Doneys, “Gender and environmental struggles: voices from Adivasi Garo community in Bangladesh” in Gender, Place & Culture: A Journal of Feminist Geography, 2000. 29 Khas land is land that is under government’s reserve (khas) which is unsettled.",
+    "paragraph_best_score": 0.3763,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p13:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "13",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 223 Jhum formally ended at the end of Pakistani regime when Madhupur was declared a ‘reserved forest’ and the Mand i were forbidden to enter the forest. It was not until the liberation of Bangladesh that the ban actually took effect. Similarly, the respondents in my study, from all three age groups reported to have done or seen jhum cultivation until early 1980s. There are two possible explanations as follows; either jhum cultivation continued to be pe",
+    "paragraph_best_score": 0.4791,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p13:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "13",
+    "file_type": "pdf",
+    "raw_text_preview": "This continued until recently when the western scholars became interested in traditional knowledge. This was partly because of the failure of top-down development schemes and the crisis in the high modernist projects of science and technology envisioned by the western scholars. 4. Indigenousism Some scholars referred to the emergence, growth and contemporary attention to the indigenous knowledge as a ‘revolution’ occurring in the field of development. This romantic view defines indigenous knowle",
+    "paragraph_best_score": 0.4205,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p13:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "13",
+    "file_type": "pdf",
+    "raw_text_preview": "Sillitoe, “The development of Indigenous Knowledge: a new Anthropology” in Current Anthropology, Vol. 39, No. 2, 1998, pp. 223-252; N. Sundar, “The management programme” in Indigenous Knowledge and its transformations: critical anthropological perspectives. 2000.",
+    "paragraph_best_score": 0.404,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p14:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "14",
+    "file_type": "pdf",
+    "raw_text_preview": "224 Samina Luthfa harmony with the nature. 33 This harmony enables indigenous people to identify plant life, their uses, and relationship with the wider eco-system better than the western-trained scientists. Indigenous knowledge is also regarded to have comparative advantage over scientific knowledge in assessing changes in eco- system. Therefore, the proponents of indigenousism suggested using indigenous knowledge as the ‘eyes and ears of science’. For both western and non-western elites alike,",
+    "paragraph_best_score": 0.5161,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p14:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "14",
+    "file_type": "pdf",
+    "raw_text_preview": "Interestingly, this grass root-focused paradigm of indigenousism emerged from market liberals, who promote market forces and decry state interventions along with the neo-populists who advocate participation and empowerment 35. This recognition of the indigenous is also due to the understanding that such knowledge can contribute to the conservation of bio-diversity, rare species, protected areas, ecological processes and to sustainable resource use in general. This view envisioned connecting loca",
+    "paragraph_best_score": 0.4624,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p14:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "14",
+    "file_type": "pdf",
+    "raw_text_preview": "In recent decades this tradition is articulated through the voices of governments, NGOs, scientists, citizens. Also, some academic and development professionals make indigenous knowledge more acceptable with catchwords like ‘participation’, ‘empowerment’, ‘bottom – up’ that can be slotted into the western development paradigms. 33 Bessaignet 1964 cited in E. Bal, They Ask If We Eat Frogs, 2000, R. Ellen and H. Harris, “Introduction” in Indigenous Knowledge and its transformations, 2000. 34 M. Ho",
+    "paragraph_best_score": 0.4945,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p14:c0003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "14",
+    "file_type": "pdf",
+    "raw_text_preview": "Kalland, “Indigenous Knowledge: Prospects and Limitations” in Indigenous Knowledge and its transformations, 2000, p. 324; P. Sillito e, “The development of Indigenous Knowledge: a new Anthropology” in Current Anthropology, 1998",
+    "paragraph_best_score": 0.4544,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p15:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "15",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 225 Table 2: Myths of Indigenous Knowledge. Tribalist discourse Indigenousism Third View (Debunking myths) superstition of savages science of people though not just science Dividing knowledge is erroneous.",
+    "paragraph_best_score": 0.3229,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p15:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "15",
+    "file_type": "pdf",
+    "raw_text_preview": "It summarizes diverse sources of knowledge under two categories no scientific element in it more scientific than western science indigenous and scientific cannot possibly be untouched by and separated from each other traditional and static can be preserved by recording and codifying reification of traditional and loses distinctiveness if archived depletes and destroys the environment inherently conducive to environment Only indigenousness can not explain people’s relation with environment Natura",
+    "paragraph_best_score": 0.4588,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p15:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "15",
+    "file_type": "pdf",
+    "raw_text_preview": "This dualism persists through relegating the knowledge of indigenous people as something different (less) than what is called ‘scientific’ and by unifying a wide range of diverse knowledge and practices of varied communities under the same umbrella concept of indigenousness. 4.1. Mandi way of Indigneousism - New Agriculture The Mandi farmers possessed a vast amount of knowledge about their land, crops, climate change, tree coverage and crop production. They learned techniques of agriculture thro",
+    "paragraph_best_score": 0.5461,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p15:c0003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "15",
+    "file_type": "pdf",
+    "raw_text_preview": "They have given up their traditional way of shifting cultivation to the newer agricultural practices and had to learn and adjust with the newer agriculture. As 37 For similar findings see, R. Burling, Strong Women of Madhupur, 1997.",
+    "paragraph_best_score": 0.4974,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "file_type": "pdf",
+    "raw_text_preview": "Not so surprisingly, according to one of the most educated participants of the FGDs, the rationale for such taboo emerged from the Mandi consciousness about their environment rather than the regulations of the British rulers against cutting sal trees. This reflects how an educated Mandi reinforces the ‘children of the forest’ image as the front stage discourse of the For example, the schoolteacher, who held the romantic view of traditional Mandi way of life, emphasized the sacred and supernatura",
+    "paragraph_best_score": 0.5079,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "file_type": "pdf",
+    "raw_text_preview": "The Mandi self-image regarded this sort of indigenousness as the ‘front stage’ presentation of their image to the outsiders to prove that they are the ‘children of the forest’. The fr ont stage presentation of indigenousness stems from the opposition to the tribalist modernism. Through these self-images of ‘victimhood’ and ‘children of the forest’, they try to interact with the majority and mingle with them without loosing their unique Garoness. This is a",
+    "paragraph_best_score": 0.4136,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p17:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "17",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 227 way to gain access to the ‘development’ by participating in the indigenous discourse.38 The Mandi use their indigenous identity to unite as a group that provide them with the political platform to struggle for their rights as indigenous people in the era of global attention to their indigenous identity as ‘children of the forest’. However, in the next section, I show why indigenous knowledge, in particular, after being criticized for over a decade,",
+    "paragraph_best_score": 0.4799,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p17:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "17",
+    "file_type": "pdf",
+    "raw_text_preview": "Critiques of indigenous knowledge argued that it is outlandish for any knowledge to be forever marked or fixed as 'indigenous' or 'western'. 40 In fact the same knowledge can be classified one way or the other, depending on the interests it serves, the purposes for which it is harnessed, or the manner in which it is generated. Western scientific knowledge and the procedures of generating such knowledge serve western interests. To privilege this over other forms of knowledge and procedures of kno",
+    "paragraph_best_score": 0.5022,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p18:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "18",
+    "file_type": "pdf",
+    "raw_text_preview": "228 Samina Luthfa for bio-prospecting for herbal medicine and many more. In the process of organizing, recording and separating the so-called useful indigenous knowledge, many local and national non-governmental organizations become involved and the remote indigenous habitat also opens up for their operation of ‘sustainable development’. In reality, the epistemic origin of much knowledge is hidden and this secrecy has contributed to the emergence of a perceived divide between the scientific and ",
+    "paragraph_best_score": 0.4976,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p18:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "18",
+    "file_type": "pdf",
+    "raw_text_preview": "In addition, the transformation of European botanical science occurred through contact with South Asian methodologies of classification during the colonial era. Given the long history of mutual knowledge transfer going back to ancient times, any division between European and Asian botanical systems must be construed as arbitrary. Driven by the “scientific” fervor of twentieth century, western or western-trained scholars could rarely recognize such mutual reciprocity in the pursuit of scientific ",
+    "paragraph_best_score": 0.5009,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p18:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "18",
+    "file_type": "pdf",
+    "raw_text_preview": "Ultimately, by demarcating useful versus useless knowledge of the indigenous people through ‘scientizing’ it, knowledge is separated and cloistered from the 41 R. Ellen and H. Harris, “Introduction” in Indigenous Knowledge and its transformations: critical anthropological perspectives, 2000, p.7 42 A. Agrawal, “Environmentality: Community, intimate government and environmental subjects in Kumaon, India” in Current Anthropology, Vol. 46(2), 2005",
+    "paragraph_best_score": 0.4533,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p19:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "19",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 229 people and also depoliticized. It fails to address the embedded power inequality between the indigenous and the non-indigenous that is responsible for the very existence of indigenousness. In the end we open up the indigenous livelihood for bio-prospecting by the life industry and development prospecting by the NGOs for their development. After the ex traction there is litt le reason left to pay much attention to the indigenous people. Thus documen",
+    "paragraph_best_score": 0.4664,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p19:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "19",
+    "file_type": "pdf",
+    "raw_text_preview": "The concept of indigenous knowledge, therefore, glosses over differences in self-interest as differences in knowledge and represents political challenges of authority and rights as a pedagogical challenge to reveal unrecorded indigenous knowledge. Different communities residing even in the same ecological environment can have different indigenous knowledge bases, or different interpretations of the similar knowledge or practices. As such, demarking the territory of the concept, indigenous knowle",
+    "paragraph_best_score": 0.4092,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p19:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "19",
+    "file_type": "pdf",
+    "raw_text_preview": "Dove, “The life cycle of indigenous knowledge, and the case of Natural Rubber production” in Indigenous Knowledge and its transformations, 2000. pp. 230-236 45 I. Nicolaisen,“Timber, Culture, and Ethnic ity: The Politicization of Ethnic Identity among the Punan Bah” Indigenous People and the State: Politics, land, and ethnicity in the Malayan Peninsula and Borneo , R. L. Winzeler (ED). Connecticut: Yale Southeast Asia Studies, 1998, pp. 228, 259; J.P. Brosius, “Local Knowledge, Global Claims: On",
+    "paragraph_best_score": 0.3852,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "file_type": "pdf",
+    "raw_text_preview": "For example, their traditional role of preserving their own seeds is no longer relevant since they get rice seeds from the government owned Bangladesh Agriculture Development Corporation (BADC). They buy seeds for other crops like fruits and vegetables from either Bangali neighbours or traders in the marketplace. They also reported that they use chemical fertilizers, pesticides and hormones though only in their plantations or in their rice fields. They do not use these in kitchen gardens or wher",
+    "paragraph_best_score": 0.4669,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "file_type": "pdf",
+    "raw_text_preview": "This type of usury collecting mahajans is very rare now. In its more recent usage, mahajans are a group of traders who lend money to someone with a contract in exchange of the money or goods or labour. However, among the Mandi farmers, mahajans can be any of the following types: leasers, intermediary merchants of agricultural products, and investors in contract growing.",
+    "paragraph_best_score": 0.4164,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 231 cultivated their own land even in the face of declining yields and financial disadvantages rather than leasing out.47 The decision to produce a crop was influenced by factors like cost of living and financial strength of the household. Mandi farmers chose the crops that had most potential for better yields and prices. They would grow rice for their own consumption and sell any excess. In the case of banana or pineapple plantations, they would prefe",
+    "paragraph_best_score": 0.5391,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "file_type": "pdf",
+    "raw_text_preview": "The difference among the Mandi and Bangali farmers lies not in their possession of knowledge, rather in the fact that, the Mandi are deprived by the non-indigenous people through absence of land rights, government sanctions against their entrance to the forest, lack of resources, oppression and violence based on their ethnic identity and social categorization as tribal for centuries if not longer. What the third view overlooks is the fact that creating this dichotomy regards the indigenous peopl",
+    "paragraph_best_score": 0.4987,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "file_type": "pdf",
+    "raw_text_preview": "Moreover, dividing knowledge into indigenous and scientific dichotomy and regarding indigenous knowledge as having either negative or positive impact on environment is an ineffective way to deal with knowledge, agriculture and environment of the people of indigenous communities. In this section, I present a description of different development actors, how they form different sets of clusters and their diverse politics around the indigenous knowledge rhetoric.",
+    "paragraph_best_score": 0.4639,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p23:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "23",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 233 5.1.1. Cluster one This cluster consists of actors such as development researchers, international development institutions including international financial institutions like World Bank, and other international aid agencies, and national and local NGOs that accept development funds from the above institutions as well as, multinational pharmaceutical companies and life industry. The development researchers emerging out of the discourse on indigenous",
+    "paragraph_best_score": 0.3971,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p23:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "23",
+    "file_type": "pdf",
+    "raw_text_preview": "Their optimism for increases in financial and programmatic interest of UK or US government’s funding agency through the use of scientising indigenous knowledge points to the vested interest of these scholars with the international funding agencies. Figure 3: Weapon of the Both Most important IDIs were created during the cold war to encourage third world countries to develop western style capitalist democracy. They all hold a high modernistic ideology with a neo-liberal approach. Their goal is to",
+    "paragraph_best_score": 0.2639,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p24:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "24",
+    "file_type": "pdf",
+    "raw_text_preview": "234 Samina Luthfa historical goals of such institutions involved economic growth, growth with equity, basic needs, which had to make room to invite participatory development, sustainable development, sustainable livelihood, and so on to accommodate alternatives to failed development projects. Indigenous knowledge is one such alternative weapon for the development scholars, IDIs and multinational pharmaceutical industry. These institutions invested a great deal of their research and development f",
+    "paragraph_best_score": 0.4371,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p24:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "24",
+    "file_type": "pdf",
+    "raw_text_preview": "For the developers like the World Bank, when the useful knowledge is extracted little is left for the people who possessed them, as the process of scientization itself is regarded as conservation. The most important effect is a political one. Investigating who uses this database, shows clearly that the IDIs benefit the most and communities the least. This is more so because the local knowledge when coded and recorded and archived in national research centers, no longer remains the same knowledge",
+    "paragraph_best_score": 0.3047,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p24:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "24",
+    "file_type": "pdf",
+    "raw_text_preview": "The Mandi activists who are fighting against the eco-park in Madhupur are included in this cluster, so are the scholars that criticize both 49 P. Sillitoe, “The development of Indi genous Knowledge: a new Anthropology” in Current Anthropology, 1998; A. Agrawal, “Indigenous knowledge and the politics of classification” in International Social Science Journal: Indigenous Knowledge, 2002",
+    "paragraph_best_score": 0.4694,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p25:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "25",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 235 modernistic and indingenousist view of the indigenous and are fighting to gain control over their endangered livelihoods of Mandi farmers. My rationale behind such a position originates from the very nature of indigenousism – inherited dualism, severance of knowledge from the people, creating opportunities for the powerful social actors to gain from the whole process leaving the local people in subjected ‘otherness’ and not including the existing g",
+    "paragraph_best_score": 0.4359,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p25:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "25",
+    "file_type": "pdf",
+    "raw_text_preview": "They see the danger of indigenousism and falsely identify themselves with the concept as a way to fight for their rights. They view that indigenous knowledge serves as an instrument to get heard in the research and academic arena, which is supported by the information collected by the ethnographic study among them. Bangalis, who had better knowledge of the official land administration system, often settled in the lands that were once cultivated by the Mandis. Since the Mandi lacked enough knowle",
+    "paragraph_best_score": 0.4478,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p25:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "25",
+    "file_type": "pdf",
+    "raw_text_preview": "As actors Mandi farmers takes in to account their importance as ‘conservationists’ and use this to protect their natural habitat and resources from neo-liberal capitalist invasions, for example setting up of a eco-park in Madhupur. I do not intend to criticize the Mandi efforts to fight for their rights. My intention is to show how it utilizes its inherited dualism and the false identity of indigenousness to its own service. However, this falsehood, forms their everyday encounter with the 50 J. ",
+    "paragraph_best_score": 0.4771,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p26:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "26",
+    "file_type": "pdf",
+    "raw_text_preview": "236 Samina Luthfa non-indigenous and allows them to survive market penetration and potential displacement threats. The concept of indigenous knowledge has gone through a developmental cycle, in which it was first more useful and then subsequently less useful. Originally conceived as a radical conceptual breakthrough this concept succumbed to growing critiques, disillusionment, and rejection. Initially, the concept was a deconstruction of a heritage, a heritage of denial. Overtime, this deconstru",
+    "paragraph_best_score": 0.4522,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p26:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "26",
+    "file_type": "pdf",
+    "raw_text_preview": "Some of the myths, for example, condemned indigenous knowledge to be harmful for environment and regarded it as superstition while others held romantic view of this ‘people’s science’ to have better ecological insight than scientific knowledge. However, some others critiqued the use of this concept by considering the dichotomy as false. In this research, I traveled through all these different perspectives in academia about indigenous knowledge. I also collected ethnographic information about the",
+    "paragraph_best_score": 0.5108,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p26:c0002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "26",
+    "file_type": "pdf",
+    "raw_text_preview": "Bicker, Introduction, Indigenous Knowledge and its transformation, 2000",
+    "paragraph_best_score": 0.4554,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p27:c0000",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "27",
+    "file_type": "pdf",
+    "raw_text_preview": "Debunking the Myths of Indigenous Knowledge 237 Indigenous people as well as many other interest groups employ the notion of indigenous knowledge to push their varied agenda and, in the process, raise related questions about tradition, locality, and indigenous. They also hold the belief that although they no longer employ indigenous knowledge for their subsistence, traditional indigenous knowledge is valuable for defining their cultural identity vis-à-vis the state and other outside development ",
+    "paragraph_best_score": 0.448,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "filter_type": "progressive_anchor_context",
+    "reason": "Below paragraph triage threshold",
+    "failed_checks": [
+      "low_paragraph_relevance"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p27:c0001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "27",
+    "file_type": "pdf",
+    "raw_text_preview": "The concept still provides a modern basis of the dichotomization and ‘othering’. 54 This activism stems out of the depoliticized mainstream NGO-led perception of indigenousism, which is not oriented towards change in the existing power relations that is responsible for the disadvantaged position of the indigenous population. The community participation provides a more reasonable approach to the analysis of development process by reorienting state policies to allow members of endangered populatio",
+    "paragraph_best_score": 0.4352,
+    "paragraph_threshold": 0.55
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "2.1."
+  },
+  {
+    "status": "rejected",
+    "stage": "anchor_context",
+    "reason": "Sentence failed quality check",
+    "failed_checks": [
+      "too_short_sentence"
+    ],
+    "source_chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "2004; P."
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "I conducted elite interviews and focus group discussions with Mandi farmers and Bangali executives of local non-government organizations.",
+    "best_score": 0.3716,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "I also used detailed observations of Mandi farmlands, homesteads and marketing process (including transportation of the produce from the remote areas) to gain knowledge about the popular crops and current cropping pattern.",
+    "best_score": 0.5376,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "The Mandi as a group was selected because of their unique lineage features and convenience of access to the community.",
+    "best_score": 0.4912,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Due to the weather extremes, time and resource constraints no other contrasting groups could be studied.",
+    "best_score": 0.3466,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Taking into consideration of the limitation of one case based research I consider this case study to be the essential first step towards an empirical understanding of functioning of indigenous knowledge.",
+    "best_score": 0.4092,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s008",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Methods In order to keep record of the observation, I took extensive field notes and photos.",
+    "best_score": 0.2592,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "I conducted semi-structured interviews of two local Mandi farmers (one 8 G.K.",
+    "best_score": 0.5466,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Chakma, Bangladesh: Report on indigenous people and protected areas.",
+    "best_score": 0.4616,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Dhaka: International Indigenous Forum on Biodiversity Indigenous Peoples Conservation Committee.",
+    "best_score": 0.4301,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Dhaka: SHED, 1998; and P.",
+    "best_score": 0.3602,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Parkes, “Enclaved knowledge: indigent and indignant representations of Environmental Management and development among the Kalasha of Pakistan”, Indigenous Knowledge and its transformations: critical anthropological perspectives, Amsterdam: Harwood, 2000.",
+    "best_score": 0.3681,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "Debunking the Myths of Indigenous Knowledge 215 female) and two NGO-workers that work with the Mandi.",
+    "best_score": 0.4761,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "Interviews of the NGO workers generated information about the perception of the NGO and the project personnel about the Mandi, their agriculture, environment and indigenous knowledge.",
+    "best_score": 0.4795,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "The data identified the processes that these organizations perform in order to motivate such development through the planning and implementation of their projects.",
+    "best_score": 0.2142,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "There were 6 (six) FGDs performed with Mandi farmers of different age and sex groups (Table 1).",
+    "best_score": 0.4875,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "anchor_text": "All FGDs used the same checklist that generated information on the current agricultural practices, their advantages and disadvantages, justification for changing the form of cultivation from swidden to wet rice and other plantation agriculture, and the Mandi’s perception of environment, agriculture and indigenous knowledge.",
+    "best_score": 0.544,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "216 Samina Luthfa 2.2.",
+    "best_score": 0.2651,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "Introducing my case: The Mandi of Madhupur Bangladesh has about 20 - 56 10 different indigenous tribal groups.",
+    "best_score": 0.4488,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "The Mandi 11 are a matrilineal ethnic group living mostly in North Central Bangladesh.",
+    "best_score": 0.4869,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "12 In Bangladesh, there are about 100,000 Mandis who live mainly in the old Mymensingh district and in its bordering areas of the Indian State of Meghalaya at the southern edge of the Garo hills and adjacent plains.",
+    "best_score": 0.4676,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "Gradually, they have spread through Mymensingh, Netrokona, Sherpur, and Tangail districts.",
+    "best_score": 0.3605,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "Physically they are closer to the South East Asians than South Asians.",
+    "best_score": 0.3001,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s009",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "They often grow cash crops like pineapple, banana, etc. on their higher lands.",
+    "best_score": 0.4979,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "226 Samina Luthfa such, they possess knowledge about both forms of agricultural practices.",
+    "best_score": 0.4435,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "However, they did not regard this as indigenous knowledge.",
+    "best_score": 0.3846,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "The respondents of the study claimed that knowledge comes from books and they did not have knowledge.",
+    "best_score": 0.3092,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "This points to two things: first, the western concept of ‘knowledge’ had a different meaning to the Mandi.",
+    "best_score": 0.4486,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "Secondly, indigenous knowledge represents an empirically untenable dichotomy based on the representation of the ‘indigenous’ through western lenses.",
+    "best_score": 0.448,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s008",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "The latter was ascertained by the abundance of earth-worms in the land.",
+    "best_score": 0.4875,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s009",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "Moreover, due to the British government imposed ban on cutting of sal trees, the presence of smaller number of sal trees in the particular piece of land to be used for jhum was an important deciding factor.",
+    "best_score": 0.5792,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "230 Samina Luthfa grouping these very diverse set of indigenous values and knowledge into one broad category obscures diversity.",
+    "best_score": 0.389,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s004",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "According to an old farmer in Gayra, we do not grow the crops we used to grow during the jhum cultivation as those are no longer profitable.",
+    "best_score": 0.5558,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "Now we grow wet rice three times a year; banana, pineapple, ginger, mustard, soybean, cassava, jute, papaya, vegetables and fruits of different kinds, etc.",
+    "best_score": 0.5603,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "anchor_text": "We grow crops that bring more profit or meet our consumption needs.",
+    "best_score": 0.479,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "They have children to feed, and for this reason they needed money which comes quickly only from cash crops like bananas or pineapples.",
+    "best_score": 0.5082,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "Answering why they always need so much cash, one Mandi farmer reported, “the Mandi day-laborers were hired by the big tree traders to cut trees of the forest illegally and when they got caught they needed cash for the trial and other legal costs.” Keeping in mind the dangers of high yielding varieties, I realize that romanticizing about indigenous people as in idyllic harmony with nature while the western world reaches the stars is as ethnocentric as it is to neglect indigenous knowledge as superstition.",
+    "best_score": 0.4733,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "All the respondents described mi-Mandi (Mandi rice) with respect and passion but none was convinced to produce those species for living because it was not a sustainable option today.",
+    "best_score": 0.561,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p21:c0001::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "21",
+    "anchor_text": "This also described the Garo victimization and vulnerability that supports the theory about the front stage image of Garoness.",
+    "best_score": 0.437,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "232 Samina Luthfa the soil, water, rainfall and trees.",
+    "best_score": 0.44,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s003",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "The participants said since they no longer cultivate those crops they did not find any reason to save the seeds.",
+    "best_score": 0.4717,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Just as during crop selection the farmers would select to grow the crop that had shorter growth period and lower input cost and higher price in the market.",
+    "best_score": 0.5392,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "In such decisions, environment is a minor issue.",
+    "best_score": 0.4171,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "However, looking at it from a macro political ecology point of view, this loss of bio-diversity is non-repairable for our ecology.",
+    "best_score": 0.4542,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s008",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Their recent agricultural practices are no different than any Bangali farmers.",
+    "best_score": 0.4523,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s009",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Their knowledge about this new livelihood option is also similar to that of the Bangali farmers.",
+    "best_score": 0.461,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "stage": "candidate_comparison",
+    "reason": "Below sentence relevance threshold",
+    "failed_checks": [
+      "low_sentence_relevance"
+    ],
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s010",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "anchor_text": "Therefore, their knowledge is not indigenous in especially positive way, rather it is knowledge that any farmers anywhere in the world could possess about their specific livelihoods.",
+    "best_score": 0.547,
+    "threshold": 0.58
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental Knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0001::s001",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "file_type": "pdf",
+    "raw_text": "Methodology Ethnographic research on agricultural practices, indigenous knowledge and environment of the Mandi was conducted in two villages named Beribaid and Gayrabaid of Madhupur in Tangail district of Bangladesh in summer of 2005 and 2007."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p4:c0002::s005",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "4",
+    "anchor_text": "Gain, The last forests of Bangladesh: dying forests, mistaken plantations and immense sufferings of the forest people feature the forests of Bangladesh .",
+    "context_text": "2004; P. Gain, The last forests of Bangladesh: dying forests, mistaken plantations and immense sufferings of the forest people feature the forests of Bangladesh . Dhaka: SHED, 1998; and P.",
+    "reason": "ANCHOR is metadata, specifically the title/header of a book.",
+    "failed_checks": [
+      "ANCHOR is not an extractable community knowledge claim"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Traditional agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p5:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "5",
+    "file_type": "pdf",
+    "raw_text": "My interviews generated information about the Mandi agriculture and indigenous knowledge including sifting cultivation, the history of use of modern farming methods among the Mandi, and the current mode of agriculture and their perception of the relationship between agriculture and the environment."
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p6:c0000::s006",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "6",
+    "anchor_text": "The Mandi are a distinct ethnic group with unique physical features, social, cultural and economic practices.",
+    "context_text": "Gradually, they have spread through Mymensingh, Netrokona, Sherpur, and Tangail districts. The Mandi are a distinct ethnic group with unique physical features, social, cultural and economic practices. Physically they are closer to the South East Asians than South Asians.",
+    "reason": "ANCHOR does not contain a community knowledge claim related to climate, farming, environment, or culture.",
+    "failed_checks": [
+      "category",
+      "knowledge_type",
+      "semantic_facts"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "candidate_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p16:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "16",
+    "anchor_text": "According to the oldest respondents, during the ‘days of jhum’ site selection for cultivation was based on the slopes of land and soil fertility.",
+    "context_text": "The front stage discourse about the Mandi conception of knowledge and relationship about environment is similarly exemplified by the portrayal of old agriculture as inherently environment-friendly by younger Mandi males. According to the oldest respondents, during the ‘days of jhum’ site selection for cultivation was based on the slopes of land and soil fertility. The latter was ascertained by the abundance of earth-worms in the land.",
+    "reason": "Anchor text is not an extractable knowledge claim",
+    "failed_checks": [
+      "non_knowledge_anchor"
+    ],
+    "extraction_mode": "llm"
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Agricultural practices'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p20:c0000::s007",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "20",
+    "file_type": "pdf",
+    "raw_text": "We grow boro rice (High Yielding Variety) in the naama or low lands and other crops in their thaan or uplands."
+  },
+  {
+    "status": "rejected",
+    "reason": "validation failed: invalid value 'Environmental knowledge'",
+    "failed_checks": [
+      "schema_validation_error"
+    ],
+    "chunk_id": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf:p22:c0000::s002",
+    "source_document": "DEBUNKING_THE_MYTHS_OF_INDIGENOUS_KNOWLE (1).pdf",
+    "page": "22",
+    "file_type": "pdf",
+    "raw_text": "Mandi seeds had almost become extinct from the Madhupur forest area."
+  }
+]
