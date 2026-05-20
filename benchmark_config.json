@@ -1,0 +1,104 @@
+{
+  "runs_per_pipeline": 1,
+  "resources": {
+    "cpus": "4",
+    "memory": "10g",
+    "gpus": "all"
+  },
+  "paths": {
+    "input_dataset": "inputs/source_docs",
+    "outputs_dir": "outputs",
+    "logs_dir": "logs",
+    "results_dir": "benchmark_results"
+  },
+  "container_paths": {
+    "input": "/app/input",
+    "raw_output": "/app/raw_output",
+    "logs": "/app/logs"
+  },
+  "monitoring": {
+    "sample_interval_seconds": 1
+  },
+  "pipelines": [
+    {
+      "name": "pipeline_gayanuka",
+      "enabled": false,
+      "requires_ollama": true,
+      "ollama_models": [
+        "llama3"
+      ],
+      "path": "pipelines/pipeline_gayanuka",
+      "image": "benchmark-pipeline-gayanuka:latest",
+      "build_context": ".",
+      "dockerfile": "pipelines/pipeline_gayanuka/Dockerfile",
+      "command": "ollama serve > /app/logs/ollama.log 2>&1 & until ollama list >/dev/null 2>&1; do sleep 1; done; for f in /app/input/*.pdf; do [ -f \"$f\" ] || continue; name=\"$(basename \"$f\" .pdf)\"; dest=\"/app/raw_output/$name\"; mkdir -p \"$dest\"; rm -rf output; mkdir -p output; printf 'no\\n' | python -c \"import sys; from pipelines.pipeline_gayanuka.main import run; run(sys.argv[1], None)\" \"$f\"; find output -type f -name '*.json' -exec cp {} \"$dest\"/ \\;; done",
+      "environment": {
+        "PYTHONPATH": "/app",
+        "OLLAMA_HOST": "http://127.0.0.1:11434"
+      },
+      "expected_raw_output_location": "/app/raw_output"
+    },
+    {
+      "name": "pipeline_ishank",
+      "enabled": false,
+      "requires_ollama": true,
+      "ollama_models": [
+        "llama3.2"
+      ],
+      "path": "pipelines/pipeline_ishank",
+      "image": "benchmark-pipeline-ishank:latest",
+      "build_context": ".",
+      "dockerfile": "pipelines/pipeline_ishank/Dockerfile",
+      "command": "ollama serve > /app/logs/ollama.log 2>&1 & until ollama list >/dev/null 2>&1; do sleep 1; done; python pipelines/pipeline_ishank/benchmark_wrapper.py --input-dir /app/input --output-dir /app/raw_output",
+      "environment": {
+        "PYTHONPATH": "/app/pipelines/pipeline_ishank/src:/app"
+      },
+      "expected_raw_output_location": "/app/raw_output"
+    },
+    {
+      "name": "pipeline_matt",
+      "enabled": false,
+      "requires_ollama": true,
+      "ollama_models": [
+        "llama3.1:8b"
+      ],
+      "path": "pipelines/pipeline_Matt",
+      "image": "benchmark-pipeline-matt:latest",
+      "build_context": "pipelines/pipeline_Matt",
+      "dockerfile": "Dockerfile",
+      "command": "ollama serve > /app/logs/ollama.log 2>&1 & until ollama list >/dev/null 2>&1; do sleep 1; done; for f in /app/input/*; do [ -f \"$f\" ] && python run.py \"$f\" --output-dir \"/app/raw_output/$(basename \"$f\")\" --extraction-mode llm; done",
+      "environment": {
+        "EXTRACTION_MODE": "llm",
+        "OLLAMA_BASE_URL": "http://127.0.0.1:11434",
+        "OLLAMA_MODEL": "llama3.1:8b"
+      },
+      "expected_raw_output_location": "/app/raw_output"
+    },
+    {
+      "name": "pipeline_rahat",
+      "enabled": false,
+      "requires_ollama": true,
+      "ollama_models": [
+        "nuextract"
+      ],
+      "path": "pipelines/pipeline_rahat",
+      "image": "benchmark-pipeline-rahat:latest",
+      "build_context": "pipelines/pipeline_rahat",
+      "dockerfile": "Dockerfile",
+      "command": "ollama serve > /app/logs/ollama.log 2>&1 & until ollama list >/dev/null 2>&1; do sleep 1; done; for f in /app/input/*.pdf; do [ -f \"$f\" ] && python extraction_pipeline_v3.py --pdf \"$f\" --output \"/app/raw_output/$(basename \"$f\" .pdf).json\"; done",
+      "environment": {},
+      "expected_raw_output_location": "/app/raw_output"
+    },
+    {
+      "name": "pipeline_ratul",
+      "enabled": true,
+      "path": "pipelines/pipeline_ratul",
+      "image": "benchmark-pipeline-ratul:latest",
+      "build_context": "pipelines/pipeline_ratul",
+      "dockerfile": "Dockerfile",
+      "command": "python extractor.py --input-dir /app/input --output-dir /app/raw_output",
+      "environment": {},
+      "expected_raw_output_location": "/app/raw_output"
+    }
+  ]
+}

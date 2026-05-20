@@ -1,0 +1,45 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local config
+.env
+.venv/
+venv/
+env/
+
+# Benchmark outputs
+logs/
+outputs/
+benchmark_results/
+Results/
+build.log
+*-build.log
+
+# Pipeline-generated artifacts
+pipelines/*/output/
+!pipelines/*/output/.gitkeep
+pipelines/*/__pycache__/
+pipelines/*/.pytest_cache/
+
+# Large/generated model or index artifacts
+*.faiss
+*.index
+*.pkl
+*.pickle
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tmp
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

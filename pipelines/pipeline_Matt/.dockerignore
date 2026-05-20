@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Keep benchmark images focused on code and required static data. Historical
+# run outputs make Docker contexts slow and invalidate COPY cache constantly.
+output/
+tests/
+docs/
+*.zip
+
+# Local/editor noise.
+.git/
+.gitignore
+.env
+.venv/
+venv/

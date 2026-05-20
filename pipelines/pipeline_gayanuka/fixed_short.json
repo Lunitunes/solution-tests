@@ -1,0 +1,733 @@
+[
+  {
+    "id": "MK-CL-1",
+    "raw_text": "Some 67.7% respondents reported that the rainfall was lowering down as the second most climatic risk for LNP. Irregular rainfall (76.3%) were altogether ranked as the third most climatic risks for the study area.",
+    "semantic_fact": "67.7% of respondents reported lowering rainfall and 76.3% reported irregular rainfall as climatic risks in Lawachara National Park.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Rain Prediction",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Garo-specific percentage not separated from overall respondent data in Table 3.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "8, Table 3",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "low rainfall",
+      "irregular rain",
+      "lawachara",
+      "seasonal change"
+    ]
+  },
+  {
+    "id": "MK-CL-2",
+    "raw_text": "Respondents altogether ranked increasing temperature (75.3%) and drying up of streams and wells (72%) as the number one among all the climatic risks.",
+    "semantic_fact": "75.3% of respondents ranked increasing temperature and 72% ranked drying up of streams and wells as the top climatic risks in Lawachara National Park.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Garo-specific percentage not separated from overall respondent data in Table 3.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "8, Table 3",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "heat",
+      "stream drying",
+      "water shortage",
+      "lawachara"
+    ]
+  },
+  {
+    "id": "MK-CL-3",
+    "raw_text": "Persistent cold wave accompanied by dense fog badly affects the crops during winter. Severe cold and excessive fog cause dropping of betel leaves and the leaves become red, lemon leaves become squeezed, and spot/discoloration of betel leaves and lemon and root rot of pineapple occur.",
+    "semantic_fact": "Persistent cold wave and dense fog during winter cause betel leaves to drop and turn red, lemon leaves to become squeezed, discoloration of betel leaves and lemon, and root rot of pineapple.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "60% of Garo households reported this in Table 3, lower agreement than for temperature and rainfall risks.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "9, Table 3; 18",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "fog",
+      "cold season",
+      "winter",
+      "lawachara"
+    ]
+  },
+  {
+    "id": "MK-AG-1",
+    "raw_text": "Made water channel surrounding roots and increasing watering frequency.",
+    "semantic_fact": "Garo farmers make water channels surrounding crop roots and increase watering frequency.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Drought Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Documented as a Garo-only practice in Table 4 from household surveys and group discussions. No count of households given.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "11, Table 4",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "watering",
+      "drought",
+      "root channel",
+      "dry season"
+    ]
+  },
+  {
+    "id": "MK-AG-2",
+    "raw_text": "The Tripura and Garo communities have dug small drains beside their farms to remove excess water during rainy season and used for irrigation purposes in summer as well as during periods of less rainfall or drought.",
+    "semantic_fact": "Garo and Tripura communities dig small drains beside their farms to remove excess water during rainy season and use the same drains for irrigation during summer and drought periods. Drains are renovated seasonally or annually before rain season.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Flood Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Observed during fieldwork and confirmed in group discussions. Exact number of Garo households not recorded.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "15, Section 3.4.4",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "drain",
+      "flood",
+      "irrigation",
+      "water management"
+    ]
+  },
+  {
+    "id": "MK-AG-3",
+    "raw_text": "Tripura and Garo communities were planting seedlings with a circular or square cover made by plastic and bamboo. Communities also filled the seedling gaps with a new and physically strong seedling soon after a seedling dies.",
+    "semantic_fact": "Garo and Tripura communities plant seedlings with a circular or square cover made from plastic and bamboo to protect them from extreme heat and drought, and replace dead seedlings with physically strong new ones.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Drought Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Observed during fieldwork and confirmed in discussions. Number of Garo households applying this not recorded.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "15, Section 3.5.4",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "seedling",
+      "heat",
+      "bamboo cover",
+      "drought"
+    ]
+  },
+  {
+    "id": "MK-AG-4",
+    "raw_text": "Growing protection of crops through guard, build artificial human-like doll and produce loud noises.",
+    "semantic_fact": "Garo community protects crops by stationing a guard, building an artificial human-like doll, and producing loud noises.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Documented as a Garo-only practice in Table 4 from household surveys and group discussions. Number of households not given.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "12, Table 4",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "wildlife",
+      "scarecrow",
+      "crop protection",
+      "animal intrusion"
+    ]
+  },
+  {
+    "id": "MK-AG-5",
+    "raw_text": "Keep dry fish on betel leaf farm and garlic in houses to get rid of monkey and snake respectively.",
+    "semantic_fact": "Garo community keeps dry fish on betel leaf farms to get rid of monkeys and keeps garlic in houses to get rid of snakes.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Documented as a Garo-only practice in Table 4. Mentioned once with no count of households.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "12, Table 4",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "dry fish",
+      "garlic",
+      "monkey",
+      "snake"
+    ]
+  },
+  {
+    "id": "MK-AG-6",
+    "raw_text": "They construct protection walls with bricks, cement and iron rod, and plant more trees around their houses and locality to provide effective protection for houses and farms.",
+    "semantic_fact": "Garo and Khasia communities construct protection walls with bricks, cement and iron rod and plant more trees around their houses and locality to cope with landslide and soil erosion.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Flood Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Clearly described from fieldwork observations. Number of Garo households that have done this is not recorded.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "16, Section 3.6.3",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "landslide",
+      "protection wall",
+      "soil erosion",
+      "hilltop"
+    ]
+  },
+  {
+    "id": "MK-AG-7",
+    "raw_text": "Both Khasia and Garo communities changed the patterns of their homestead staircases with cemented bricks, bamboo and tree poles. They also brought about changes in the design of the staircases by making them curved instead of straight.",
+    "semantic_fact": "Garo and Khasia communities changed their homestead staircases from straight mud paths to curved structures made with cemented bricks, bamboo and tree poles.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Flood Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Clearly described from fieldwork observations in the paper. Shared Garo and Khasia adaptation. Exact number of households not given.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "16, Section 3.6.4",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "staircase",
+      "erosion",
+      "hilltop",
+      "cement"
+    ]
+  },
+  {
+    "id": "MK-AG-8",
+    "raw_text": "Crop diversification was the main way according to the research, 53.7 percent people were change their previous crops.",
+    "semantic_fact": "53.7% of surveyed Garo households in Haluaghat changed their previous crops to diversified crops as the main way to mitigate agricultural loss from climate change.",
+    "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Reported by 53.7% of 95 surveyed Garo households in Haluaghat. Highest-used adaptation strategy in the study.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59-79.",
+      "page": "70-71, Table 5, Section 3.6",
+      "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "crop diversification",
+      "farming adaptation",
+      "haluaghat",
+      "mymensingh"
+    ]
+  },
+  {
+    "id": "MK-AG-9",
+    "raw_text": "Cultivation of short hybrid paddy 36 37.9.",
+    "semantic_fact": "37.9% of surveyed Garo households in Haluaghat cultivate short hybrid paddy as an adaptation to climate-related agricultural loss.",
+    "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Reported by 37.9% of 95 surveyed Garo households. Source does not confirm whether this is traditional community knowledge or introduced from outside.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59-79.",
+      "page": "70-71, Table 5, Section 3.6",
+      "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "hybrid paddy",
+      "short season rice",
+      "crop timing",
+      "haluaghat"
+    ]
+  },
+  {
+    "id": "MK-TE-1",
+    "raw_text": "The Garo community has a tendency to collect more tree branches, saplings and leaves, as their homestead garden is not rich in tree species.",
+    "semantic_fact": "The Garo community collects more tree branches, saplings and leaves from the forest because their homestead garden is not rich in tree species.",
+    "location": "Gilachara village, Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated once in source as a community-level pattern observed during fieldwork. No count of households or quantity collected.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "5, Section 2.1",
+      "location": "Gilachara village, Lawachara National Park, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "forest collection",
+      "firewood",
+      "leaves",
+      "homestead"
+    ]
+  },
+  {
+    "id": "MK-TE-2",
+    "raw_text": "Monsoon usually appears in Bangladesh in June, but now it appears in late April or early May. Winter used to appear in November, but now it appears in late December. The overall growing season has also decreased to about 2-4 months in a year.",
+    "semantic_fact": "Monsoon now appears in late April or early May instead of June. Winter now appears in late December instead of November. Irregular rainfall occurs more than two times a year. The growing season has decreased to 2-4 months a year. Sowing, planting and harvesting time continues to change.",
+    "location": "Lawachara National Park, Moulavibazar, Northeastern Bangladesh",
+    "knowledge_type": "Seasonal forecasting practices",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Stated in source from group discussions across all communities in Lawachara. Not recorded separately for Garo respondents only.",
+    "source": {
+      "citation": "Rahman MH, Alam K (2016). Forest Dependent Indigenous Communities Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area — A Bangladesh Case Study. Climate, 4(12).",
+      "page": "15, Section 3.5.2",
+      "location": "Lawachara National Park, Moulavibazar, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "monsoon",
+      "planting season",
+      "crop timing",
+      "seasonal shift"
+    ]
+  },
+  {
+    "id": "MK-TE-3",
+    "raw_text": "Homemade net, Ghuni (a Bamboo which is mechanism of catching fish), Beshal (which one made by net and Bamboo are using for catching fishes.",
+    "semantic_fact": "Garo people in Haluaghat use a homemade net, a Ghuni (a bamboo mechanism for catching fish), and a Beshal (made from net and bamboo) for catching fish.",
+    "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Three tools specifically named in field surveys and community discussions. Number of households using each tool not documented.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59-79.",
+      "page": "74, Section 3.11",
+      "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "ghuni",
+      "beshal",
+      "traditional fishing",
+      "bamboo tools"
+    ]
+  },
+  {
+    "id": "MK-TE-4",
+    "raw_text": "Bashok leaves for removing the favor, and they used neem leaves for any types of worms, when they faced health diseases.",
+    "semantic_fact": "Garo people use bashok leaves for removing fever and neem leaves for worms when they face health diseases.",
+    "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "Mentioned once in field surveys and group discussions. No detail on preparation or quantity in source.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59-79.",
+      "page": "74, Section 3.11",
+      "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "bashok",
+      "neem",
+      "medicinal plants",
+      "traditional medicine"
+    ]
+  },
+  {
+    "id": "MK-TE-5",
+    "raw_text": "They cultivated crops like paddy, jute, vegetables along with culturing fishes in their ponds.",
+    "semantic_fact": "Garo farmers in Haluaghat cultivate paddy, jute and vegetables along with culturing fish in their ponds.",
+    "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Low",
+    "confidence_note": "Described through one case study respondent (Mr. Polison Marak). No survey data confirms how many Garo households follow this combination.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59-79.",
+      "page": "74-75, Case Study 1",
+      "location": "Gazirbhita Union, Haluaghat Upazila, Mymensingh, Bangladesh"
+    },
+    "keywords": [
+      "garo",
+      "mandi",
+      "paddy",
+      "jute",
+      "pond fish",
+      "mixed farming"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "drying up of streams and wells, irregular rainfall, increased dieback and mortality of seedlings, pests, diseases, and the attack of crops by wild animals.",
+    "semantic_fact": "The Mandi or Garo community in Bangladesh observes drying up of streams and wells, irregular rainfall, increased dieback and mortality of seedlings, pests, diseases, and the attack of crops by wild animals as a result of climate change.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states the community's observations of these phenomena.",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 1"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "The Garo community has a tendency to collect more tree branches, saplings and leaves, as their homestead garden is not rich in tree species.",
+    "semantic_fact": "The Garo community tends to collect more non-timber forest products (NTFPs) and house building materials.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Based on the text, this is a direct statement about the Garo community's behavior.",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 5"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "The scarcity of drinking and irrigation water was found to be the most frequent impact of climate change in the LNP.",
+    "semantic_fact": "Climate change has led to a scarcity of drinking and irrigation water in the LNP.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Drought Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the text.",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 14"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "Some farmers excavate larger ponds as needed—located almost at the centre—near or corner of the farms and houses, so that the community people can easily use it (Figure 5).",
+    "semantic_fact": "Farmers dig larger ponds near their farms and houses for community use.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Water Storage",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the text.",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 14"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-2",
+    "raw_text": "Some farmers use plastic buckets or containers to carry water from the ponds or wells to irrigate their agroforestry farms, which are far from the water sources.",
+    "semantic_fact": "Farmers use plastic buckets or containers to transport water for irrigation purposes.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Water Transport",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Directly stated in the text.",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 14"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "Indigenous communities have cultivated multiple crops (horticultural crops, fruit species, maize and paddy) following a systematic spatial arrangement that maintains a harmonic production of all the species at a time.",
+    "semantic_fact": "The Mandi or Garo community cultivates multiple crops in a specific arrangement.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "directly stated in the text",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 15"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-2",
+    "raw_text": "Winter used to appear in November, but now it appears in late December where irregular rainfall occurs more than two times in a year.",
+    "semantic_fact": "The Mandi or Garo community observes changes in the timing of winter and rainfall.",
+    "location": "Not specified in source",
+    "knowledge_type": "Local indicators of climate variability",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "directly stated in the text",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 15"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-3",
+    "raw_text": "Farmers tend to grow their crops in heaps. With this practice, the crop always remains in a high platform where rainwater cannot accumulate around the root.",
+    "semantic_fact": "The Mandi or Garo community grows crops in heaps as an adaptation to heavy rainfall and water logging conditions.",
+    "location": "Not specified in source",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Flood Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "directly stated in the text",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 15"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "They construct protection walls with bricks, cement and iron rod, and plant more trees around their houses and locality to provide effective protection for houses and farms.",
+    "semantic_fact": "The Garo community constructs protection walls to prevent soil erosion and landslides.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Flood Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states the community's actions to prevent soil erosion and landslides.",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 16"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "Tripura communities collect firewood from agroforestry farms, and Garo from Tea gardens and forests.",
+    "semantic_fact": "Garo community collects firewood from tea gardens and forests.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Plant Use",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "directly stated in the text",
+    "source": {
+      "citation": "Author not specified (2016). Forest Dependent Indigenous Communities’ Perception and Adaptation to Climate Change through Local Knowledge in the Protected Area—A Bangladesh Case Study. Climate, 4, 12. DOI: 10.3390/cli4010012",
+      "page": "Page 17"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "In Africa, for example, indigenous people cultivate different varieties of crops that are tolerant to climate change, using organic or inorganic fertilizers and shortening of growing season.",
+    "semantic_fact": "Indigenous communities in Africa cultivate climate-tolerant crops using organic/inorganic fertilizers and adjusting growing seasons.",
+    "location": "Not specified in source",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "Medium",
+    "confidence_note": "The text does not specifically mention the Mandi or Garo community, but mentions Africa as an example of indigenous communities adapting to climate change.",
+    "source": {
+      "citation": "Spittlehouse and Stewart [15]",
+      "page": "Not specified in source"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "rivers are losing their flow; temperature is high, uncertainty of happening flood.",
+    "semantic_fact": "The Garo community observes changes in river flow and temperature.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "directly stated in the text",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59–79. DOI: https://doi.org/10.58355/historical.v4i1.164",
+      "page": "Page 10"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-2",
+    "raw_text": "Cultivation of short hybrid paddy was 27.9 percent, this rate was decreasing, when the climatic factors attacked on the locality they hybrid crops was negatively affected.",
+    "semantic_fact": "The Garo community's cultivation of short hybrid paddy decreased due to climate-related factors.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "Based on the text, this is a direct statement about the community's crop cultivation.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59–79. DOI: https://doi.org/10.58355/historical.v4i1.164",
+      "page": "Page 13"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-3",
+    "raw_text": "They used some indigenous knowledge, materials, technique and method for facing climate vulnerabilities.",
+    "semantic_fact": "The Garo community uses indigenous knowledge to cope with climate change.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Climate Change Response",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states that the Garo community uses indigenous knowledge to cope with climate change.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59–79. DOI: https://doi.org/10.58355/historical.v4i1.164",
+      "page": "Page 16"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-4",
+    "raw_text": "51 % people were changing their crops diversification because of climate change.",
+    "semantic_fact": "The Garo community changes crop diversification due to climate change.",
+    "location": "Not specified in source",
+    "knowledge_type": "Agricultural adaptation strategies",
+    "category": "Farming Adaptation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states that 51% of people change their crops diversification due to climate change.",
+    "source": {
+      "citation": "MD. Mahmudul Hasan Rifat (2025). Impact of Climate Change on Indigenous People: A Study on Garo Community in Haluaghat, Mymensingh. HISTORICAL: Journal of History and Social Sciences, 4(1), 59–79. DOI: https://doi.org/10.58355/historical.v4i1.164",
+      "page": "Page 16"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-1",
+    "raw_text": "They often grow cash crops like pineapple, banana, etc. on their higher lands.",
+    "semantic_fact": "The Mandi community grows cash crops such as pineapple and banana on their higher lands.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Crop Timing",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states the types of cash crops grown by the Mandi community.",
+    "source": {
+      "citation": "Not extracted",
+      "page": "Page 6"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  },
+  {
+    "id": "MK-NEW-2",
+    "raw_text": "farmers used to make decision about the sites for jhum based on the dreams they had after performing the site selection rituals.",
+    "semantic_fact": "Farmers made decisions about jhum cultivation sites based on their dreams after performing site selection rituals.",
+    "location": "Not specified in source",
+    "knowledge_type": "Traditional environmental observations",
+    "category": "Seasonal Observation",
+    "exceptions": "No exceptions documented in source.",
+    "confidence_level": "High",
+    "confidence_note": "The text explicitly states the connection between dreams and jhum cultivation site selection.",
+    "source": {
+      "citation": "Not extracted",
+      "page": "Page 16"
+    },
+    "keywords": [
+      "garo",
+      "mandi"
+    ]
+  }
+]
