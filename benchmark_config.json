@@ -22,7 +22,7 @@
   "pipelines": [
     {
       "name": "pipeline_gayanuka",
-      "enabled": false,
+      "enabled": true,
       "requires_ollama": true,
       "ollama_models": [
         "llama3"
@@ -40,7 +40,7 @@
     },
     {
       "name": "pipeline_ishank",
-      "enabled": false,
+      "enabled": true,
       "requires_ollama": true,
       "ollama_models": [
         "llama3.2"
@@ -57,7 +57,7 @@
     },
     {
       "name": "pipeline_matt",
-      "enabled": false,
+      "enabled": true,
       "requires_ollama": true,
       "ollama_models": [
         "llama3.1:8b"
@@ -76,7 +76,7 @@
     },
     {
       "name": "pipeline_rahat",
-      "enabled": false,
+      "enabled": true,
       "requires_ollama": true,
       "ollama_models": [
         "nuextract"
